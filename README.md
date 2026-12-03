@@ -17,12 +17,19 @@ Campaigns are stored in the browser's local storage on that PC and browser. Use 
 - 14 × 10 tile map with floor, wall, water, door, player, and enemy tiles.
 - Dice roller for common dice and expressions such as `2d6+3`.
 - Journal entries and local campaign save/load.
-- JSON backup export and import.
+- JSON backup export and import
+- AI Dungeon Master chat using an OpenAI-compatible API endpoint, with per-campaign conversation history
+- Configurable hosted AI provider or a compatible local model server (for example, Ollama).
 
 ## Roadmap
 
-The AI Dungeon Master, tactical movement/combat rules, and richer campaign tools are not implemented in this first milestone yet. The current 5e option provides a compatible sheet/setup foundation; it does not include copyrighted rulebook text.
+The AI Dungeon Master chat connection is now implemented, but it requires you to configure a compatible AI provider. Tactical movement/combat rules and richer campaign tools are still planned. The current 5e option provides a compatible sheet/setup foundation; it does not include copyrighted rulebook text.
 
 ## Privacy
 
 The prototype does not send campaign data to a server. Browser storage is local to the browser profile. Clearing browser site data can erase saves, so keep exported backups.
+
+
+## AI setup
+
+Open **Dungeon Master** and configure an OpenAI-compatible chat-completions endpoint, model name, and optional API key. AI requests are only sent when you press **Send action**. A local model server can keep requests on your PC, but must be installed and configured separately.
