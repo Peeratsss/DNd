@@ -21,7 +21,7 @@
 <script>
 const KEY='soloquest_campaigns_v1',ACTIVE='soloquest_active_v1',$=id=>document.getElementById(id);let campaigns={},activeId=null,tool='floor',rolls=[];
 
-const DMSET='soloquest_dm_settings_v1';let dmAbortController=null,dmLiveTimer=null,dmLiveStarted=0;function setDmLive(title,detail){$('dmLive').hidden=false;$('dmLiveTitle').textContent=title;$('dmLiveDetail').textContent=detail}function startDmLive(){dmLiveStarted=Date.now();let provider=activeProvider(),label=provider==='groq'?'Groq':provider==='gemini'?'Gemini':'Ollama';setDmLive('Waiting for '+label+'…','Request sent · 0:00 elapsed');clearInterval(dmLiveTimer);dmLiveTimer=setInterval(()=>{let sec=Math.floor((Date.now()-dmLiveStarted)/1000),time=Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0');let title=sec>=180?'Taking a long time — may be stuck':sec>=90?'Still waiting for the model…':sec>=30?label+' is taking a while…':'Waiting for '+label+'…';setDmLive(title,'No response received yet · '+time+' elapsed')},1000)}function stopDmLive(){clearInterval(dmLiveTimer);dmLiveTimer=null;$('dmLive').hidden=true;dmAbortController=null;$('dmCancel').disabled=false;$('dmCancel').textContent='Cancel'}$('dmCancel').onclick=()=>{if(!dmAbortController)return;dmAbortController.abort();$('dmCancel').disabled=true;$('dmCancel').textContent='Cancelling…';$('dmLiveTitle').textContent='Cancelling request…';$('dmLiveDetail').textContent='Stopping the connection…';$('dmStatus').textContent='Cancellation requested…'};
+const DMSET='soloquest_dm_settings_v1';let dmAbortController=null,dmLiveTimer=null,dmLiveStarted=0;function setDmLive(title,detail){$('dmLive').hidden=false;$('dmLiveTitle').textContent=title;$('dmLiveDetail').textContent=detail}function startDmLive(){dmLiveStarted=Date.now();let provider=activeProvider(),label=provider==='groq'?'Groq':provider==='gemini'?'Gemini':'Ollama';setDmLive('Waiting for '+label+'…','Request sent · 0:00 elapsed');clearInterval(dmLiveTimer);dmLiveTimer=setInterval(()=>{let sec=Math.floor((Date.now()-dmLiveStarted)/1000),time=Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0');let title=sec>=180?'Taking a long time — may be stuck':sec>=90?'Still waiting for the model…':sec>=30?label+' is taking a while…':'Waiting for '+label+'…';setDmLive(title,'No response received yet · '+time+' elapsed')},1000)}function stopDmLive(controller){if(controller&&dmAbortController!==controller)return;clearInterval(dmLiveTimer);dmLiveTimer=null;$('dmLive').hidden=true;if(!controller||dmAbortController===controller){dmAbortController=null;$('dmCancel').disabled=false;$('dmCancel').textContent='Cancel'}}$('dmCancel').onclick=()=>{let controller=dmAbortController;if(!controller)return;controller.abort();dmAbortController=null;clearInterval(dmLiveTimer);dmLiveTimer=null;$('dmLive').hidden=true;$('sendDm').disabled=false;$('dmCancel').disabled=false;$('dmCancel').textContent='Cancel';$('dmStatus').textContent='Request cancelled. You can try again.';renderDm();};
 const PROVIDERS_KEY='soloquest_dm_provider_configs_v1';
 function providerDefaults(name){return name==='groq'?{endpoint:'https://api.groq.com/openai/v1/chat/completions',model:'openai/gpt-oss-120b',apiKey:'',extra:''}:name==='gemini'?{endpoint:'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions',model:'gemini-3.7-flash',apiKey:'',extra:''}:{endpoint:'http://localhost:11434/v1/chat/completions',model:'dm:latest',apiKey:'',extra:''}}
 function providerConfigs(){try{let x=JSON.parse(localStorage.getItem(PROVIDERS_KEY)||'{}');if(x.gemini?.model==='gemini-2.5-flash'){x.gemini.model='gemini-3.7-flash';localStorage.setItem(PROVIDERS_KEY,JSON.stringify(x))}return x}catch(e){return {}}}
@@ -53,14 +53,14 @@ function dmSystemPrompt(){let c=dmContext(),x=readDmSettings();return 'You are t
  if(opening){c.introRequested=true;persist();}
  $('dmInput').value='';renderDm();$('sendDm').disabled=true;
  $('dmStatus').textContent=pending?'The Dungeon Master is interpreting your roll…':opening?'The Dungeon Master is preparing your opening scene…':'The Dungeon Master is thinking…';
- dmAbortController=new AbortController();startDmLive();
+ const requestController=new AbortController();dmAbortController=requestController;startDmLive();
  try{
   let historyMessages=c.dmMessages.slice(-20).map(m=>({role:m.role,content:m.content}));if(pending&&historyMessages.length){historyMessages[historyMessages.length-1].content=userMessage;}let messages=[{role:'system',content:dmSystemPrompt()},...(opening?[{role:'user',content:userMessage}]:[]),...historyMessages];
   let x=readDmSettings();if(!x.endpoint||!x.model)throw Error('Configure the AI endpoint and model first.');
   let headers={'Content-Type':'application/json'};if(x.apiKey)headers.Authorization='Bearer '+x.apiKey;
-  let requestBody={model:x.model,messages,temperature:0.8,max_completion_tokens:4096,stream:false};if(activeProvider()==='groq'&&x.model==='openai/gpt-oss-120b')requestBody.include_reasoning=false;let response=await fetch(x.endpoint,{method:'POST',headers,body:JSON.stringify(requestBody),signal:dmAbortController.signal});
+  let requestBody={model:x.model,messages,temperature:0.8,max_completion_tokens:4096,stream:false};if(activeProvider()==='groq'&&x.model==='openai/gpt-oss-120b')requestBody.include_reasoning=false;let response=await fetch(x.endpoint,{method:'POST',headers,body:JSON.stringify(requestBody),signal:requestController.signal});
   if(!response.ok){let detail=await response.text();throw Error('Provider returned '+response.status+': '+detail.slice(0,260));}
-  let data=await response.json(),message=data.choices?.[0]?.message,answer=message?.content;
+  let data=await response.json();if(requestController.signal.aborted)return;let message=data.choices?.[0]?.message,answer=message?.content;
   if(Array.isArray(answer))answer=answer.map(v=>v.text||'').join('');
   if(typeof answer!=='string'||!answer.trim()){let finish=data.choices?.[0]?.finish_reason||'unknown';throw Error('The provider returned an empty chat message (finish reason: '+finish+'). Try again; if it repeats, check the selected provider, model, and API key.');}
   let structured=answer.match(/\[\[SOLOQUEST_TURN\]\]([\s\S]*?)\[\[\/SOLOQUEST_TURN\]\]/);
@@ -81,10 +81,10 @@ function dmSystemPrompt(){let c=dmContext(),x=readDmSettings();return 'You are t
   c.updated=new Date().toISOString();persist();renderDm();
   $('dmStatus').textContent=c.pendingManualCheck?'Waiting for your manual d20 roll.':'Connected · response received.';
  }catch(err){
-  if(err.name==='AbortError'){if(opening)c.introRequested=false;$('dmStatus').textContent='Request cancelled.';renderDm();}
+  if(requestController.signal.aborted||err.name==='AbortError'){if(dmAbortController===requestController){if(opening)c.introRequested=false;$('dmStatus').textContent='Request cancelled.';renderDm();}}
   else if(opening){c.introRequested=false;$('dmStatus').textContent='Could not prepare the opening scene: '+err.message+' · Open Adventure again to retry.';}
   else{$('dmStatus').textContent='Could not reach the AI provider: '+err.message;renderDm();}
- }finally{stopDmLive();$('sendDm').disabled=false;persist();}
+ }finally{if(dmAbortController===requestController){stopDmLive(requestController);$('sendDm').disabled=false;persist();}}
 }
 $('sendDm').onclick=sendDm;$('dmInput').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendDm()}});
 $('clearDmChat').onclick=()=>{if(!ensure())return;current().dmMessages=[];current().pendingManualCheck=null;persist();renderDm();$('dmStatus').textContent='Conversation cleared.'};
