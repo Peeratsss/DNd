@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171521"><title>SoloQuest — Campaign Records</title>
+<style>
+:root{color-scheme:dark;--bg:#111018;--panel:#1b1925;--panel2:#242130;--line:#383447;--text:#f2eff8;--muted:#aaa4b8;--accent:#c58bfa}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 20% 0%,#292038 0,transparent 40%),var(--bg);color:var(--text);font:15px/1.5 system-ui,sans-serif}
+header{position:sticky;top:0;background:#15131dee;border-bottom:1px solid var(--line);padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;z-index:2}
+a,button{color:inherit}a{color:#dfc5ff}button{cursor:pointer;border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:9px;padding:8px 12px}button:hover,a:hover{border-color:var(--accent)}
+main{max-width:1200px;margin:auto;padding:24px}.muted,.hint{color:var(--muted)}.hint{font-size:12px}.panel{background:linear-gradient(145deg,#211e2b,#1a1823);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 14px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:19px;margin:0 0 10px}.status{padding:12px;border:1px solid var(--line);border-radius:10px;margin:14px 0}.status.error{border-color:#9b555e}.status.ok{border-color:#477d60}
+nav{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0}nav button.active{background:#49335e;border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}.record{background:#14121c;border:1px solid var(--line);border-radius:10px;padding:12px;min-width:0}.record h3{font-size:15px;margin:0 0 8px;overflow-wrap:anywhere}.record pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.5 ui-monospace,monospace;color:#d5cddd;margin:0;max-height:420px;overflow:auto}
+.hidden{display:none!important}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.grow{flex:1}.tag{font-size:11px;color:#dfc5ff;background:#382b49;padding:3px 8px;border-radius:20px}
+@media(max-width:600px){main{padding:14px}header{padding:12px 14px}}
+</style>
+</head>
+<body>
+<header><strong>✦ Solo<span style="color:var(--accent)">Quest</span> <span class="muted">/ Campaign records</span></strong><div class="row"><span id="updated" class="hint">Not loaded</span><button id="reload">Refresh</button><a href="index.html">Back to SoloQuest</a></div></header>
+<main>
+<h1>Campaign records</h1><p class="muted">Read-only view of the campaign's Actual Ledger stored in this GitHub repository.</p>
+<div id="status" class="status">Loading the Actual Ledger…</div>
+<div class="row"><span class="tag" id="source">Source: campaign/actual-ledger.json</span><span class="hint">The repository file is authoritative. This page never edits or overwrites it.</span></div>
+<nav id="tabs"></nav><section id="content"></section>
+<div class="panel" style="margin-top:18px"><h2>Ledger protection</h2><p class="hint">Campaign updates are made by the DM through the connected GitHub integration. Before replacing the Actual Ledger, the DM must validate the complete update, save a timestamped snapshot, write with the current file SHA, then fetch again and verify the saved contents. Failed updates remain pending and do not become authoritative.</p><p><a href="CAMPAIGN_LEDGER_PROTOCOL.md">Read the full ledger protection protocol</a></p></div>
+</main>
+<script>
+const RAW='https://raw.githubusercontent.com/Peeratsss/DNd/main/campaign/actual-ledger.json';
+const $=id=>document.getElementById(id);let ledger=null,active='overview';
+const aliases={
+ overview:['overview','summary','campaign','name','description','world','setting','ruleset','genre','tone','notes'],
+ character:['character','playerCharacter','player_character','characterSheet','character_sheet'],
+ inventory:['inventory','inventoryItems','inventory_items','equipment','gold','currency','resources'],
+ spells:['spells','spellbook','spellBook','abilities','features'],
+ quests:['quests','questLog','quest_log'],
+ map:['map','worldMap','world_map','locations','discoveredLocations'],
+ npcs:['npcs','NPCs','characters','relationships','factions'],
+ lore:['lore','facts','codex','worldLore','world_lore','campaignTerms','campaign_terms'],
+ journal:['journal','events','history','sessionLog','session_log'],
+ ledger:['ledger','characterProgress','character_progress','inventoryChanges','inventory_changes']
+};
+function pretty(k){return String(k).replace(/([a-z])([A-Z])/g,'$1 $2').replace(/[_-]+/g,' ').replace(/\b\w/g,c=>c.toUpperCase())}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){
+ const keys=Object.keys(ledger||{});const tabs=[['overview','Overview'],...Object.entries(aliases).filter(([k])=>k!=='overview').map(([k])=>[k,pretty(k)])];
+ $('tabs').innerHTML=tabs.map(([k,label])=>'<button data-tab="'+k+'" class="'+(active===k?'active':'')+'">'+label+'</button>').join('');
+ $('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{active=b.dataset.tab;render()});
+ let chosen=[];
+ if(active==='overview') chosen=keys.map(k=>[k,ledger[k]]);
+ else {const names=aliases[active]||[];chosen=keys.filter(k=>names.some(n=>n.toLowerCase()===k.toLowerCase())).map(k=>[k,ledger[k]]);if(!chosen.length)chosen=keys.filter(k=>{let x=k.toLowerCase();return x.includes(active)|| (active==='character'&&x.includes('char'))||(active==='inventory'&&/(item|equip|gold|coin|resource)/.test(x))||(active==='quests'&&x.includes('quest'))||(active==='map'&&/(map|location)/.test(x))||(active==='npcs'&&/(npc|relationship|faction)/.test(x))||(active==='lore'&&/(lore|fact|codex|term)/.test(x))||(active==='journal'&&/(journal|event|history)/.test(x))||(active==='spells'&&/(spell|ability|feature)/.test(x))}).map(k=>[k,ledger[k]])}
+ $('content').innerHTML=chosen.length?'<div class="grid">'+chosen.map(([k,v])=>'<article class="record"><h3>'+esc(pretty(k))+'</h3><pre>'+esc(typeof v==='string'?v:JSON.stringify(v,null,2))+'</pre></article>').join('')+'</div>':'<div class="panel muted">No matching records in this ledger.</div>';
+}
+async function load(){ $('status').className='status';$('status').textContent='Loading the Actual Ledger…';try{const r=await fetch(RAW+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error(r.status===404?'The Actual Ledger file has not been added yet.':'GitHub returned HTTP '+r.status);const data=await r.json();if(!data||typeof data!=='object'||Array.isArray(data))throw Error('The ledger root must be a JSON object.');ledger=data;$('status').className='status ok';$('status').textContent='Actual Ledger loaded successfully.';$('updated').textContent='Loaded '+new Date().toLocaleTimeString();render()}catch(e){ledger=null;$('status').className='status error';$('status').innerHTML='<strong>Ledger not available.</strong><br>'+esc(e.message)+'<br><br>The existing campaign has not been replaced or initialized. Export the current campaign from the old SoloQuest app and provide that JSON so it can be migrated without losing data.';$('content').innerHTML='';$('tabs').innerHTML='';$('updated').textContent='Load failed'}}
+$('reload').onclick=load;load();
+</script>
+</body></html>
