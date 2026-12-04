@@ -1,4 +1,10 @@
 {
   "version": 1,
-  "campaigns": []
+  "campaigns": [
+    {
+      "id": "arkana",
+      "name": "Arkana",
+      "path": "campaigns/arkana/actual-ledger.json"
+    }
+  ]
 }
