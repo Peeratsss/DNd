@@ -398,6 +398,10 @@
     {
       "type": "crew-contribution",
       "description": "Bogg voluntarily paid the unnamed raider captain 5 gold as rent for staying aboard. The captain accepted, saying he had not asked for rent and that Bogg already helps the crew while they help her. The mutual, voluntary arrangement remains unchanged. Bogg has 5 gold remaining."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "Bogg increased the speed of the stone orbiting around her neck and shoulders by 1 cm/s, keeping the same path and distance. Check: d20 15 + INT 2 = 17. She maintained the faster pace for several rotations without losing altitude or striking herself. This is a demonstrated refinement of controlled levitation, not a new spell, proficiency, or automatic mechanical bonus."
     }
   ],
   "lore": [],
@@ -444,7 +448,7 @@
     },
     {
       "title": "A rival pirate crew",
-      "summary": "Bogg agreed to join the raider crew on a raid against rival pirates reportedly operating south of these waters near a chain of rocky islands. The captain will scout first and notify Bogg when the target's location is confirmed. While waiting, Bogg trained Arkana control with a small stone under an older Ur engineer's guidance. Her first attempt wobbled and fell (10); her second was exceptionally steady (22). She then lifted two stones simultaneously (19), moved them independently, and made them orbit a shared center for several rotations (16). Attempts to reverse their orbit were imperfect (11, then 11); she caught the lagging stone before collision, but synchronized reversal remains unmastered. No new spell or mechanical proficiency was granted. Bogg also practiced holding a stone above her shoulder while walking around the deck and doing chores (d20 12 + INT 2 = 14); it dipped briefly while she lifted a crate, then she corrected it and continued. This is practice only, not a new spell or proficiency.",
+      "summary": "Bogg agreed to join the raider crew on a raid against rival pirates reportedly operating south of these waters near a chain of rocky islands. The captain will scout first and notify Bogg when the target's location is confirmed. While waiting, Bogg trained Arkana control with a small stone under an older Ur engineer's guidance. Her first attempt wobbled and fell (10); her second was exceptionally steady (22). She then lifted two stones simultaneously (19), moved them independently, and made them orbit a shared center for several rotations (16). Attempts to reverse their orbit were imperfect (11, then 11); she caught the lagging stone before collision, but synchronized reversal remains unmastered. No new spell or mechanical proficiency was granted. Bogg also practiced holding a stone above her shoulder while walking around the deck and doing chores (d20 12 + INT 2 = 14); it dipped briefly while she lifted a crate, then she corrected it and continued. This is practice only, not a new spell or proficiency. She then practiced a stone orbiting around her neck from shoulder to shoulder, completing several smooth rotations (d20 18 + INT 2 = 20). She increased its speed by 1 cm/s and maintained the faster pace for several rotations without losing altitude or striking herself (d20 15 + INT 2 = 17). This is practice only, not a new spell or proficiency.",
       "status": "Current; Bogg is aboard the raider vessel, practicing Arkana control while the captain scouts for the rival pirates."
     }
   ],
@@ -473,7 +477,8 @@
       "Checkpoint: Bogg agreed to raid a rival pirate crew reportedly operating south of the current waters near a chain of rocky islands. The captain will scout and notify Bogg when the target's location is confirmed. Bogg chose to train while waiting; do not assume a training focus or grant mechanical benefits until established.",
       "Checkpoint: Bogg practiced Arkana control by levitating a small stone. First attempt failed to maintain stability (d20 8 + INT 2 = 10); second attempt succeeded exceptionally (d20 20 + INT 2 = 22), holding the stone motionless. Record as demonstrated practice only; no new spell, proficiency, or automatic mechanical bonus.",
       "Checkpoint: Bogg's Arkana control practice progressed to handling two stones simultaneously (d20 17 + INT 2 = 19), moving them independently, and sustaining a shared-center orbit (d20 14 + INT 2 = 16). Two attempts to reverse the orbit were imperfect (both d20 9 + INT 2 = 11); she prevented a collision but has not achieved synchronized reversal. Practice only; no new spell, proficiency, or automatic mechanical bonus.",
-      "Checkpoint: Bogg voluntarily contributed 5 gold to the raider captain as rent; he accepted without changing their mutual arrangement. Currency is now 5 gold. Bogg practiced holding a levitating stone above her shoulder while walking and doing chores (d20 12 + INT 2 = 14); it dipped briefly while she lifted a crate, then she corrected it. Practice only; no new spell or proficiency."
+      "Checkpoint: Bogg voluntarily contributed 5 gold to the raider captain as rent; he accepted without changing their mutual arrangement. Currency is now 5 gold. Bogg practiced holding a levitating stone above her shoulder while walking and doing chores (d20 12 + INT 2 = 14); it dipped briefly while she lifted a crate, then she corrected it. Practice only; no new spell or proficiency.",
+      "Checkpoint: Bogg practiced guiding a levitating stone around her neck from shoulder to shoulder, completing several smooth rotations (d20 18 + INT 2 = 20). She increased its speed by 1 cm/s and maintained the faster pace for several rotations without losing altitude or striking herself (d20 15 + INT 2 = 17). These are demonstrated control refinements only; no new spell, proficiency, or automatic mechanical bonus."
     ]
   }
 }
