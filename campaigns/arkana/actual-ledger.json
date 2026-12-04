@@ -310,7 +310,7 @@
     },
     {
       "name": "Old Road clearing",
-      "status": "A clearing beyond the abandoned stone bridge. Bogg toppled the root-entwined stone structure and entered the underground chamber. The apparatus beneath was destroyed; the chamber suffered a major collapse. Bogg is currently unconscious during evacuation; Edrin is dragging her and Marek toward the cleared surface opening."
+      "status": "Current survey site. Bogg led Magistrate Corven and the prepared survey party to the clearing. The chamber entrance remains covered by shifted rubble, fresh soil, and broken stone. Two knocks sounded from beneath the rubble, matching the earlier unexplained knocking. The survey party stopped before the tree line and began preparing ropes and instruments. Bogg's attempt to levitate several pebbles in a spinning ring while walking was unstable (d20 7 + INT 2 = 9); most fell after collisions, though she caught the remaining floating stones. At the clearing, she successfully heated, fused, and reshaped pebbles into a rough, rapidly rotating stone cutting disc (d20 19 + INT 2 = 21). Its exact size, temperature, cutting effectiveness, and duration are untested. The knocking stopped during the attempt; no cause is known."
     },
     {
       "name": "Underground chamber beneath the Old Road",
@@ -541,6 +541,10 @@
     {
       "type": "white-signal-to-crew",
       "description": "Outside the island authority office, Bogg sent a white Light mote upward as an 'I'm okay' signal to the Manyfold Company. The control check was d20 20 + INT 2 = 22; the mote climbed high above the rooftops, remained bright and stable long enough to be seen from the harbor, and a faint white answering flash came from the direction of the ship. Corven observed the exchange. No further crew response or survey departure is established."
+    },
+    {
+      "type": "old-road-survey-and-stone-saw",
+      "description": "Bogg led Magistrate Corven's prepared survey party toward the Old Road clearing. While walking, she gathered roadside pebbles and attempted to maintain them in a spinning ring around herself. The control check was d20 7 + INT 2 = 9; the formation wobbled, two pebbles collided, and most stones fell, though Bogg caught the remaining floating stones before they fell. At the clearing, the survey party stopped before the tree line and prepared ropes, instruments, and a cautious approach. Two knocks sounded from beneath the rubble, matching the earlier report. Bogg then attempted to heat, fuse, and shape the pebbles into a rapidly rotating saw. The check was d20 19 + INT 2 = 21. She successfully fused and reshaped the stones into a rough, rapidly rotating stone cutting disc under controlled Arkana manipulation. Its exact dimensions, cutting effectiveness, temperature, and duration have not yet been tested. The deeper presence stopped knocking during the attempt; no cause is established."
     }
   ],
   "lore": [],
@@ -644,6 +648,11 @@
       "title": "White signal to the Manyfold Company",
       "summary": "Bogg sent a white Light mote upward from outside the authority office as an 'I'm okay' signal. Exceptional control (d20 20 + INT 2 = 22) sent it high above the rooftops and kept it visible; a faint white answering flash came from the direction of the Manyfold Company's ship. Corven witnessed the exchange.",
       "status": "Current; Bogg remains at the authority office in borrowed cloak and half-mask. The survey team is still being assembled; no departure or further crew communication is established."
+    },
+    {
+      "title": "Survey at the Old Road",
+      "summary": "Bogg led Magistrate Corven and the prepared survey party to the Old Road clearing. While walking, she tried to maintain several pebbles in a spinning ring (d20 7 + INT 2 = 9); the formation wobbled, two stones collided, and most fell. At the clearing, the group heard two knocks from beneath the rubble. Bogg then heated, fused, and reshaped pebbles into a rough, rapidly rotating stone cutting disc with strong control (d20 19 + INT 2 = 21).",
+      "status": "Current; the survey party is at the Old Road clearing before the rubble-covered chamber entrance. Bogg has a rough rotating stone disc under Arkana control; its cutting performance and stability over time are untested. The knocking stopped during the shaping attempt."
     }
   ],
   "terms": [],
@@ -692,7 +701,8 @@
       "Sleep checkpoint: Backed up the Actual Ledger before recording Bogg's sale of three batches of salt and three batches of ice, retention of two batches of each, use of one retained ice batch to chill beer for the crew celebration, and Bogg going to sleep. Garrick negotiated the sale, but no price or payment amount was stated; currency was not changed. One batch of ice and two batches of salt remain in retained stock.",
       "Checkpoint: Backed up the Actual Ledger before recording Bogg's return to The Lantern Archive, local confirmation that it is on the same island as the current unnamed port, her clarification that one gold came from the salt-and-ice sale, and her six-gold payment to the librarian. Currency is now 0 gold. Recorded her successful reshaping and cooling of a bent coin (d20 13 + INT 2 = 15); its metal, value, and relation to the payment remain unspecified.",
       "Checkpoint: Backed up the Actual Ledger before recording Bogg's detailed report to Magistrate Corven about the Old Road incident. The office had only logged animal disturbance / dangerous wildlife, with no investigation assignment or findings. Corven requested the original report and separate statements from Edrin and Marek, and is assembling a prepared survey team. Bogg agreed to accompany it, can lead them to the location, and warned the chamber may have collapsed during the fight. Bogg asked the authorities to inform the Manyfold Company that she is joining the investigation; notification remains pending. She is wearing Garrick's borrowed dark cloak and half-mask, which are to be returned.",
-      "Checkpoint: Backed up the Actual Ledger before recording Bogg's upward white Light-mote 'I'm okay' signal to the Manyfold Company (d20 20 + INT 2 = 22). The mote was visible from the harbor and a faint white answering flash came from the ship's direction. No further crew communication or survey departure is assumed."
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's upward white Light-mote 'I'm okay' signal to the Manyfold Company (d20 20 + INT 2 = 22). The mote was visible from the harbor and a faint white answering flash came from the ship's direction. No further crew communication or survey departure is assumed.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's arrival at the Old Road with Magistrate Corven's prepared survey party, her unstable multi-pebble orbit attempt (d20 7 + INT 2 = 9), the two knocks from beneath the rubble, and her successful creation of a rough rapidly rotating stone cutting disc from fused pebbles (d20 19 + INT 2 = 21). The disc's exact dimensions, temperature, cutting performance, and duration remain untested; the knocking stopped during the attempt."
     ]
   }
 }
