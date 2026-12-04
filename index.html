@@ -17,6 +17,8 @@
 <section class="view" id="view-saves"><h1>Saves & settings</h1><p class="sub">Campaigns are stored in this browser on this PC. Export backups regularly.</p><div class="grid2"><div class="panel"><h2>Campaign saves</h2><div id="saveList" class="save-list muted">No saved campaigns.</div></div><div class="panel"><h2>Backup & restore</h2><p class="hint">Export a JSON backup to move your campaign to another browser or PC.</p><div class="actions"><button class="primary" id="exportBackup">Export current campaign</button><button id="exportAll">Export all campaigns</button><label for="importFile"><button type="button">Import JSON backup</button></label><input class="hidden" id="importFile" type="file" accept="application/json,.json"></div><hr style="border-color:var(--line);margin:18px 0"><h3>Local data</h3><p class="hint">No account or server is used for campaign storage. Clearing browser site data can erase saves; keep a backup.</p><button class="danger" id="deleteAll">Delete all local campaigns</button></div></div></section>
 </main></div><footer>SoloQuest · Campaign data stays in this browser · No account required</footer><div id="toast" class="toast hidden"></div>
 <script>
+const KEY='soloquest_campaigns_v1',ACTIVE='soloquest_active_v1',$=id=>document.getElementById(id);let campaigns={},activeId=null,tool='floor',rolls=[];
+
 const DMSET='soloquest_dm_settings_v1';
 function readDmSettings(){try{return JSON.parse(localStorage.getItem(DMSET)||'{}')}catch(e){return {}}}
 function fillDmSettings(){let x=readDmSettings();$('dmEndpoint').value=x.endpoint||'http://localhost:11434/v1/chat/completions';$('dmModel').value=x.model||'dm:latest';$('dmApiKey').value=x.apiKey||'';$('dmExtra').value=x.extra||''}
@@ -31,7 +33,7 @@ $('sendDm').onclick=sendDm;$('dmInput').addEventListener('keydown',e=>{if(e.key=
 $('clearDmChat').onclick=()=>{if(!ensure())return;current().dmMessages=[];persist();renderDm();$('dmStatus').textContent='Conversation cleared.'};
 
 
-const KEY='soloquest_campaigns_v1',ACTIVE='soloquest_active_v1',$=id=>document.getElementById(id);let campaigns={},activeId=null,tool='floor',rolls=[];
+
 const blankMap=()=>Array.from({length:10},(_,y)=>Array.from({length:14},(_,x)=>(x===0||y===0||x===13||y===9)?'wall':'floor'));
 const blankCharacter=()=>({name:'',species:'',charClass:'',background:'',level:1,xp:0,str:10,dex:10,con:10,int:10,wis:10,cha:10,hp:10,maxHp:10,ac:10,speed:'30 ft',initiative:'+0',prof:'+2',skills:'',inventory:'',spells:'',personality:'',backstory:''});
 function freshCampaign(){return{id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),name:'',ruleset:'5e-srd',genre:'High fantasy',tone:'Heroic',startLevel:1,difficulty:'Balanced',worldDesc:'',houseRules:'',dmNotes:'',character:blankCharacter(),map:blankMap(),journal:[],rolls:[],updated:new Date().toISOString()}}
