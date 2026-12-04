@@ -132,6 +132,36 @@
           "pressureOrFuelLimits": "Not yet specified",
           "damageOrCombatBonuses": "Not yet specified"
         }
+      },
+      {
+        "name": "Dried meat and bread",
+        "quantity": 1,
+        "category": "Provisions",
+        "description": "A small bundle provided by the Farmers' Cooperative; exact quantity unspecified."
+      },
+      {
+        "name": "Waterskin",
+        "quantity": 1,
+        "category": "Provisions",
+        "description": "Filled with water; capacity unspecified."
+      },
+      {
+        "name": "Rope",
+        "quantity": 1,
+        "category": "Equipment",
+        "description": "A coil of rope provided by the Farmers' Cooperative; length unspecified."
+      },
+      {
+        "name": "Lantern oil",
+        "quantity": 1,
+        "category": "Supplies",
+        "description": "A small supply provided by the Farmers' Cooperative; volume unspecified."
+      },
+      {
+        "name": "Basic tool kit",
+        "quantity": 1,
+        "category": "Tools",
+        "description": "A basic kit loaned/provided by the Farmers' Cooperative; contents unspecified."
       }
     ],
     "equippedItems": [
@@ -163,7 +193,14 @@
     "conditions": [],
     "currency": null
   },
-  "quests": [],
+  "quests": [
+    {
+      "name": "Beasts Near the Old Road",
+      "description": "Investigate and deal with the creatures attacking livestock near an abandoned stone bridge in the woods east of the Farmers' Cooperative. At least three distinct sets of tracks have been found; exact number and species unknown. Two hunters who went to investigate have not returned. Finding them, preferably alive, is an additional priority.",
+      "status": "Accepted; Bogg has departed toward the Old Road.",
+      "reward": "25 gold for resolving the beast threat; Harlan promised an unspecified extra reward if both missing hunters are brought home alive. Partial payment may be discussed."
+    }
+  ],
   "npcs": [
     {
       "name": "Mother Veyra",
@@ -210,6 +247,10 @@
     {
       "name": "The Lantern Archive",
       "status": "Small stone library on an unnamed island port; Bogg is currently here after studying and practicing Manipulation Arkana."
+    },
+    {
+      "name": "Farmers' Cooperative",
+      "status": "Harlan provided Bogg with a small bundle of dried meat and bread, a filled waterskin, a coil of rope, a small supply of lantern oil, and a basic tool kit. Bogg has departed east toward the Old Road."
     }
   ],
   "events": [
@@ -272,6 +313,10 @@
     {
       "type": "service",
       "description": "The Lantern Archive librarian waived payment for Bogg's practice session after Bogg explained she had no money. Bogg said she hoped to return with gold she could manipulate. No currency was gained or spent."
+    },
+    {
+      "type": "quest-accepted",
+      "description": "Bogg accepted the Farmers' Cooperative request to investigate and deal with beasts attacking livestock near the abandoned stone bridge on the Old Road, and to look for two missing hunters. Harlan reported at least three distinct sets of tracks, including one considerably larger than the others; exact number and species remain unknown. Reward is 25 gold, with an unspecified extra reward promised personally by Harlan if both hunters are brought home alive. Harlan supplied a small bundle of dried meat and bread, a filled waterskin, a coil of rope, a small supply of lantern oil, and a basic tool kit. Bogg departed east toward the Old Road."
     }
   ],
   "lore": [],
@@ -295,6 +340,11 @@
       "title": "Lessons at The Lantern Archive",
       "summary": "Bogg found The Lantern Archive on an unnamed island port and studied The Art of Manipulation: Principles of Force, Motion, and Material Control. Under the guidance of its unnamed librarian, she practiced levitating a coin for several minutes, then struggled to maintain levitation while adding rotation. She also attempted to reshape the coin and later tried a compound technique involving vibration, heating, compression, and cooling; both attempts were unsuccessful. The librarian advised breaking the process into separate skills. Bogg had no money to pay, so the librarian waived the fee. Bogg said she hoped to return with gold she could manipulate.",
       "status": "Confirmed study and practice outcomes; Bogg remains at The Lantern Archive unless she chooses to leave."
+    },
+    {
+      "title": "The Old Road request",
+      "summary": "Bogg took the notice concerning beasts near the Old Road and spoke with Harlan at the Farmers' Cooperative. Harlan reported livestock attacks near an abandoned stone bridge about an hour east of the cooperative, at least three distinct sets of tracks, and two missing hunters last seen heading toward the bridge. The cooperative offers 25 gold for resolving the threat and an unspecified extra reward if both hunters are brought home alive. Harlan provided a small bundle of dried meat and bread, a filled waterskin, a coil of rope, a small supply of lantern oil, and a basic tool kit. Bogg set out east.",
+      "status": "Active; Bogg is traveling toward the Old Road."
     }
   ],
   "terms": [],
@@ -309,7 +359,8 @@
       "Session checkpoint saved after the opening raid sequence. The Drakanus vessel remains afloat but heavily damaged; the current battle outcome is unresolved.",
       "Sleep-triggered checkpoint: Bogg slept after the raid sequence and woke aboard the raider vessel at an unnamed dock; no unconfirmed rest recovery or elapsed duration was added.",
       "Checkpoint: Bogg accepted the captain's offer of mutual assistance and is being introduced to the crew. Awarded 100 XP for defeating the armored Drakanus commander; XP total is now 100.",
-      "Checkpoint: Recorded Bogg's Manipulation Arkana study and practice at The Lantern Archive, including roll outcomes and the librarian's waived fee. Currency remains unrecorded; no money was gained or spent."
+      "Checkpoint: Recorded Bogg's Manipulation Arkana study and practice at The Lantern Archive, including roll outcomes and the librarian's waived fee. Currency remains unrecorded; no money was gained or spent.",
+      "Checkpoint: Bogg accepted the Farmers' Cooperative beast-hunt request, agreed to look for two missing hunters, received basic provisions and equipment from Harlan, and departed east toward the Old Road. Exact quantities of supplies remain unspecified."
     ]
   }
 }
