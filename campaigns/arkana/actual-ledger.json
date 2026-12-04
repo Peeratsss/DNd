@@ -285,7 +285,7 @@
     },
     {
       "name": "Sheltered cove between two rocky islands",
-      "status": "Current operation: Bogg is aboard the larger rival pirate vessel, having infiltrated it unseen and descended to the lowest storage deck. Two crewmen are now alerted by a cracking noise from Bogg's partial attempt to drill through the deck with two rough stones; they are searching the storage deck. Rusk, Talla, and Bren separately infiltrated the smaller escort ship. Enemy crew numbers and readiness remain unknown."
+      "status": "Current operation: Bogg is aboard the larger rival pirate vessel on the lowest storage deck. After a partial attempt to drill through the deck with two rough stones split a plank and alerted two crewmen, Bogg successfully enclosed both crewmen in a Shield construct and compressed them together with overwhelming force (d20 20 + INT 2 = 22). Both are pinned and severely crushed; their exact injuries and whether they are alive are not yet established. The noise has carried through the ship and hurried footsteps are approaching from above. Rusk, Talla, and Bren separately infiltrated the smaller escort ship; their progress remains unknown."
     }
   ],
   "events": [
@@ -428,6 +428,10 @@
     {
       "type": "infiltration-and-sabotage",
       "description": "Bogg split from the advance party and infiltrated the larger rival pirate ship alone while Rusk, Talla, and Bren infiltrated the smaller escort. She climbed aboard unseen (Stealth d20 18 + DEX 0 = 18) and descended to the lowest storage deck, where two crewmen were occupied with a ledger and supply barrels. Unsure whether she had brought her two rough practice stones, Bogg made a memory check (d20 12 + INT 2 = 14) and recalled carrying both; she found them among her gear. She attempted to use the stones in a fast downward circular drilling motion to bore a human-sized hole through the deck. The attempt succeeded partially (d20 15 + INT 2 = 17): the stones gouged a widening circular groove and split one plank, but did not create a pass-through opening. The cracking noise drew the attention of both crewmen; they are now searching the storage deck. Bogg remains undetected at the last confirmed moment; exact positions and whether they have located her are unresolved."
+    },
+    {
+      "type": "combat",
+      "description": "On the lowest storage deck of the larger rival pirate vessel, Bogg used Shield to enclose two approaching crewmen and compress them together (d20 20 + INT 2 = 22). Both were pinned and severely crushed; their exact injuries and whether they survived remain unconfirmed. The noise carried through the ship, and hurried footsteps approached from above."
     }
   ],
   "lore": [],
@@ -512,7 +516,8 @@
       "Checkpoint: Bogg practiced guiding a levitating stone around her neck from shoulder to shoulder, completing several smooth rotations (d20 18 + INT 2 = 20). She increased its speed by 1 cm/s and maintained the faster pace for several rotations without losing altitude or striking herself (d20 15 + INT 2 = 17). These are demonstrated control refinements only; no new spell, proficiency, or automatic mechanical bonus.",
       "Checkpoint: Bogg continued a stone orbit around her neck and shoulders, completing several smooth rotations (d20 18 + INT 2 = 20), then increased its speed by 1 cm/s and maintained the faster pace (d20 15 + INT 2 = 17). She kept the stone moving while walking and doing chores (d20 12 + INT 2 = 14), correcting a brief dip. She continued the orbit for several hours, increasing speed by approximately 1 cm/s every hour or so; no exact final speed was established and no further check was rolled. No new spell, proficiency, or automatic mechanical bonus. Bogg is approaching the captain while maintaining the orbit; he has received a scout report about the rival pirates.",
       "Checkpoint: Confirmed the rival pirate cove and two enemy ships, recorded the agreed advance party and visual signal protocol, and recorded Bogg's first white Light-mote range practice (d20 13 + INT 2 = 15). The mote traveled straight toward the horizon and remained visible for several seconds; reliable range/duration, red coloration, and rising trajectory remain unestablished. A timestamped backup was created before updating the Actual Ledger.",
-      "Checkpoint: Backed up the ledger before recording Bogg's infiltration of the larger rival ship, confirmation that she carried both rough stones, and the partial drilling attempt that alerted two crewmen. No pass-through hole or discovery of Bogg is assumed."
+      "Checkpoint: Backed up the ledger before recording Bogg's infiltration of the larger rival ship, confirmation that she carried both rough stones, and the partial drilling attempt that alerted two crewmen. No pass-through hole or discovery of Bogg is assumed.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's successful Shield compression against the two crewmen aboard the larger rival ship (d20 20 + INT 2 = 22). Both are pinned and severely crushed, but survival is unconfirmed; footsteps are approaching from above."
     ]
   }
 }
