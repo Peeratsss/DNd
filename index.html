@@ -83,6 +83,34 @@ function generateCampaignStarter(){
  '- Personality, ideals, bonds & flaws: '+score('personality'),
  '- Backstory: '+score('backstory'),
  '',
+ '## GitHub Repository — Required Campaign Storage',
+ '',
+ 'Repository: https://github.com/Peeratsss/DNd',
+ '',
+ 'The GitHub repository is the permanent storage location for this campaign.',
+ '',
+ 'Before starting the campaign:',
+ '1. Access the GitHub repository using the available GitHub integration.',
+ '2. Read SOLOQUEST_DM_RULES.md and CAMPAIGN_LEDGER_PROTOCOL.md.',
+ '3. Inspect the existing repository structure and campaign registry, if present.',
+ '4. Check existing campaign folders to avoid overwriting or mixing campaigns.',
+ '5. Create a new, uniquely named campaign folder for this campaign, or select its existing folder if it has already been created.',
+ '6. Initialize that campaign folder’s actual-ledger.json only after I approve the starting setup.',
+ '',
+ 'During the campaign:',
+ '- Read this campaign’s actual-ledger.json before every player turn.',
+ '- Treat that file as the authoritative campaign record.',
+ '- After confirmed changes, update only this campaign’s ledger.',
+ '- Preserve all existing ledger information. Never replace it with a generated summary.',
+ '- Keep this campaign completely separate from every other campaign folder.',
+ '- Never modify another campaign’s files.',
+ '- Verify every GitHub save before treating the update as successful.',
+ '- If a save fails, leave the previous Actual Ledger untouched and report the failure.',
+ '',
+ 'If GitHub access is unavailable, explain that clearly. Do not pretend to have read or saved anything, and do not invent ledger contents.',
+ '',
+ 'The GitHub repository is the permanent source of truth, not the conversation history or a locally generated summary.',
+ '',
  '## Complete required Dungeon Master rules',
  SOLOQUEST_FULL_DM_RULES,
  '',
@@ -91,7 +119,7 @@ function generateCampaignStarter(){
  '',
  'This is a setup prompt, not an authoritative saved ledger. Create or select a separate campaign folder and initialize its Actual Ledger only after the campaign is approved.'
  ];
- $('campaignPromptOutput').value=out.join('\\n');$('copyCampaignPrompt').disabled=false;$('campaignPromptStatus').textContent='Ready. The complete DM rules and structured response format are included. Review, then copy into a new ChatGPT conversation.';toast('Campaign starter generated.');
+ $('campaignPromptOutput').value=out.join('\\n');$('copyCampaignPrompt').disabled=false;$('campaignPromptStatus').textContent='Ready. The GitHub repository instructions, complete DM rules, and structured response format are included. Review, then copy into a new ChatGPT conversation.';toast('Campaign starter generated.');
 }
 $('generateCampaignPrompt').onclick=generateCampaignStarter;
 $('copyCampaignPrompt').onclick=async()=>{let t=$('campaignPromptOutput').value;if(!t){toast('Generate the template first.');return}try{await navigator.clipboard.writeText(t);$('campaignPromptStatus').textContent='Copied! Paste it into a new ChatGPT conversation.';toast('Copied to clipboard.')}catch(e){$('campaignPromptOutput').focus();$('campaignPromptOutput').select();$('campaignPromptStatus').textContent='Clipboard access was blocked. The text is selected; press Ctrl+C to copy.';toast('Press Ctrl+C to copy the selected text.')}};
