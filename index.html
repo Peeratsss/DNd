@@ -109,7 +109,7 @@ function generateCampaignStarter(){
  '',
  'If the GitHub repository cannot be accessed automatically, first explain what is missing and ask me for permission to connect or authorize the GitHub integration, if that is what is required. Give me the specific authorization step or prompt to approve. Do not silently skip GitHub access, and do not ask me to make the repository public just to read it.',
  'If access still cannot be established after I approve or authorize it, explain that clearly. Do not pretend to have read or saved anything, and do not invent ledger contents.',
- 'A public repository can normally be read without granting write access, but creating or updating campaign files may require an authorized GitHub integration. Ask for the required permission before attempting those write actions.'
+ 'A public repository can normally be read without granting write access, but creating or updating campaign files may require an authorized GitHub integration. Ask for the required permission before attempting those write actions.',
  '',
  'The GitHub repository is the permanent source of truth, not the conversation history or a locally generated summary.',
  '',
@@ -157,7 +157,7 @@ function movePlayer(x,y){
  if(distance===0){toast('You are already there.');return}
  if(distance>limit){toast('Movement remaining this turn: '+remaining+' ft ('+limit+' tiles).');return}
  map[from.y][from.x]='floor';map[y][x]='player';c.map=map;if(combat?.active)combat.movementUsed=used+distance*5;c.updated=new Date().toISOString();
- $('movementStatus').textContent='Moved '+distance+' tile(s) · '+(distance*5)+' ft. '+(combat?.active?'Remaining this turn: '+Math.max(0,speed-(combat.movementUsed||0))+' ft.':'Speed limit per move: '+speed+' ft.');
+ const movementStatus=document.getElementById('movementStatus');if(movementStatus)movementStatus.textContent='Moved '+distance+' tile(s) · '+(distance*5)+' ft. '+(combat?.active?'Remaining this turn: '+Math.max(0,speed-(combat.movementUsed||0))+' ft.':'Speed limit per move: '+speed+' ft.');
  renderMap();persist();
 }
 function renderCombat(){
