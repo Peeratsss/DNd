@@ -56,7 +56,7 @@
     "ancestry": "Half-orc, half-human",
     "class": "Marksman Mage",
     "level": 1,
-    "experience": 0,
+    "experience": 100,
     "abilityScores": {
       "STR": 11,
       "DEX": 11,
@@ -169,9 +169,22 @@
       "name": "Mother Veyra",
       "description": "A rumored Gravebinder/necromancer said to work in the lower docks of Harshelands; Bogg has not met her.",
       "status": "Rumored; location and capabilities unverified."
+    },
+    {
+      "name": "Raider captain (unnamed)",
+      "description": "Captain of the raider vessel. Leads a mixed crew that takes contracts, escort work, salvage, and raids. Offered Bogg a place aboard without obligation.",
+      "status": "Met; Bogg accepted an open-ended working arrangement to help the crew in exchange for their help hunting the beasts she wants extinct."
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "parties": [
+        "Bogg Shogoth",
+        "Raider crew"
+      ],
+      "status": "New ally/crew association; Bogg agreed to help the crew when work calls, and the captain agreed to help her hunt the beasts. No ownership or obligation to remain."
+    }
+  ],
   "locations": [
     {
       "name": "Harshelands",
@@ -226,6 +239,18 @@
     {
       "type": "sleep-and-location",
       "description": "Bogg slept after the raid sequence and later woke aboard the raider vessel, which was moored at an unnamed dock. The exact dock, elapsed time, and any mechanical rest recovery have not been established."
+    },
+    {
+      "type": "xp-award",
+      "description": "Awarded Bogg 100 XP for defeating the armored Drakanus commander during the raid. This is a DM-awarded milestone reward for the significant enemy, not a previously recorded automatic XP calculation."
+    },
+    {
+      "type": "agreement",
+      "description": "Bogg told the captain she wants to make the beasts extinct and offered to help his crew. The captain offered mutual assistance without chains or ownership; Bogg accepted."
+    },
+    {
+      "type": "crew-introduction",
+      "description": "Bogg agreed to follow the captain to meet the crew. The captain's crew includes mostly Homonus, a few Orkathee, and a couple of Ur engineers; they take contracts, escort work, salvage, and raids, and do not take orders from any kingdom."
     }
   ],
   "lore": [],
@@ -239,6 +264,11 @@
       "title": "Rest and arrival at the docks",
       "summary": "After the battle sequence, Bogg slept. She later woke aboard the raider vessel at an unnamed dock. The exact port, elapsed time, and any mechanical rest recovery remain unspecified.",
       "status": "Confirmed sleep and current waking location."
+    },
+    {
+      "title": "Joining the raider crew",
+      "summary": "At the unnamed dock, Bogg spoke with the captain, said she wanted to make the beasts extinct, and offered to help the crew. The captain offered mutual assistance without ownership or obligation to stay. Bogg accepted and agreed to meet the crew.",
+      "status": "Confirmed agreement; crew introduction underway."
     }
   ],
   "terms": [],
@@ -251,7 +281,8 @@
       "Unspecified mechanics and personal character details are intentionally left undefined.",
       "Do not infer or invent changes to this ledger.",
       "Session checkpoint saved after the opening raid sequence. The Drakanus vessel remains afloat but heavily damaged; the current battle outcome is unresolved.",
-      "Sleep-triggered checkpoint: Bogg slept after the raid sequence and woke aboard the raider vessel at an unnamed dock; no unconfirmed rest recovery or elapsed duration was added."
+      "Sleep-triggered checkpoint: Bogg slept after the raid sequence and woke aboard the raider vessel at an unnamed dock; no unconfirmed rest recovery or elapsed duration was added.",
+      "Checkpoint: Bogg accepted the captain's offer of mutual assistance and is being introduced to the crew. Awarded 100 XP for defeating the armored Drakanus commander; XP total is now 100."
     ]
   }
 }
