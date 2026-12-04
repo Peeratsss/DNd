@@ -277,7 +277,7 @@
     },
     {
       "name": "Unnamed dock",
-      "status": "Current port area; the raider vessel is moored here. The specific port and city are not yet established. Bogg woke aboard the vessel after the Old Road incident."
+      "status": "Current port area; the raider vessel is moored here. The specific port and city are not yet established. Bogg woke aboard the vessel after the Old Road incident. Bogg has begun a commercial experiment with the Manyfold Company: the crew obtained five kegs of seawater. She processed one keg, extracting a substantial amount of coarse salt and freezing most of the remaining largely desalinated water into a substantial block of ice; a little concentrated brine and impurities remain. Four kegs of seawater are still unprocessed. Two of the three captured pirates had valid warrants and their bounties were collected; the third had no warrant and was released. The bounty payout amount, salt/ice quantities, buyers, and sale prices are not yet established."
     },
     {
       "name": "The Lantern Archive",
@@ -500,6 +500,10 @@
     {
       "type": "arkana-practice",
       "description": "As the Manyfold Company prepares to sail for the nearest port (estimated about one day's sailing), Bogg begins a new Arkana exercise: maintaining a levitating, rotating rock while repeatedly exciting and suppressing its internal molecular motion to alternate its temperature. The attempt and any result remain pending; no new spell, proficiency, or numeric bonus is assumed."
+    },
+    {
+      "type": "trade-experiment",
+      "description": "At the unnamed port, Bogg sent the rest of the Manyfold Company crew to verify and cash in the three captured pirates' bounties. Two had valid warrants and their bounties were collected; the third had no warrant and was released. The payout amount was not stated. At Bogg's instruction, the crew obtained five kegs of seawater. Bogg processed one keg by superheating the seawater and using Arkana to separate a substantial amount of coarse salt (d20 12 + INT 2 = 14); the salt was not perfectly pure. She then froze the largely desalinated remaining water (d20 17 + INT 2 = 19), producing a substantial block of ice with a little concentrated brine and impurities remaining. Four kegs of seawater remain unprocessed. The salt and ice are aboard/at the ship; exact quantities and sale prices are unknown. No sale or payment has yet occurred. This is demonstrated Arkana manipulation, not a new spell, proficiency, or numeric bonus."
     }
   ],
   "lore": [],
@@ -636,7 +640,8 @@
       "Checkpoint: Backed up the Actual Ledger before recording Bogg's white-hot gold manipulation beside the trapped pirate. She heated a gold coin through isolated vibration (13), brought it to white-hot partially molten state (18), and shaped it into a controlled rotating saw (22). The pirate remains trapped and alive; no cutting or rescue outcome is assumed.",
       "Checkpoint: Backed up the Actual Ledger before recording Bogg's successful controlled amputation of the trapped pirate's pinned leg using the white-hot rotating gold saw (d20 18 + INT 2 = 20). The pirate was freed; complete bleeding control, survival, and longer-term condition remain unresolved.",
       "Checkpoint: Backed up the Actual Ledger before recording the captain's name as Garrick Voss, Bogg's preferred nickname Bee, the proposed bounty-verification and release arrangement (accepted subject to identity and warrant checks), and the crew name Manyfold Company. Recorded one week of focused pebble practice (d20 15 + INT 2 = 17), establishing stable simultaneous levitation and rotation that continued unattended through sleep. No new spell, proficiency, or numeric bonus was granted.",
-      "Sleep checkpoint: backed up the Actual Ledger before recording Bogg's departure from the cove toward the nearest port (estimated about one day's sailing) and her new in-progress Arkana exercise combining levitation, rotation, and repeated excitation/suppression of molecular motion in a rock. No result, new spell, proficiency, or numeric bonus has been assumed."
+      "Sleep checkpoint: backed up the Actual Ledger before recording Bogg's departure from the cove toward the nearest port (estimated about one day's sailing) and her new in-progress Arkana exercise combining levitation, rotation, and repeated excitation/suppression of molecular motion in a rock. No result, new spell, proficiency, or numeric bonus has been assumed.",
+      "Checkpoint: Backed up the Actual Ledger before recording the port bounty results and Bogg's first salt-and-ice production experiment. Two captured pirates had valid warrants and their bounties were collected; the third had no warrant and was released, with payout amount unspecified. Five kegs of seawater were obtained; one was processed into a substantial amount of coarse salt and a substantial block of ice from the largely desalinated water (checks 14 and 19). Four kegs remain unprocessed. No sales, prices, or new spell/proficiency/bonus were assumed."
     ]
   }
 }
