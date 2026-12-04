@@ -123,8 +123,8 @@
         "name": "Steampunk Cutlass",
         "quantity": 1,
         "category": "Weapons",
-        "equipped": true,
-        "description": "A cutlass with a controllable hot-steam ejection mechanism. If the blade becomes lodged in a target or object, Bogg can trigger a controlled discharge of hot steam to forcefully propel the blade outward and help extract it.",
+        "equipped": false,
+        "description": "A cutlass with a controllable hot-steam ejection mechanism. It is currently left with the Ur engineers aboard the raider vessel for inspection and possible refill capsules; Bogg does not have it with her.",
         "properties": {
           "steamEjection": "Controllable",
           "triggerCondition": "Blade is lodged in a target or object",
@@ -167,12 +167,11 @@
         "name": "Wooden plank",
         "quantity": 1,
         "category": "Equipment",
-        "description": "A sturdy spare plank given to Bogg by Harlan at the Farmers' Cooperative; currently used as a riding platform for her Shield-propelled flight."
+        "description": "A sturdy spare plank given to Bogg by Harlan. Bogg used it as a Shield-propelled riding platform, then sent it crashing into the roadside near the Old Road bridge; it has not been recovered."
       }
     ],
     "equippedItems": [
-      "Runic Flintlock (offhand)",
-      "Steampunk Cutlass (main hand)"
+      "Runic Flintlock (offhand)"
     ],
     "spellbook": [
       {
@@ -203,7 +202,7 @@
     {
       "name": "Beasts Near the Old Road",
       "description": "Investigate and deal with the creatures attacking livestock near an abandoned stone bridge in the woods east of the Farmers' Cooperative. At least three distinct sets of tracks have been found; exact number and species unknown. Two hunters who went to investigate have not returned. Finding them, preferably alive, is an additional priority.",
-      "status": "Accepted; Bogg has departed toward the Old Road.",
+      "status": "Active; Bogg has reached a clearing beyond the abandoned bridge, toppled an old stone structure, and exposed an underground opening emitting a strong magical aura. The missing hunters and remaining creatures are unaccounted for.",
       "reward": "25 gold for resolving the beast threat; Harlan promised an unspecified extra reward if both missing hunters are brought home alive. Partial payment may be discussed."
     }
   ],
@@ -252,11 +251,15 @@
     },
     {
       "name": "The Lantern Archive",
-      "status": "Small stone library on an unnamed island port; Bogg is currently here after studying and practicing Manipulation Arkana."
+      "status": "Small stone library on an unnamed island port; Bogg studied and practiced Manipulation Arkana here before departing."
     },
     {
       "name": "Farmers' Cooperative",
-      "status": "Harlan provided provisions, rope, lantern oil, a basic tool kit, and a sturdy spare plank. Bogg departed east toward the Old Road bridge site riding the plank."
+      "status": "Harlan supplied provisions, rope, lantern oil, a basic tool kit, and a sturdy spare plank; Bogg departed east toward the Old Road."
+    },
+    {
+      "name": "Old Road clearing",
+      "status": "A small clearing beyond the abandoned stone bridge. Bogg toppled a root-entwined stone structure toward a rocky ravine, exposing an underground opening emitting a strong intermittent magical aura. The interior is unexplored."
     }
   ],
   "events": [
@@ -383,8 +386,8 @@
     },
     {
       "title": "The beast at the Old Bridge",
-      "summary": "Bogg arrived near the abandoned stone bridge riding a Shield-propelled plank, then sent the plank crashing ahead to make noise and draw out anything nearby. Detect Magic revealed faint residue on the bridge stones and a stronger intermittent aura in the woods beyond. Bogg hid behind a tree (Stealth 12), but a beast investigating the noise eventually spotted her. An attempted Shield entrapment failed, and a tiny Shield sphere aimed at the beast's throat missed once before reaching its throat on a second attempt (d20 13 + INT 2 = 15). Bogg fired at it twice while it struggled; both shots missed (totals 7 and 3). She released the Shield's compression force, allowing it to breathe again. A later shot while moving into deeper cover hit the beast in the head (d20 18 + DEX 0 = 18), and it went limp. Bogg reached thicker trees. A second, heavier creature approached through the woods and stopped nearby; its position and identity are unknown. Following the intermittent magical aura through the woods, Bogg reached a small clearing containing a roughly 2-meter-tall, 1.5-meter-wide old stone structure entwined in roots. A rocky slope and 5–6-meter drop lay about 12 meters to its left. Bogg tried to shove the structure toward the drop with a broad Shield construct; the first attempt failed (d20 4 + INT 2 = 6), dislodging a stone and triggering a brighter pulse and deep thump from beneath. On an all-out second attempt (d20 15 + INT 2 = 17), she tore the roots free and sent the structure tumbling down the slope. Its removal exposed a dark underground opening, from which the stronger magical aura appears to emanate.",
-      "status": "Active; first beast struck in the head and went limp; second creature was nearby; Bogg has reached a clearing and exposed an underground opening emitting a strong magical aura."
+      "summary": "Bogg arrived near the abandoned stone bridge riding a Shield-propelled plank, then sent the plank crashing ahead to make noise and draw out anything nearby. Detect Magic revealed faint residue on the bridge stones and a stronger intermittent magical presence beyond the bridge among the trees. Bogg hid behind a tree (Stealth 12), but a beast investigating the noise eventually spotted her. An attempted Shield entrapment failed; a tiny Shield sphere aimed at its throat missed once before reaching its throat on a second attempt (d20 13 + INT 2 = 15). Bogg released the compression force, then fired three follow-up shots: the first two missed (totals 7 and 3), while the third struck the beast in the head (d20 18 + DEX 0 = 18), leaving it limp. A second, heavier creature approached through the woods and stopped nearby; its identity and exact position remain unknown. Bogg used Detect Magic and detected a new, stronger magical signature moving slowly through the woods, then successfully sneaked toward the intermittent aura (Stealth 17). She reached a clearing containing a roughly 2-meter-tall, 1.5-meter-wide old stone structure entwined in roots. A rocky slope and 5–6-meter drop lay about 12 meters to its left. Her first attempt to shove the structure with a broad Shield construct failed (d20 4 + INT 2 = 6), dislodging a stone and triggering a brighter pulse and deep thump from beneath. On an all-out second attempt (d20 15 + INT 2 = 17), she tore the roots free and sent the structure tumbling down the slope. Its removal exposed a dark underground opening from which the stronger magical aura appears to emanate. Bogg has not entered the opening; its interior, the source of the thump, the second creature, and the missing hunters remain unresolved.",
+      "status": "Active; Bogg is at the exposed underground opening in the Old Road clearing. The first beast lies limp after a head shot; a second creature and the missing hunters remain unaccounted for."
     }
   ],
   "terms": [],
@@ -405,7 +408,8 @@
       "Checkpoint: Bogg obtained a spare wooden plank from Harlan and demonstrated low-altitude propulsion using a continuously pushing Shield construct. Stability practice was successful (d20 18 + INT 2 = 20); Bogg departed east toward the Old Road bridge site riding the plank. This is a demonstrated Shield application, not a new spell.",
       "Checkpoint: Recorded Bogg's approach to the Old Bridge, Detect Magic observations, successful concealment, failed entrapment, and two tiny Shield-sphere attacks. The second sphere reached the beast's throat (total 15); do not assume death or any further outcome until played.",
       "Checkpoint: Recorded Bogg's two missed follow-up shots, release of the tiny Shield's compression force, successful moving shot (d20 18 + DEX 0 = 18) that struck the first beast in the head and left it limp, and retreat into thicker tree cover. A second creature approached and stopped nearby; its identity and exact location remain unknown.",
-      "Checkpoint: Recorded Bogg's stealthy approach to the intermittent aura (Stealth 17), discovery of the rooted stone structure and nearby rocky ravine, failed initial shove (6), and successful all-out Shield manipulation (17) that toppled the structure down the slope and exposed an underground opening emitting a stronger magical aura."
+      "Checkpoint: Recorded Bogg's stealthy approach to the intermittent aura (Stealth 17), discovery of the rooted stone structure and nearby rocky ravine, failed initial shove (6), and successful all-out Shield manipulation (17) that toppled the structure down the slope and exposed an underground opening emitting a stronger magical aura.",
+      "Story reconciliation: Re-read the full Actual Ledger and updated stale campaign state. The Steampunk Cutlass remains with the Ur engineers and is not equipped or carried by Bogg; the wooden plank was crashed near the Old Road bridge and has not been recovered. Updated the quest, Old Road location, and journal to reflect Bogg's current position at the exposed underground opening. No unconfirmed creature deaths, hunter outcomes, or underground discoveries were added."
     ]
   }
 }
