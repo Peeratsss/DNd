@@ -198,13 +198,13 @@
     "conditions": [
       "Recovered consciousness after collapsing from a full-force Shield expansion during the escape. Exact HP and injuries remain unestablished."
     ],
-    "currency": "10 gold"
+    "currency": "5 gold"
   },
   "quests": [
     {
       "name": "Beasts Near the Old Road",
       "description": "Investigate and deal with the creatures attacking livestock near an abandoned stone bridge in the woods east of the Farmers' Cooperative. At least three distinct sets of tracks have been found; exact number and species unknown. Two hunters who went to investigate have not returned. Finding them, preferably alive, is an additional priority.",
-      "status": "Active; Bogg destroyed the underground apparatus and stopped the root growth, and both missing hunters, Edrin and Marek, were brought back alive. Bogg regained consciousness aboard the raider vessel at the docks, then visited Harlan at the Farmers' Cooperative. Harlan paid the promised 25 gold; Bogg returned 15 gold to the cooperative for those in need and kept 10 gold. Bogg requested help from the island's higher authorities because she does not know whether the deeper presence was stopped. The deeper knocking presence and remaining creatures remain unresolved.",
+      "status": "Active; Bogg destroyed the underground apparatus and stopped the root growth, and both missing hunters, Edrin and Marek, were brought back alive. Bogg regained consciousness aboard the raider vessel at the docks, then visited Harlan at the Farmers' Cooperative. Harlan paid the promised 25 gold; Bogg returned 15 gold to the cooperative for those in need and kept 10 gold initially; she later contributed 5 gold to the raider captain as voluntary rent, leaving 5 gold. Bogg requested help from the island's higher authorities because she does not know whether the deeper presence was stopped. The deeper knocking presence and remaining creatures remain unresolved.",
       "reward": "25 gold for resolving the beast threat; Harlan promised an unspecified extra reward if both missing hunters are brought home alive. Partial payment may be discussed."
     }
   ],
@@ -217,7 +217,7 @@
     {
       "name": "Raider captain (unnamed)",
       "description": "Captain of the raider vessel. Leads a mixed crew that takes contracts, escort work, salvage, and raids. Offered Bogg a place aboard without obligation.",
-      "status": "Met; Bogg accepted an open-ended working arrangement to help the crew in exchange for their help hunting the beasts she wants extinct."
+      "status": "Met; Bogg accepted an open-ended working arrangement to help the crew in exchange for their help hunting the beasts she wants extinct. Bogg voluntarily contributed 5 gold as rent; the captain accepted, noting he had not requested payment and that their mutual arrangement remains unchanged."
     },
     {
       "name": "Lantern Archive librarian (unnamed)",
@@ -251,7 +251,7 @@
     },
     {
       "name": "Raider vessel",
-      "status": "Moored at an unnamed dock. Bogg woke aboard after the Old Road incident, then went to the Farmers' Cooperative."
+      "status": "Moored at an unnamed dock. Bogg woke aboard after the Old Road incident, then went to the Farmers' Cooperative. Bogg is currently aboard, practicing levitation while doing chores; the captain is awaiting reports from scouts investigating rival pirates south of these waters."
     },
     {
       "name": "Massive Drakanus vessel",
@@ -390,6 +390,14 @@
     {
       "type": "arkana-practice",
       "description": "Bogg advanced her control practice with two stones under the older Ur engineer's guidance. She lifted and held both at once with d20 17 + INT 2 = 19, maintaining separate forces though one stone briefly dipped and trembled. She then moved them in opposite directions while keeping their height, successfully establishing separate movement. She next made them orbit a shared center with d20 14 + INT 2 = 16; after initial unevenness, she corrected their paths and maintained several smooth rotations at consistent height and spacing. Her first attempt to reverse the orbit was imperfect (d20 9 + INT 2 = 11): one stone reversed first while the other continued forward, disrupting spacing; she caught the second stone before collision. A second attempt to slow and reverse both together also produced a modest result (d20 9 + INT 2 = 11); she has not yet demonstrated a synchronized reversal. These are practice outcomes only, not a new spell, proficiency, or automatic mechanical bonus."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "Bogg practiced maintaining a levitating stone above her shoulder while walking around the ship and doing chores. Check: d20 12 + INT 2 = 14. The stone dipped when her attention shifted to lifting a crate, but she corrected it and maintained the hover while continuing her tasks. This demonstrates levitation while dividing attention, with minor drift; it grants no new spell, proficiency, or automatic mechanical bonus."
+    },
+    {
+      "type": "crew-contribution",
+      "description": "Bogg voluntarily paid the unnamed raider captain 5 gold as rent for staying aboard. The captain accepted, saying he had not asked for rent and that Bogg already helps the crew while they help her. The mutual, voluntary arrangement remains unchanged. Bogg has 5 gold remaining."
     }
   ],
   "lore": [],
@@ -436,8 +444,8 @@
     },
     {
       "title": "A rival pirate crew",
-      "summary": "Bogg agreed to join the raider crew on a raid against rival pirates reportedly operating south of these waters near a chain of rocky islands. The captain will scout first and notify Bogg when the target's location is confirmed. While waiting, Bogg trained Arkana control with a small stone under an older Ur engineer's guidance. Her first attempt wobbled and fell (10); her second was exceptionally steady (22). She then lifted two stones simultaneously (19), moved them independently, and made them orbit a shared center for several rotations (16). Attempts to reverse their orbit were imperfect (11, then 11); she caught the lagging stone before collision, but synchronized reversal remains unmastered. No new spell or mechanical proficiency was granted.",
-      "status": "Current; Bogg is aboard the raider vessel, training Arkana control while the captain scouts for the rival pirates."
+      "summary": "Bogg agreed to join the raider crew on a raid against rival pirates reportedly operating south of these waters near a chain of rocky islands. The captain will scout first and notify Bogg when the target's location is confirmed. While waiting, Bogg trained Arkana control with a small stone under an older Ur engineer's guidance. Her first attempt wobbled and fell (10); her second was exceptionally steady (22). She then lifted two stones simultaneously (19), moved them independently, and made them orbit a shared center for several rotations (16). Attempts to reverse their orbit were imperfect (11, then 11); she caught the lagging stone before collision, but synchronized reversal remains unmastered. No new spell or mechanical proficiency was granted. Bogg also practiced holding a stone above her shoulder while walking around the deck and doing chores (d20 12 + INT 2 = 14); it dipped briefly while she lifted a crate, then she corrected it and continued. This is practice only, not a new spell or proficiency.",
+      "status": "Current; Bogg is aboard the raider vessel, practicing Arkana control while the captain scouts for the rival pirates."
     }
   ],
   "terms": [],
@@ -464,7 +472,8 @@
       "Checkpoint: Bogg regained consciousness aboard the raider vessel at the docks after the Old Road collapse; no unconfirmed HP recovery or injuries were added. Harlan confirmed Edrin and Marek returned alive. Bogg received 25 gold, donated 15 gold back to the cooperative for those in need, and retained 10 gold. At Bogg's request, Harlan is contacting the island's higher authorities about the unresolved deeper presence beneath the Old Road. Bogg is now going to check on the hunters.",
       "Checkpoint: Bogg agreed to raid a rival pirate crew reportedly operating south of the current waters near a chain of rocky islands. The captain will scout and notify Bogg when the target's location is confirmed. Bogg chose to train while waiting; do not assume a training focus or grant mechanical benefits until established.",
       "Checkpoint: Bogg practiced Arkana control by levitating a small stone. First attempt failed to maintain stability (d20 8 + INT 2 = 10); second attempt succeeded exceptionally (d20 20 + INT 2 = 22), holding the stone motionless. Record as demonstrated practice only; no new spell, proficiency, or automatic mechanical bonus.",
-      "Checkpoint: Bogg's Arkana control practice progressed to handling two stones simultaneously (d20 17 + INT 2 = 19), moving them independently, and sustaining a shared-center orbit (d20 14 + INT 2 = 16). Two attempts to reverse the orbit were imperfect (both d20 9 + INT 2 = 11); she prevented a collision but has not achieved synchronized reversal. Practice only; no new spell, proficiency, or automatic mechanical bonus."
+      "Checkpoint: Bogg's Arkana control practice progressed to handling two stones simultaneously (d20 17 + INT 2 = 19), moving them independently, and sustaining a shared-center orbit (d20 14 + INT 2 = 16). Two attempts to reverse the orbit were imperfect (both d20 9 + INT 2 = 11); she prevented a collision but has not achieved synchronized reversal. Practice only; no new spell, proficiency, or automatic mechanical bonus.",
+      "Checkpoint: Bogg voluntarily contributed 5 gold to the raider captain as rent; he accepted without changing their mutual arrangement. Currency is now 5 gold. Bogg practiced holding a levitating stone above her shoulder while walking and doing chores (d20 12 + INT 2 = 14); it dipped briefly while she lifted a crate, then she corrected it. Practice only; no new spell or proficiency."
     ]
   }
 }
