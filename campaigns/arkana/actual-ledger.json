@@ -179,11 +179,15 @@
     },
     {
       "name": "Raider vessel",
-      "status": "Current location: upper deck during a raid against a massive Drakanus vessel."
+      "status": "Moored at an unnamed dock; Bogg woke aboard the vessel after sleeping."
     },
     {
       "name": "Massive Drakanus vessel",
       "status": "Enemy ship currently listing heavily after major hull damage and destruction of its steering assembly; still afloat at last observation."
+    },
+    {
+      "name": "Unnamed dock",
+      "status": "Current location; the raider vessel is moored here. The specific port and city are not yet established."
     }
   ],
   "events": [
@@ -218,6 +222,10 @@
     {
       "type": "npc-rumor",
       "description": "A grizzled raider told Bogg of Mother Veyra, a rumored Gravebinder in the lower docks of Harshelands."
+    },
+    {
+      "type": "sleep-and-location",
+      "description": "Bogg slept after the raid sequence and later woke aboard the raider vessel, which was moored at an unnamed dock. The exact dock, elapsed time, and any mechanical rest recovery have not been established."
     }
   ],
   "lore": [],
@@ -226,6 +234,11 @@
       "title": "Raid on the Drakanus vessel",
       "summary": "Bogg awoke aboard a raider ship during an attack on a massive Drakanus vessel. She equipped her Runic Flintlock in her offhand and Steampunk Cutlass in her main hand, reviewed Light, Shield, and Detect Magic, then used unconventional Arkana to damage the enemy hull and block a dark-energy blast. She activated her cutlass's steam mechanism to create fog, further damaged the enemy ship with a concentrated Shield construct, and used a grappling hook to tear away its steering assembly. She shot an armored commander in the head, killing him. During an attempted corpse retrieval, she secretly split the corpse with an internal Shield construct and kicked the remains into the water. A raider mentioned the rumored necromancer Mother Veyra in Harshelands.",
       "status": "Confirmed events; battle ongoing at last observation."
+    },
+    {
+      "title": "Rest and arrival at the docks",
+      "summary": "After the battle sequence, Bogg slept. She later woke aboard the raider vessel at an unnamed dock. The exact port, elapsed time, and any mechanical rest recovery remain unspecified.",
+      "status": "Confirmed sleep and current waking location."
     }
   ],
   "terms": [],
@@ -237,7 +250,8 @@
       "This is the initial Arkana ledger, not a copy of another campaign.",
       "Unspecified mechanics and personal character details are intentionally left undefined.",
       "Do not infer or invent changes to this ledger.",
-      "Session checkpoint saved after the opening raid sequence. The Drakanus vessel remains afloat but heavily damaged; the current battle outcome is unresolved."
+      "Session checkpoint saved after the opening raid sequence. The Drakanus vessel remains afloat but heavily damaged; the current battle outcome is unresolved.",
+      "Sleep-triggered checkpoint: Bogg slept after the raid sequence and woke aboard the raider vessel at an unnamed dock; no unconfirmed rest recovery or elapsed duration was added."
     ]
   }
 }
