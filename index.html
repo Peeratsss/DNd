@@ -42,8 +42,7 @@ async function sendDm(opening=false){
   if(!/^([1-9]|1[0-9]|20)$/.test(rawInput)){toast('Enter the number you rolled on your d20 (1–20).');return}
   let die=Number(rawInput),mod=Number(pending.modifier)||0,total=die+mod,dc=Number(pending.dc)||0,modText=(mod>=0?'+':'')+mod;
   userMessage='[Manual roll result] The player rolled a d20 and got '+die+'. The required check was '+pending.ability+' (DC '+dc+'), with modifier '+modText+'. Total: '+die+' '+modText+' = '+total+'. '+(total>=dc?'Success: the total meets or exceeds the DC.':'Failure: the total is below the DC.')+' Resolve the original action using this exact result and narrate the outcome. Do not ask for another roll.';
-  c.dmMessages.push({role:'user',content:'I rolled a d20: '+die+'.'});
-  c.dmMessages.push({role:'user',content:userMessage});
+  c.dmMessages.push({role:'user',content:'I rolled a d20: '+die+'. '+userMessage});
   c.pendingManualCheck=null;
  }else if(!opening){c.dmMessages.push({role:'user',content:rawInput});}
  if(opening){c.introRequested=true;persist();}
@@ -84,7 +83,7 @@ async function sendDm(opening=false){
  }finally{stopDmLive();$('sendDm').disabled=false;persist();}
 }
 $('sendDm').onclick=sendDm;$('dmInput').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendDm()}});
-$('clearDmChat').onclick=()=>{if(!ensure())return;current().dmMessages=[];persist();renderDm();$('dmStatus').textContent='Conversation cleared.'};
+$('clearDmChat').onclick=()=>{if(!ensure())return;current().dmMessages=[];current().pendingManualCheck=null;persist();renderDm();$('dmStatus').textContent='Conversation cleared.'};
 
 
 
