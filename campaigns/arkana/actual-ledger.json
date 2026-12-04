@@ -285,7 +285,7 @@
     },
     {
       "name": "Sheltered cove between two rocky islands",
-      "status": "Current operation: Bogg is concealed near crates on the lowest storage deck of the larger rival pirate vessel. Two crewmen were enclosed and severely crushed inside Shield, then dragged beneath the stairs and hidden under crates and canvas; Shield was collapsed. Their exact injuries and whether they are alive remain unconfirmed. A lantern-bearing pirate entered to investigate the damaged planks but did not discover Bogg or the concealed men; after searching, he left through the hatch. Bogg then used her two rough stones to drill through the lower hull (d20 14 + INT 2 = 16), creating a small breach through which seawater is now jetting and trickling into the compartment. A crewman shouted that water had entered and called for the bilge to be checked. The ship remains afloat; extent of flooding and crew response are unknown. Rusk, Talla, and Bren remain aboard the smaller escort ship; their progress is unknown."
+      "status": "Current operation: Bogg is concealed near crates on the lowest storage deck of the larger rival pirate vessel. Two crewmen were enclosed and severely crushed inside Shield, then dragged beneath the stairs and hidden under crates and canvas; Shield was collapsed. Their exact injuries and whether they are alive remain unconfirmed. A lantern-bearing pirate entered to investigate the damaged planks but did not discover Bogg or the concealed men; after searching, he left through the hatch. Bogg then used her two rough stones to drill through the lower hull (d20 14 + INT 2 = 16), creating a small breach through which seawater is now jetting and trickling into the compartment. A crewman shouted that water had entered and called for the bilge to be checked. The ship remains afloat; extent of flooding and crew response are unknown. Rusk, Talla, and Bren remain aboard the smaller escort ship; their progress is unknown. Bogg plunged into the accumulating water and attempted to use Shield as an anchor to drag the larger vessel downward and toward the smaller escort. The latest roll of d20 14 + INT 2 = 16 produced a powerful but insufficient pull: the hull groaned and the ship lurched/listed briefly, but its mass overwhelmed the construct's leverage. No meaningful movement toward the escort or sinking has been established. Bogg is in the flooded lower compartment; the hull breach remains small and water continues entering. Crew are responding to the leak; their exact positions are unknown."
     }
   ],
   "events": [
@@ -440,6 +440,10 @@
     {
       "type": "sabotage",
       "description": "Bogg resumed drilling with both rough stones, this time cutting through the outer hull beneath the lowest storage deck. Check: d20 14 + INT 2 = 16. The stones broke through the final layer, creating a small breach and allowing seawater to jet and trickle into the compartment. A crewman shouted that water was entering and called for the bilge to be checked. The ship remains afloat; flooding rate, damage extent, and crew response are not yet known."
+    },
+    {
+      "type": "arkana-sabotage",
+      "description": "Bogg plunged into the accumulating water and attempted to use Shield as an anchor to pull the larger pirate ship downward and toward the smaller escort. The player supplied d20 4, then 14; the later 14 was treated as the corrected/latest roll. Check: d20 14 + INT 2 = 16. The construct exerted a powerful pull; the hull groaned and the ship lurched/listed briefly, but the ship's mass overwhelmed the leverage. No meaningful movement toward the escort or sinking was established. Bogg remains in the flooded lower compartment, with the small hull breach still admitting water. Crew are responding to the leak; their positions are unknown."
     }
   ],
   "lore": [],
