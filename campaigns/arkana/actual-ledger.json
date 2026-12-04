@@ -331,6 +331,14 @@
     {
       "type": "departure",
       "description": "After practicing Shield-propelled plank flight, Bogg said goodbye to the Farmers' Cooperative and departed east toward the abandoned stone bridge site on the Old Road, riding the plank."
+    },
+    {
+      "type": "stealth",
+      "description": "Near the abandoned stone bridge, Bogg used Detect Magic and detected faint old residue on the bridge stones and a stronger intermittent magical presence beyond the bridge among the trees. She hid behind a tree; Stealth check d20 12 + DEX 0 = 12. A beast approached the crashed plank and did not initially spot her."
+    },
+    {
+      "type": "combat",
+      "description": "Bogg attempted to entrap the beast with a Shield construct; the attempt failed (d20 6 + INT 2 = 8), briefly catching its hindquarters before the construct fractured. The beast spotted Bogg. She then attempted to propel a rice-grain-sized Shield sphere into its throat; the first attempt clipped its teeth and burst apart (d20 9 + INT 2 = 11). On a second attempt, the same tiny construct successfully reached the beast's throat (d20 13 + INT 2 = 15), interrupting its charge. The creature's final condition and consequences remain to be resolved."
     }
   ],
   "lore": [],
@@ -364,6 +372,11 @@
       "title": "Shield-propelled plank flight",
       "summary": "Bogg asked Harlan for a spare plank, then formed a Shield construct beneath it and used continuous upward and forward force to ride it. She achieved initial stable low-altitude flight with d20 20 + INT 2 = 22. She then practiced maintaining control, keeping the plank low and steady and correcting small wobbles with d20 18 + INT 2 = 20. The practice demonstrated a novel propulsion application of Shield, requiring ongoing concentration. Bogg said goodbye to the farmers and departed east toward the Old Road bridge site.",
       "status": "Confirmed practice and departure; destination not yet reached."
+    },
+    {
+      "title": "The beast at the Old Bridge",
+      "summary": "Bogg arrived near the abandoned stone bridge riding a Shield-propelled plank, then sent the plank crashing ahead to make noise and draw out anything nearby. Detect Magic revealed faint residue on the bridge stones and a stronger intermittent aura in the woods beyond. Bogg hid behind a tree (Stealth 12), but a beast investigating the noise eventually spotted her. An attempted Shield entrapment failed, and a tiny Shield sphere aimed at the beast's throat missed once before reaching its throat on a second attempt (d20 13 + INT 2 = 15). The beast's condition and the outcome of this attack remain unresolved.",
+      "status": "Active encounter; beast's condition unresolved."
     }
   ],
   "terms": [],
@@ -381,7 +394,8 @@
       "Checkpoint: Recorded Bogg's Manipulation Arkana study and practice at The Lantern Archive, including roll outcomes and the librarian's waived fee. Currency remains unrecorded; no money was gained or spent.",
       "Checkpoint: Bogg accepted the Farmers' Cooperative beast-hunt request, agreed to look for two missing hunters, received basic provisions and equipment from Harlan, and departed east toward the Old Road. Exact quantities of supplies remain unspecified.",
       "Spellbook clarification: Reconfirmed and explicitly stored all three known spells in character.spellbook: Light (cantrip), Shield (level 1 reaction, +5 AC until start of Bogg's next turn, with documented unconventional applications demonstrated in play), and Detect Magic (level 1 ritual). No additional spells or spell slots were added.",
-      "Checkpoint: Bogg obtained a spare wooden plank from Harlan and demonstrated low-altitude propulsion using a continuously pushing Shield construct. Stability practice was successful (d20 18 + INT 2 = 20); Bogg departed east toward the Old Road bridge site riding the plank. This is a demonstrated Shield application, not a new spell."
+      "Checkpoint: Bogg obtained a spare wooden plank from Harlan and demonstrated low-altitude propulsion using a continuously pushing Shield construct. Stability practice was successful (d20 18 + INT 2 = 20); Bogg departed east toward the Old Road bridge site riding the plank. This is a demonstrated Shield application, not a new spell.",
+      "Checkpoint: Recorded Bogg's approach to the Old Bridge, Detect Magic observations, successful concealment, failed entrapment, and two tiny Shield-sphere attacks. The second sphere reached the beast's throat (total 15); do not assume death or any further outcome until played."
     ]
   }
 }
