@@ -168,6 +168,12 @@
         "quantity": 1,
         "category": "Equipment",
         "description": "A sturdy spare plank given to Bogg by Harlan. Bogg used it as a Shield-propelled riding platform, then sent it crashing into the roadside near the Old Road bridge; it has not been recovered."
+      },
+      {
+        "name": "Rough stones",
+        "quantity": 2,
+        "category": "Tools / practice objects",
+        "description": "Two palm-sized rough stones used for Arkana control practice; Bogg confirmed she brought both ashore and aboard the rival ship."
       }
     ],
     "equippedItems": [
@@ -279,7 +285,7 @@
     },
     {
       "name": "Sheltered cove between two rocky islands",
-      "status": "Reported by scouts as the location of two rival pirate ships south of the current waters: one larger raider vessel and one smaller escort. Armed lookouts were seen; enemy crew count and readiness are unknown. The enemy has not seen Bogg's vessel. Exact island names and coordinates are unknown."
+      "status": "Current operation: Bogg is aboard the larger rival pirate vessel, having infiltrated it unseen and descended to the lowest storage deck. Two crewmen are now alerted by a cracking noise from Bogg's partial attempt to drill through the deck with two rough stones; they are searching the storage deck. Rusk, Talla, and Bren separately infiltrated the smaller escort ship. Enemy crew numbers and readiness remain unknown."
     }
   ],
   "events": [
@@ -418,6 +424,10 @@
     {
       "type": "raid-planning",
       "description": "The captain confirmed a rival pirate position in a sheltered cove between two rocky islands south of the current waters. Two enemy ships were sighted: one larger raider vessel and one smaller escort, with armed lookouts; enemy crew numbers and readiness remain unknown. Bogg will join an advance sabotage party with Rusk (Orkathee raider, experienced climber and quiet movement), Talla (Homonus, knowledgeable about ship mechanisms), and Bren (Ur sailor, strong and capable with heavy obstacles). They plan to quietly damage ship equipment and withdraw before discovery while the main crew waits offshore. Signal plan: a white rising light means in position and ambush intact; a red rising light means compromised or in danger and calls for intervention. If no signal appears, the captain will use his judgment. Bogg has only practiced a white Light mote traveling straight outward toward the horizon; red coloration, rising trajectory, reliable range, and sustained signal duration are not yet established."
+    },
+    {
+      "type": "infiltration-and-sabotage",
+      "description": "Bogg split from the advance party and infiltrated the larger rival pirate ship alone while Rusk, Talla, and Bren infiltrated the smaller escort. She climbed aboard unseen (Stealth d20 18 + DEX 0 = 18) and descended to the lowest storage deck, where two crewmen were occupied with a ledger and supply barrels. Unsure whether she had brought her two rough practice stones, Bogg made a memory check (d20 12 + INT 2 = 14) and recalled carrying both; she found them among her gear. She attempted to use the stones in a fast downward circular drilling motion to bore a human-sized hole through the deck. The attempt succeeded partially (d20 15 + INT 2 = 17): the stones gouged a widening circular groove and split one plank, but did not create a pass-through opening. The cracking noise drew the attention of both crewmen; they are now searching the storage deck. Bogg remains undetected at the last confirmed moment; exact positions and whether they have located her are unresolved."
     }
   ],
   "lore": [],
@@ -466,6 +476,11 @@
       "title": "A rival pirate crew",
       "summary": "Bogg agreed to join the raider crew on a raid against rival pirates reportedly operating south of these waters near a chain of rocky islands. The captain will scout first and notify Bogg when the target's location is confirmed. While waiting, Bogg trained Arkana control with a small stone under an older Ur engineer's guidance. Her first attempt wobbled and fell (10); her second was exceptionally steady (22). She then lifted two stones simultaneously (19), moved them independently, and made them orbit a shared center for several rotations (16). Attempts to reverse their orbit were imperfect (11, then 11); she caught the lagging stone before collision, but synchronized reversal remains unmastered. No new spell or mechanical proficiency was granted. Bogg also practiced holding a stone above her shoulder while walking around the deck and doing chores (d20 12 + INT 2 = 14); it dipped briefly while she lifted a crate, then she corrected it and continued. This is practice only, not a new spell or proficiency. She then practiced a stone orbiting around her neck from shoulder to shoulder, completing several smooth rotations (d20 18 + INT 2 = 20). She increased its speed by 1 cm/s and maintained the faster pace for several rotations without losing altitude or striking herself (d20 15 + INT 2 = 17). This is practice only, not a new spell or proficiency. Bogg then refined a stone's orbit around her neck and shoulders (d20 18 + INT 2 = 20), increased its speed by 1 cm/s and maintained it for several rotations (d20 15 + INT 2 = 17), and kept it moving while walking around and doing chores (d20 12 + INT 2 = 14). She continued the orbit throughout the day, increasing speed by approximately 1 cm/s every hour or so; no final speed was measured. At the captain's call, she approached him while keeping the stone orbiting. The captain later confirmed the target is anchored in a sheltered cove between two rocky islands south of the current waters: one larger raider vessel and one smaller escort, with armed lookouts. Bogg proposed an advance sabotage party; the captain agreed to send Bogg with Rusk, Talla, and Bren while the main crew waits offshore. Their intent is to quietly damage equipment and withdraw before discovery. They agreed on white rising light for safe/in position and red rising light for danger/compromise; no signal leaves the captain to use his judgment. Bogg practiced sending a white Light mote straight toward the horizon, away from the cove (d20 13 + INT 2 = 15). It traveled steadily and remained visible for several seconds before fading into distance. Reliable range, duration, red coloration, and a rising trajectory remain unestablished.",
       "status": "Current; Bogg is aboard the raider vessel preparing the advance sabotage party. Signal practice has established a controlled outward white mote, but full signal reliability is not yet established."
+    },
+    {
+      "title": "Infiltration of the rival pirate ships",
+      "summary": "Bogg approached the larger rival ship alone while Rusk, Talla, and Bren infiltrated the smaller escort. She climbed aboard unseen (Stealth 18) and reached the lowest storage deck, where two crewmen were occupied. A memory check (14) established that she had brought both rough practice stones. She used them in a fast downward circular motion to drill a human-sized opening through the deck; the attempt partially succeeded (17), gouging a circular groove and splitting one plank but not breaking through. The noise alerted both crewmen, who began searching the storage deck. Bogg's exact position relative to them and whether she remains undiscovered are unresolved.",
+      "status": "Active; Bogg is on the lowest storage deck of the larger rival vessel. Two crewmen are searching after hearing the damaged planks."
     }
   ],
   "terms": [],
@@ -496,7 +511,8 @@
       "Checkpoint: Bogg voluntarily contributed 5 gold to the raider captain as rent; he accepted without changing their mutual arrangement. Currency is now 5 gold. Bogg practiced holding a levitating stone above her shoulder while walking and doing chores (d20 12 + INT 2 = 14); it dipped briefly while she lifted a crate, then she corrected it. Practice only; no new spell or proficiency.",
       "Checkpoint: Bogg practiced guiding a levitating stone around her neck from shoulder to shoulder, completing several smooth rotations (d20 18 + INT 2 = 20). She increased its speed by 1 cm/s and maintained the faster pace for several rotations without losing altitude or striking herself (d20 15 + INT 2 = 17). These are demonstrated control refinements only; no new spell, proficiency, or automatic mechanical bonus.",
       "Checkpoint: Bogg continued a stone orbit around her neck and shoulders, completing several smooth rotations (d20 18 + INT 2 = 20), then increased its speed by 1 cm/s and maintained the faster pace (d20 15 + INT 2 = 17). She kept the stone moving while walking and doing chores (d20 12 + INT 2 = 14), correcting a brief dip. She continued the orbit for several hours, increasing speed by approximately 1 cm/s every hour or so; no exact final speed was established and no further check was rolled. No new spell, proficiency, or automatic mechanical bonus. Bogg is approaching the captain while maintaining the orbit; he has received a scout report about the rival pirates.",
-      "Checkpoint: Confirmed the rival pirate cove and two enemy ships, recorded the agreed advance party and visual signal protocol, and recorded Bogg's first white Light-mote range practice (d20 13 + INT 2 = 15). The mote traveled straight toward the horizon and remained visible for several seconds; reliable range/duration, red coloration, and rising trajectory remain unestablished. A timestamped backup was created before updating the Actual Ledger."
+      "Checkpoint: Confirmed the rival pirate cove and two enemy ships, recorded the agreed advance party and visual signal protocol, and recorded Bogg's first white Light-mote range practice (d20 13 + INT 2 = 15). The mote traveled straight toward the horizon and remained visible for several seconds; reliable range/duration, red coloration, and rising trajectory remain unestablished. A timestamped backup was created before updating the Actual Ledger.",
+      "Checkpoint: Backed up the ledger before recording Bogg's infiltration of the larger rival ship, confirmation that she carried both rough stones, and the partial drilling attempt that alerted two crewmen. No pass-through hole or discovery of Bogg is assumed."
     ]
   }
 }
