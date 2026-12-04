@@ -339,6 +339,10 @@
     {
       "type": "combat",
       "description": "Bogg attempted to entrap the beast with a Shield construct; the attempt failed (d20 6 + INT 2 = 8), briefly catching its hindquarters before the construct fractured. The beast spotted Bogg. She then attempted to propel a rice-grain-sized Shield sphere into its throat; the first attempt clipped its teeth and burst apart (d20 9 + INT 2 = 11). On a second attempt, the same tiny construct successfully reached the beast's throat (d20 13 + INT 2 = 15), interrupting its charge. The creature's final condition and consequences remain to be resolved."
+    },
+    {
+      "type": "combat",
+      "description": "During the Old Road encounter, Bogg fired at the first beast while it was choking from the tiny Shield construct in its throat. The first follow-up shot missed (d20 7 + DEX 0 = 7). Bogg then released the construct's compression force, allowing the beast to cough and breathe again. While retreating toward cover, she fired a second follow-up shot that missed (d20 3 + DEX 0 = 3). On a later shot while moving farther into the woods, she rolled d20 18 + DEX 0 = 18; the bullet struck the beast in the head and it went limp. Bogg continued into thicker trees for cover. A second, heavier creature's footsteps approached and then stopped nearby; its location and identity remain unknown."
     }
   ],
   "lore": [],
@@ -375,8 +379,8 @@
     },
     {
       "title": "The beast at the Old Bridge",
-      "summary": "Bogg arrived near the abandoned stone bridge riding a Shield-propelled plank, then sent the plank crashing ahead to make noise and draw out anything nearby. Detect Magic revealed faint residue on the bridge stones and a stronger intermittent aura in the woods beyond. Bogg hid behind a tree (Stealth 12), but a beast investigating the noise eventually spotted her. An attempted Shield entrapment failed, and a tiny Shield sphere aimed at the beast's throat missed once before reaching its throat on a second attempt (d20 13 + INT 2 = 15). The beast's condition and the outcome of this attack remain unresolved.",
-      "status": "Active encounter; beast's condition unresolved."
+      "summary": "Bogg arrived near the abandoned stone bridge riding a Shield-propelled plank, then sent the plank crashing ahead to make noise and draw out anything nearby. Detect Magic revealed faint residue on the bridge stones and a stronger intermittent aura in the woods beyond. Bogg hid behind a tree (Stealth 12), but a beast investigating the noise eventually spotted her. An attempted Shield entrapment failed, and a tiny Shield sphere aimed at the beast's throat missed once before reaching its throat on a second attempt (d20 13 + INT 2 = 15). Bogg fired at it twice while it struggled; both shots missed (totals 7 and 3). She released the Shield's compression force, allowing it to breathe again. A later shot while moving into deeper cover hit the beast in the head (d20 18 + DEX 0 = 18), and it went limp. Bogg reached thicker trees. A second, heavier creature approached through the woods and stopped nearby; its position and identity are unknown.",
+      "status": "Active; first beast struck in the head and went limp; a second creature is nearby."
     }
   ],
   "terms": [],
@@ -395,7 +399,8 @@
       "Checkpoint: Bogg accepted the Farmers' Cooperative beast-hunt request, agreed to look for two missing hunters, received basic provisions and equipment from Harlan, and departed east toward the Old Road. Exact quantities of supplies remain unspecified.",
       "Spellbook clarification: Reconfirmed and explicitly stored all three known spells in character.spellbook: Light (cantrip), Shield (level 1 reaction, +5 AC until start of Bogg's next turn, with documented unconventional applications demonstrated in play), and Detect Magic (level 1 ritual). No additional spells or spell slots were added.",
       "Checkpoint: Bogg obtained a spare wooden plank from Harlan and demonstrated low-altitude propulsion using a continuously pushing Shield construct. Stability practice was successful (d20 18 + INT 2 = 20); Bogg departed east toward the Old Road bridge site riding the plank. This is a demonstrated Shield application, not a new spell.",
-      "Checkpoint: Recorded Bogg's approach to the Old Bridge, Detect Magic observations, successful concealment, failed entrapment, and two tiny Shield-sphere attacks. The second sphere reached the beast's throat (total 15); do not assume death or any further outcome until played."
+      "Checkpoint: Recorded Bogg's approach to the Old Bridge, Detect Magic observations, successful concealment, failed entrapment, and two tiny Shield-sphere attacks. The second sphere reached the beast's throat (total 15); do not assume death or any further outcome until played.",
+      "Checkpoint: Recorded Bogg's two missed follow-up shots, release of the tiny Shield's compression force, successful moving shot (d20 18 + DEX 0 = 18) that struck the first beast in the head and left it limp, and retreat into thicker tree cover. A second creature approached and stopped nearby; its identity and exact location remain unknown."
     ]
   }
 }
