@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "campaign": {
+    "id": "arkana",
+    "name": "Arkana",
+    "ruleset": "homebrew",
+    "genre": "dark fantasy",
+    "tone": "grim",
+    "difficulty": "balanced",
+    "startingLevel": 1,
+    "setting": {
+      "world": "A steampunk magic world",
+      "region": "Topland",
+      "magicSystems": {
+        "Arkana": "Common magic that bends, mends, and alters the building blocks of matter.",
+        "Drakanus": "Forbidden ancient magic that destroys matter; known uses include strength enhancement and powerful blasts."
+      },
+      "factions": [
+        {
+          "name": "Homonus",
+          "description": "Humans."
+        },
+        {
+          "name": "Orkathee",
+          "description": "Orks."
+        },
+        {
+          "name": "Ur",
+          "description": "Dwarves."
+        },
+        {
+          "name": "Nov'l",
+          "description": "Elves."
+        },
+        {
+          "name": "Drakus",
+          "description": "A newer faction that follows and worships the ancient ones; not a mixed-settlement faction."
+        }
+      ],
+      "settlementNotes": "Main cities correspond to the races. Mixed-race settlements exist for all groups except Drakus.",
+      "languageNotes": {
+        "Orkish": "Vocabulary uses many K and Z sounds.",
+        "Human": "Ordinary human languages.",
+        "DwarvenAndElven": "Languages adjacent to the Ancient tongue.",
+        "Drakus": "A language older than the oldest recorded dwarven and elven kingdom records."
+      },
+      "worldRules": [
+        "Use d20 rolls where appropriate.",
+        "The player character can die.",
+        "The world is dangerous and actively threatens the character."
+      ]
+    }
+  },
+  "character": {
+    "name": "Bogg Shogoth",
+    "ancestry": "Half-orc, half-human",
+    "class": "Marksman Mage",
+    "level": 1,
+    "experience": 0,
+    "abilityScores": {
+      "STR": 11,
+      "DEX": 11,
+      "CON": 8,
+      "INT": 15,
+      "WIS": 10,
+      "CHA": 15
+    },
+    "hitPoints": {
+      "current": 10,
+      "maximum": 10
+    },
+    "armorClass": 10,
+    "speed": 30,
+    "initiative": 0,
+    "proficiencyBonus": 2,
+    "statGeneration": "pointbuy",
+    "skillsAndSpecializations": [
+      {
+        "name": "Pickpocketing",
+        "type": "skill concept",
+        "mechanicalProficiency": "not yet specified"
+      },
+      {
+        "name": "Stealth",
+        "type": "skill concept",
+        "mechanicalProficiency": "not yet specified"
+      },
+      {
+        "name": "Unconventional use of Arkana",
+        "type": "custom specialization",
+        "mechanicalBenefits": "not yet defined"
+      },
+      {
+        "name": "Advanced Marksman",
+        "type": "custom specialization",
+        "mechanicalBenefits": "not yet defined"
+      }
+    ],
+    "personality": null,
+    "ideals": null,
+    "bonds": null,
+    "flaws": null,
+    "backstory": {
+      "established": [
+        "Bogg was orphaned by a raid involving a Drakanus user.",
+        "She taught herself Arkana in the Harshelands by watching mages, sneaking into libraries, and learning through trial and error.",
+        "Her method of using Arkana differs from conventional practitioners.",
+        "She does not know who was responsible for the raid."
+      ],
+      "unresolved": [
+        "Further details of the raid and her early life."
+      ]
+    },
+    "inventory": [
+      {
+        "name": "Runic Flintlock",
+        "quantity": 1,
+        "category": "Weapons",
+        "equipped": false,
+        "properties": "Not yet specified."
+      },
+      {
+        "name": "Steampunk Cutlass",
+        "quantity": 1,
+        "category": "Weapons",
+        "equipped": false,
+        "description": "A cutlass with a controllable hot-steam ejection mechanism. If the blade becomes lodged in a target or object, Bogg can trigger a controlled discharge of hot steam to forcefully propel the blade outward and help extract it.",
+        "properties": {
+          "steamEjection": "Controllable",
+          "triggerCondition": "Blade is lodged in a target or object",
+          "effect": "Forcefully propels the blade outward to assist extraction",
+          "pressureOrFuelLimits": "Not yet specified",
+          "damageOrCombatBonuses": "Not yet specified"
+        }
+      }
+    ],
+    "equippedItems": [],
+    "spellbook": [],
+    "spellSlots": [],
+    "classFeatures": [],
+    "limitedUseResources": [],
+    "conditions": [],
+    "currency": null
+  },
+  "quests": [],
+  "npcs": [],
+  "relationships": [],
+  "locations": [
+    {
+      "name": "Harshelands",
+      "status": "Known from backstory; current starting position within the region not yet established."
+    }
+  ],
+  "events": [
+    {
+      "type": "character-background",
+      "description": "Bogg was orphaned by a raid involving a Drakanus user."
+    }
+  ],
+  "lore": [],
+  "journal": [],
+  "terms": [],
+  "sceneMap": null,
+  "metadata": {
+    "initialized": true,
+    "status": "starting-character-record",
+    "notes": [
+      "This is the initial Arkana ledger, not a copy of another campaign.",
+      "Unspecified mechanics and personal character details are intentionally left undefined.",
+      "Do not infer or invent changes to this ledger."
+    ]
+  }
+}
