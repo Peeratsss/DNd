@@ -174,6 +174,11 @@
       "name": "Raider captain (unnamed)",
       "description": "Captain of the raider vessel. Leads a mixed crew that takes contracts, escort work, salvage, and raids. Offered Bogg a place aboard without obligation.",
       "status": "Met; Bogg accepted an open-ended working arrangement to help the crew in exchange for their help hunting the beasts she wants extinct."
+    },
+    {
+      "name": "Lantern Archive librarian (unnamed)",
+      "description": "A middle-aged Homonus woman who guided Bogg through practical exercises in Manipulation Arkana.",
+      "status": "Met; gave Bogg practice guidance and waived payment for the session."
     }
   ],
   "relationships": [
@@ -201,6 +206,10 @@
     {
       "name": "Unnamed dock",
       "status": "Current location; the raider vessel is moored here. The specific port and city are not yet established."
+    },
+    {
+      "name": "The Lantern Archive",
+      "status": "Small stone library on an unnamed island port; Bogg is currently here after studying and practicing Manipulation Arkana."
     }
   ],
   "events": [
@@ -251,6 +260,18 @@
     {
       "type": "crew-introduction",
       "description": "Bogg agreed to follow the captain to meet the crew. The captain's crew includes mostly Homonus, a few Orkathee, and a couple of Ur engineers; they take contracts, escort work, salvage, and raids, and do not take orders from any kingdom."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "At The Lantern Archive, Bogg practiced Manipulation Arkana with a metal coin. She demonstrated sustained levitation for several minutes with d20 18 + INT 2 = 20. A later attempt to maintain levitation while spinning the coin failed with d20 8 + INT 2 = 10; the coin wobbled and fell."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "Bogg attempted structural manipulation to compress a coin into a sphere. The attempt failed with d20 7 + INT 2 = 9, leaving the coin misshapen. She then attempted a compound process involving vibration, heating, compression, and cooling; it failed with d20 2 + INT 2 = 4, causing uneven heating and a small fleck of hot metal to break away. The librarian advised practicing the component techniques separately."
+    },
+    {
+      "type": "service",
+      "description": "The Lantern Archive librarian waived payment for Bogg's practice session after Bogg explained she had no money. Bogg said she hoped to return with gold she could manipulate. No currency was gained or spent."
     }
   ],
   "lore": [],
@@ -269,6 +290,11 @@
       "title": "Joining the raider crew",
       "summary": "At the unnamed dock, Bogg spoke with the captain, said she wanted to make the beasts extinct, and offered to help the crew. The captain offered mutual assistance without ownership or obligation to stay. Bogg accepted and agreed to meet the crew.",
       "status": "Confirmed agreement; crew introduction underway."
+    },
+    {
+      "title": "Lessons at The Lantern Archive",
+      "summary": "Bogg found The Lantern Archive on an unnamed island port and studied The Art of Manipulation: Principles of Force, Motion, and Material Control. Under the guidance of its unnamed librarian, she practiced levitating a coin for several minutes, then struggled to maintain levitation while adding rotation. She also attempted to reshape the coin and later tried a compound technique involving vibration, heating, compression, and cooling; both attempts were unsuccessful. The librarian advised breaking the process into separate skills. Bogg had no money to pay, so the librarian waived the fee. Bogg said she hoped to return with gold she could manipulate.",
+      "status": "Confirmed study and practice outcomes; Bogg remains at The Lantern Archive unless she chooses to leave."
     }
   ],
   "terms": [],
@@ -282,7 +308,8 @@
       "Do not infer or invent changes to this ledger.",
       "Session checkpoint saved after the opening raid sequence. The Drakanus vessel remains afloat but heavily damaged; the current battle outcome is unresolved.",
       "Sleep-triggered checkpoint: Bogg slept after the raid sequence and woke aboard the raider vessel at an unnamed dock; no unconfirmed rest recovery or elapsed duration was added.",
-      "Checkpoint: Bogg accepted the captain's offer of mutual assistance and is being introduced to the crew. Awarded 100 XP for defeating the armored Drakanus commander; XP total is now 100."
+      "Checkpoint: Bogg accepted the captain's offer of mutual assistance and is being introduced to the crew. Awarded 100 XP for defeating the armored Drakanus commander; XP total is now 100.",
+      "Checkpoint: Recorded Bogg's Manipulation Arkana study and practice at The Lantern Archive, including roll outcomes and the librarian's waived fee. Currency remains unrecorded; no money was gained or spent."
     ]
   }
 }
