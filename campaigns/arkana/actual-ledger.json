@@ -195,14 +195,16 @@
     "spellSlots": [],
     "classFeatures": [],
     "limitedUseResources": [],
-    "conditions": [],
+    "conditions": [
+      "Unconscious; collapsed after sustaining a full-force Shield expansion to clear the underground exit. Breathing; exact HP and damage are not established."
+    ],
     "currency": null
   },
   "quests": [
     {
       "name": "Beasts Near the Old Road",
       "description": "Investigate and deal with the creatures attacking livestock near an abandoned stone bridge in the woods east of the Farmers' Cooperative. At least three distinct sets of tracks have been found; exact number and species unknown. Two hunters who went to investigate have not returned. Finding them, preferably alive, is an additional priority.",
-      "status": "Active; Bogg has reached a clearing beyond the abandoned bridge, toppled an old stone structure, and exposed an underground opening emitting a strong magical aura. The missing hunters and remaining creatures are unaccounted for.",
+      "status": "Active; Bogg destroyed the underground apparatus and stopped the root growth, found missing hunters Edrin and Marek alive, and fought a large magical beast at the chamber exit. The chamber collapsed after Bogg cleared the opening with Shield. Bogg is unconscious; Edrin is conscious and attempting to evacuate Bogg and Marek. The deeper knocking presence and other creatures remain unresolved.",
       "reward": "25 gold for resolving the beast threat; Harlan promised an unspecified extra reward if both missing hunters are brought home alive. Partial payment may be discussed."
     }
   ],
@@ -221,6 +223,16 @@
       "name": "Lantern Archive librarian (unnamed)",
       "description": "A middle-aged Homonus woman who guided Bogg through practical exercises in Manipulation Arkana.",
       "status": "Met; gave Bogg practice guidance and waived payment for the session."
+    },
+    {
+      "name": "Edrin",
+      "description": "One of the two missing hunters found underground beneath the Old Road clearing. His companion is Marek.",
+      "status": "Alive; conscious but injured and exhausted. Tethered to Bogg with the cooperative rope; currently attempting to get Bogg and Marek out of the collapsing chamber."
+    },
+    {
+      "name": "Marek",
+      "description": "One of the two missing hunters found face-down beside the strange metal apparatus underground.",
+      "status": "Alive but unconscious/weak; roots had been spreading around him. Freed when Bogg destroyed the apparatus. Tethered to Bogg and Edrin."
     }
   ],
   "relationships": [
@@ -259,7 +271,11 @@
     },
     {
       "name": "Old Road clearing",
-      "status": "A small clearing beyond the abandoned stone bridge. Bogg toppled a root-entwined stone structure toward a rocky ravine, exposing an underground opening emitting a strong intermittent magical aura. The interior is unexplored."
+      "status": "A clearing beyond the abandoned stone bridge. Bogg toppled the root-entwined stone structure and entered the underground chamber. The apparatus beneath was destroyed; the chamber suffered a major collapse. Bogg is currently unconscious during evacuation; Edrin is dragging her and Marek toward the cleared surface opening."
+    },
+    {
+      "name": "Underground chamber beneath the Old Road",
+      "status": "The circular stone door was forced out of its frame. Bogg found Edrin and Marek beside a root-entangled metal apparatus. Bogg encased and crushed the apparatus with Shield, stopping the roots; a deeper unknown presence continued knocking. Bogg then forced the ceiling upward to create an exit, fought the large beast at the opening, and caused a major collapse. The chamber is now heavily damaged and unstable."
     }
   ],
   "events": [
@@ -350,6 +366,14 @@
     {
       "type": "environment",
       "description": "At the clearing beyond the Old Road bridge, Bogg attempted to shove the old stone structure toward the rocky ravine using a broad Shield construct. The first attempt failed (d20 4 + INT 2 = 6), shifting a few stones and breaking off a chunk that rolled down the slope; the magical aura beneath the structure pulsed brighter and a deep thump came from below. Bogg then committed everything to a second attempt. The all-out manipulation succeeded (d20 15 + INT 2 = 17): the roots tore loose, the structure broke free, slid toward the drop, and tumbled down the slope. Its removal exposed a dark underground opening beneath the roots. The intermittent magical aura is now much stronger and appears to come from inside. The interior and what caused the thump remain unknown."
+    },
+    {
+      "type": "underground-discovery",
+      "description": "Behind the circular stone door beneath the Old Road clearing, Bogg found two missing hunters: Edrin, slumped but conscious, and Marek, face-down and barely responsive beside a strange metal apparatus. Dark root-like growths were spreading around the apparatus and Marek. Edrin said they had found the source beneath the Old Road; Marek touched it and the growth began. The apparatus emitted magical pulses and metallic clicks. Bogg formed a Shield shell around it and compressed it with full effort (d20 19 + INT 2 = 21), crushing the apparatus and stopping the roots. A deeper, unidentified presence continued knocking from below."
+    },
+    {
+      "type": "combat-and-escape",
+      "description": "Bogg forced the chamber ceiling upward with Shield (d20 14 + INT 2 = 16), opening an exit to the surface. A large magical beast appeared at the opening. Bogg shot it in the head; it was struck but remained active. She then propelled a tiny Shield sphere into its throat and expanded it, forcing the beast to recoil and fall outside the opening; the construct destabilized and burst. Bogg then shot the beast again in the head (d20 15 + DEX 0 = 15), after which it collapsed motionless. Bogg attempted to propel herself, Edrin, and Marek upward on a Shield platform, but the attempt critically failed (d20 1 + INT 2 = 3); the construct tilted and fractured, and all three fell back onto the chamber floor. Bogg next encased all three in a Shield sphere and expanded outward with full force (d20 14 + INT 2 = 16), clearing debris and throwing the beast's body away from the opening while the chamber collapsed around the shell. The exit was cleared and the Shield held temporarily. Bogg then lost consciousness. Edrin caught her; Bogg was breathing. Edrin and Marek were still alive, and all three were tethered together with Bogg's rope. Edrin began dragging them toward the opening. Bogg's exact HP, injuries, and the beast's confirmed death are not established."
     }
   ],
   "lore": [],
@@ -386,8 +410,8 @@
     },
     {
       "title": "The beast at the Old Bridge",
-      "summary": "Bogg arrived near the abandoned stone bridge riding a Shield-propelled plank, then sent the plank crashing ahead to make noise and draw out anything nearby. Detect Magic revealed faint residue on the bridge stones and a stronger intermittent magical presence beyond the bridge among the trees. Bogg hid behind a tree (Stealth 12), but a beast investigating the noise eventually spotted her. An attempted Shield entrapment failed; a tiny Shield sphere aimed at its throat missed once before reaching its throat on a second attempt (d20 13 + INT 2 = 15). Bogg released the compression force, then fired three follow-up shots: the first two missed (totals 7 and 3), while the third struck the beast in the head (d20 18 + DEX 0 = 18), leaving it limp. A second, heavier creature approached through the woods and stopped nearby; its identity and exact position remain unknown. Bogg used Detect Magic and detected a new, stronger magical signature moving slowly through the woods, then successfully sneaked toward the intermittent aura (Stealth 17). She reached a clearing containing a roughly 2-meter-tall, 1.5-meter-wide old stone structure entwined in roots. A rocky slope and 5–6-meter drop lay about 12 meters to its left. Her first attempt to shove the structure with a broad Shield construct failed (d20 4 + INT 2 = 6), dislodging a stone and triggering a brighter pulse and deep thump from beneath. On an all-out second attempt (d20 15 + INT 2 = 17), she tore the roots free and sent the structure tumbling down the slope. Its removal exposed a dark underground opening from which the stronger magical aura appears to emanate. Bogg has not entered the opening; its interior, the source of the thump, the second creature, and the missing hunters remain unresolved.",
-      "status": "Active; Bogg is at the exposed underground opening in the Old Road clearing. The first beast lies limp after a head shot; a second creature and the missing hunters remain unaccounted for."
+      "summary": "Bogg arrived near the abandoned stone bridge riding a Shield-propelled plank, then sent the plank crashing ahead to make noise and draw out anything nearby. Detect Magic revealed faint residue on the bridge stones and a stronger intermittent magical presence beyond the bridge among the trees. Bogg hid behind a tree (Stealth 12), but a beast investigating the noise eventually spotted her. An attempted Shield entrapment failed; a tiny Shield sphere aimed at its throat missed once before reaching its throat on a second attempt (d20 13 + INT 2 = 15). Bogg released the compression force, then fired three follow-up shots: the first two missed (totals 7 and 3), while the third struck the beast in the head (d20 18 + DEX 0 = 18), leaving it limp. A second, heavier creature approached through the woods and stopped nearby; its identity and exact position remain unknown. Bogg used Detect Magic and detected a new, stronger magical signature moving slowly through the woods, then successfully sneaked toward the intermittent aura (Stealth 17). She reached a clearing containing a roughly 2-meter-tall, 1.5-meter-wide old stone structure entwined in roots. A rocky slope and 5–6-meter drop lay about 12 meters to its left. Her first attempt to shove the structure with a broad Shield construct failed (d20 4 + INT 2 = 6), dislodging a stone and triggering a brighter pulse and deep thump from beneath. On an all-out second attempt (d20 15 + INT 2 = 17), she tore the roots free and sent the structure tumbling down the slope. Its removal exposed a dark underground opening from which the stronger magical aura appears to emanate. Bogg has not entered the opening; its interior, the source of the thump, the second creature, and the missing hunters remain unresolved. Bogg followed the intermittent aura underground and found the two missing hunters, Edrin and Marek, beside a root-entangled magical apparatus. Edrin explained that Marek had touched it and roots began growing. Bogg enclosed and crushed the apparatus with Shield (d20 19 + INT 2 = 21), stopping the roots, though a deeper unknown presence continued knocking. She forced the ceiling open (d20 14 + INT 2 = 16), encountered a large magical beast at the exit, disrupted it with a Shield sphere expanded in its throat, then shot it in the head (d20 15 + DEX 0 = 15); it collapsed motionless, but death is unconfirmed. An attempted Shield lift for all three failed critically (d20 1 + INT 2 = 3). Bogg then encased herself, Edrin, and Marek in a Shield sphere and expanded outward (d20 14 + INT 2 = 16), clearing the opening as the chamber collapsed. Bogg passed out from the exertion; she was breathing, and Edrin began dragging her and Marek toward the surface. All three are tethered with Bogg's rope. Bogg's current HP and any injuries are unestablished.",
+      "status": "Active; Bogg is unconscious during evacuation from the collapsed underground chamber. Edrin and Marek are alive; Edrin is attempting to bring them to the surface. The deeper presence and remaining beast threat are unresolved."
     }
   ],
   "terms": [],
@@ -409,7 +433,8 @@
       "Checkpoint: Recorded Bogg's approach to the Old Bridge, Detect Magic observations, successful concealment, failed entrapment, and two tiny Shield-sphere attacks. The second sphere reached the beast's throat (total 15); do not assume death or any further outcome until played.",
       "Checkpoint: Recorded Bogg's two missed follow-up shots, release of the tiny Shield's compression force, successful moving shot (d20 18 + DEX 0 = 18) that struck the first beast in the head and left it limp, and retreat into thicker tree cover. A second creature approached and stopped nearby; its identity and exact location remain unknown.",
       "Checkpoint: Recorded Bogg's stealthy approach to the intermittent aura (Stealth 17), discovery of the rooted stone structure and nearby rocky ravine, failed initial shove (6), and successful all-out Shield manipulation (17) that toppled the structure down the slope and exposed an underground opening emitting a stronger magical aura.",
-      "Story reconciliation: Re-read the full Actual Ledger and updated stale campaign state. The Steampunk Cutlass remains with the Ur engineers and is not equipped or carried by Bogg; the wooden plank was crashed near the Old Road bridge and has not been recovered. Updated the quest, Old Road location, and journal to reflect Bogg's current position at the exposed underground opening. No unconfirmed creature deaths, hunter outcomes, or underground discoveries were added."
+      "Story reconciliation: Re-read the full Actual Ledger and updated stale campaign state. The Steampunk Cutlass remains with the Ur engineers and is not equipped or carried by Bogg; the wooden plank was crashed near the Old Road bridge and has not been recovered. Updated the quest, Old Road location, and journal to reflect Bogg's current position at the exposed underground opening. No unconfirmed creature deaths, hunter outcomes, or underground discoveries were added.",
+      "Checkpoint: Bogg found missing hunters Edrin and Marek underground. She crushed the root-entangled apparatus with Shield (21), stopping the roots; a deeper presence continued knocking. She opened the ceiling (16), fought a large beast at the exit, and shot it in the head (15), leaving it motionless but not confirmed dead. A group Shield lift critically failed (3). Bogg then expanded a Shield shell outward (16), clearing the exit during a chamber collapse. Bogg lost consciousness but remained breathing; Edrin is dragging her and Marek toward the surface. They are tethered together with Bogg's rope. Do not invent HP loss, injuries, or confirmed creature death."
     ]
   }
 }
