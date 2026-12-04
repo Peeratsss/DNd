@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "campaign": {
+    "id": "arkana",
+    "name": "Arkana",
+    "ruleset": "homebrew",
+    "genre": "dark fantasy",
+    "tone": "grim",
+    "difficulty": "balanced",
+    "startingLevel": 1,
+    "setting": {
+      "world": "A steampunk magic world",
+      "region": "Topland",
+      "magicSystems": {
+        "Arkana": "Common magic that bends, mends, and alters the building blocks of matter.",
+        "Drakanus": "Forbidden ancient magic that destroys matter; known uses include strength enhancement and powerful blasts."
+      },
+      "factions": [
+        {
+          "name": "Homonus",
+          "description": "Humans."
+        },
+        {
+          "name": "Orkathee",
+          "description": "Orks."
+        },
+        {
+          "name": "Ur",
+          "description": "Dwarves."
+        },
+        {
+          "name": "Nov'l",
+          "description": "Elves."
+        },
+        {
+          "name": "Drakus",
+          "description": "A newer faction that follows and worships the ancient ones; not a mixed-settlement faction."
+        }
+      ],
+      "settlementNotes": "Main cities correspond to the races. Mixed-race settlements exist for all groups except Drakus.",
+      "languageNotes": {
+        "Orkish": "Vocabulary uses many K and Z sounds.",
+        "Human": "Ordinary human languages.",
+        "DwarvenAndElven": "Languages adjacent to the Ancient tongue.",
+        "Drakus": "A language older than the oldest recorded dwarven and elven kingdom records."
+      },
+      "worldRules": [
+        "Use d20 rolls where appropriate.",
+        "The player character can die.",
+        "The world is dangerous and actively threatens the character."
+      ]
+    }
+  },
+  "character": {
+    "name": "Bogg Shogoth",
+    "ancestry": "Half-orc, half-human",
+    "class": "Marksman Mage",
+    "level": 1,
+    "experience": 100,
+    "abilityScores": {
+      "STR": 11,
+      "DEX": 11,
+      "CON": 8,
+      "INT": 15,
+      "WIS": 10,
+      "CHA": 15
+    },
+    "hitPoints": {
+      "current": 10,
+      "maximum": 10
+    },
+    "armorClass": 10,
+    "speed": 30,
+    "initiative": 0,
+    "proficiencyBonus": 2,
+    "statGeneration": "pointbuy",
+    "skillsAndSpecializations": [
+      {
+        "name": "Pickpocketing",
+        "type": "skill concept",
+        "mechanicalProficiency": "not yet specified"
+      },
+      {
+        "name": "Stealth",
+        "type": "skill concept",
+        "mechanicalProficiency": "not yet specified"
+      },
+      {
+        "name": "Unconventional use of Arkana",
+        "type": "custom specialization",
+        "mechanicalBenefits": "not yet defined"
+      },
+      {
+        "name": "Advanced Marksman",
+        "type": "custom specialization",
+        "mechanicalBenefits": "not yet defined"
+      }
+    ],
+    "personality": null,
+    "ideals": null,
+    "bonds": null,
+    "flaws": null,
+    "backstory": {
+      "established": [
+        "Bogg was orphaned by a raid involving a Drakanus user.",
+        "She taught herself Arkana in the Harshelands by watching mages, sneaking into libraries, and learning through trial and error.",
+        "Her method of using Arkana differs from conventional practitioners.",
+        "She does not know who was responsible for the raid."
+      ],
+      "unresolved": [
+        "Further details of the raid and her early life."
+      ]
+    },
+    "inventory": [
+      {
+        "name": "Runic Flintlock",
+        "quantity": 1,
+        "category": "Weapons",
+        "equipped": true,
+        "properties": "Not yet specified."
+      },
+      {
+        "name": "Steampunk Cutlass",
+        "quantity": 1,
+        "category": "Weapons",
+        "equipped": true,
+        "description": "A cutlass with a controllable hot-steam ejection mechanism. If the blade becomes lodged in a target or object, Bogg can trigger a controlled discharge of hot steam to forcefully propel the blade outward and help extract it.",
+        "properties": {
+          "steamEjection": "Controllable",
+          "triggerCondition": "Blade is lodged in a target or object",
+          "effect": "Forcefully propels the blade outward to assist extraction",
+          "pressureOrFuelLimits": "Not yet specified",
+          "damageOrCombatBonuses": "Not yet specified"
+        }
+      }
+    ],
+    "equippedItems": [
+      "Runic Flintlock (offhand)",
+      "Steampunk Cutlass (main hand)"
+    ],
+    "spellbook": [
+      {
+        "name": "Light",
+        "type": "cantrip",
+        "description": "Creates a mote of illumination."
+      },
+      {
+        "name": "Shield",
+        "level": 1,
+        "type": "reaction",
+        "description": "Creates a protective magical barrier; grants +5 AC until the start of Bogg's next turn. Bogg has also demonstrated unconventional remote and reshaped applications, with outcomes determined by checks."
+      },
+      {
+        "name": "Detect Magic",
+        "level": 1,
+        "type": "ritual",
+        "description": "Reveals nearby magical auras."
+      }
+    ],
+    "spellSlots": [],
+    "classFeatures": [],
+    "limitedUseResources": [],
+    "conditions": [],
+    "currency": null
+  },
+  "quests": [],
+  "npcs": [
+    {
+      "name": "Mother Veyra",
+      "description": "A rumored Gravebinder/necromancer said to work in the lower docks of Harshelands; Bogg has not met her.",
+      "status": "Rumored; location and capabilities unverified."
+    },
+    {
+      "name": "Raider captain (unnamed)",
+      "description": "Captain of the raider vessel. Leads a mixed crew that takes contracts, escort work, salvage, and raids. Offered Bogg a place aboard without obligation.",
+      "status": "Met; Bogg accepted an open-ended working arrangement to help the crew in exchange for their help hunting the beasts she wants extinct."
+    }
+  ],
+  "relationships": [
+    {
+      "parties": [
+        "Bogg Shogoth",
+        "Raider crew"
+      ],
+      "status": "New ally/crew association; Bogg agreed to help the crew when work calls, and the captain agreed to help her hunt the beasts. No ownership or obligation to remain."
+    }
+  ],
+  "locations": [
+    {
+      "name": "Harshelands",
+      "status": "Known from backstory; current starting position within the region not yet established."
+    },
+    {
+      "name": "Raider vessel",
+      "status": "Moored at an unnamed dock; Bogg woke aboard the vessel after sleeping."
+    },
+    {
+      "name": "Massive Drakanus vessel",
+      "status": "Enemy ship currently listing heavily after major hull damage and destruction of its steering assembly; still afloat at last observation."
+    },
+    {
+      "name": "Unnamed dock",
+      "status": "Current location; the raider vessel is moored here. The specific port and city are not yet established."
+    }
+  ],
+  "events": [
+    {
+      "type": "character-background",
+      "description": "Bogg was orphaned by a raid involving a Drakanus user."
+    },
+    {
+      "type": "opening-scene",
+      "description": "Bogg awoke aboard a raider vessel during an assault on a massive Drakanus ship and joined the action on the upper deck."
+    },
+    {
+      "type": "combat",
+      "description": "Bogg used unconventional Arkana to tear open a large section of the Drakanus vessel's hull, then later struck and killed an armored commander with a Runic Flintlock headshot after the commander began gathering and releasing dark energy."
+    },
+    {
+      "type": "combat",
+      "description": "Bogg successfully formed a precise stationary Shield that intercepted and dissipated a dark-energy blast."
+    },
+    {
+      "type": "environment",
+      "description": "Bogg activated the steam mechanism of her Steampunk Cutlass, producing a dense cloud of hot steam that drifted across the deck."
+    },
+    {
+      "type": "sabotage",
+      "description": "Bogg used a grappling hook and rope from the armory to wrench the enemy vessel's steering assembly free, leaving the enemy ship without its steering connection and listing dangerously."
+    },
+    {
+      "type": "corpse",
+      "description": "Bogg attempted to retrieve the armored commander's corpse. While the retrieval crew hauled it across, she secretly formed and expanded a Shield inside it, splitting the corpse. She then kicked the remains into the water between the ships."
+    },
+    {
+      "type": "npc-rumor",
+      "description": "A grizzled raider told Bogg of Mother Veyra, a rumored Gravebinder in the lower docks of Harshelands."
+    },
+    {
+      "type": "sleep-and-location",
+      "description": "Bogg slept after the raid sequence and later woke aboard the raider vessel, which was moored at an unnamed dock. The exact dock, elapsed time, and any mechanical rest recovery have not been established."
+    },
+    {
+      "type": "xp-award",
+      "description": "Awarded Bogg 100 XP for defeating the armored Drakanus commander during the raid. This is a DM-awarded milestone reward for the significant enemy, not a previously recorded automatic XP calculation."
+    },
+    {
+      "type": "agreement",
+      "description": "Bogg told the captain she wants to make the beasts extinct and offered to help his crew. The captain offered mutual assistance without chains or ownership; Bogg accepted."
+    },
+    {
+      "type": "crew-introduction",
+      "description": "Bogg agreed to follow the captain to meet the crew. The captain's crew includes mostly Homonus, a few Orkathee, and a couple of Ur engineers; they take contracts, escort work, salvage, and raids, and do not take orders from any kingdom."
+    }
+  ],
+  "lore": [],
+  "journal": [
+    {
+      "title": "Raid on the Drakanus vessel",
+      "summary": "Bogg awoke aboard a raider ship during an attack on a massive Drakanus vessel. She equipped her Runic Flintlock in her offhand and Steampunk Cutlass in her main hand, reviewed Light, Shield, and Detect Magic, then used unconventional Arkana to damage the enemy hull and block a dark-energy blast. She activated her cutlass's steam mechanism to create fog, further damaged the enemy ship with a concentrated Shield construct, and used a grappling hook to tear away its steering assembly. She shot an armored commander in the head, killing him. During an attempted corpse retrieval, she secretly split the corpse with an internal Shield construct and kicked the remains into the water. A raider mentioned the rumored necromancer Mother Veyra in Harshelands.",
+      "status": "Confirmed events; battle ongoing at last observation."
+    },
+    {
+      "title": "Rest and arrival at the docks",
+      "summary": "After the battle sequence, Bogg slept. She later woke aboard the raider vessel at an unnamed dock. The exact port, elapsed time, and any mechanical rest recovery remain unspecified.",
+      "status": "Confirmed sleep and current waking location."
+    },
+    {
+      "title": "Joining the raider crew",
+      "summary": "At the unnamed dock, Bogg spoke with the captain, said she wanted to make the beasts extinct, and offered to help the crew. The captain offered mutual assistance without ownership or obligation to stay. Bogg accepted and agreed to meet the crew.",
+      "status": "Confirmed agreement; crew introduction underway."
+    }
+  ],
+  "terms": [],
+  "sceneMap": null,
+  "metadata": {
+    "initialized": true,
+    "status": "campaign-in-progress",
+    "notes": [
+      "This is the initial Arkana ledger, not a copy of another campaign.",
+      "Unspecified mechanics and personal character details are intentionally left undefined.",
+      "Do not infer or invent changes to this ledger.",
+      "Session checkpoint saved after the opening raid sequence. The Drakanus vessel remains afloat but heavily damaged; the current battle outcome is unresolved.",
+      "Sleep-triggered checkpoint: Bogg slept after the raid sequence and woke aboard the raider vessel at an unnamed dock; no unconfirmed rest recovery or elapsed duration was added.",
+      "Checkpoint: Bogg accepted the captain's offer of mutual assistance and is being introduced to the crew. Awarded 100 XP for defeating the armored Drakanus commander; XP total is now 100."
+    ]
+  }
+}
