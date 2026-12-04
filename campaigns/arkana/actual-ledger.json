@@ -162,6 +162,12 @@
         "quantity": 1,
         "category": "Tools",
         "description": "A basic kit loaned/provided by the Farmers' Cooperative; contents unspecified."
+      },
+      {
+        "name": "Wooden plank",
+        "quantity": 1,
+        "category": "Equipment",
+        "description": "A sturdy spare plank given to Bogg by Harlan at the Farmers' Cooperative; currently used as a riding platform for her Shield-propelled flight."
       }
     ],
     "equippedItems": [
@@ -250,7 +256,7 @@
     },
     {
       "name": "Farmers' Cooperative",
-      "status": "Harlan provided Bogg with a small bundle of dried meat and bread, a filled waterskin, a coil of rope, a small supply of lantern oil, and a basic tool kit. Bogg has departed east toward the Old Road."
+      "status": "Harlan provided provisions, rope, lantern oil, a basic tool kit, and a sturdy spare plank. Bogg departed east toward the Old Road bridge site riding the plank."
     }
   ],
   "events": [
@@ -317,6 +323,14 @@
     {
       "type": "quest-accepted",
       "description": "Bogg accepted the Farmers' Cooperative request to investigate and deal with beasts attacking livestock near the abandoned stone bridge on the Old Road, and to look for two missing hunters. Harlan reported at least three distinct sets of tracks, including one considerably larger than the others; exact number and species remain unknown. Reward is 25 gold, with an unspecified extra reward promised personally by Harlan if both hunters are brought home alive. Harlan supplied a small bundle of dried meat and bread, a filled waterskin, a coil of rope, a small supply of lantern oil, and a basic tool kit. Bogg departed east toward the Old Road."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "Bogg experimented with using a Shield construct beneath a wooden plank as a continuously upward- and forward-pushing propulsion platform. She achieved initial stable low-altitude flight with d20 20 + INT 2 = 22, then practiced maintaining vertical, directional, and balance stability with d20 18 + INT 2 = 20. She kept the plank low and steady for several minutes, correcting small wobbles. This is a demonstrated application requiring concentration, not a new spell or automatic mastery."
+    },
+    {
+      "type": "departure",
+      "description": "After practicing Shield-propelled plank flight, Bogg said goodbye to the Farmers' Cooperative and departed east toward the abandoned stone bridge site on the Old Road, riding the plank."
     }
   ],
   "lore": [],
@@ -345,6 +359,11 @@
       "title": "The Old Road request",
       "summary": "Bogg took the notice concerning beasts near the Old Road and spoke with Harlan at the Farmers' Cooperative. Harlan reported livestock attacks near an abandoned stone bridge about an hour east of the cooperative, at least three distinct sets of tracks, and two missing hunters last seen heading toward the bridge. The cooperative offers 25 gold for resolving the threat and an unspecified extra reward if both hunters are brought home alive. Harlan provided a small bundle of dried meat and bread, a filled waterskin, a coil of rope, a small supply of lantern oil, and a basic tool kit. Bogg set out east.",
       "status": "Active; Bogg is traveling toward the Old Road."
+    },
+    {
+      "title": "Shield-propelled plank flight",
+      "summary": "Bogg asked Harlan for a spare plank, then formed a Shield construct beneath it and used continuous upward and forward force to ride it. She achieved initial stable low-altitude flight with d20 20 + INT 2 = 22. She then practiced maintaining control, keeping the plank low and steady and correcting small wobbles with d20 18 + INT 2 = 20. The practice demonstrated a novel propulsion application of Shield, requiring ongoing concentration. Bogg said goodbye to the farmers and departed east toward the Old Road bridge site.",
+      "status": "Confirmed practice and departure; destination not yet reached."
     }
   ],
   "terms": [],
@@ -361,7 +380,8 @@
       "Checkpoint: Bogg accepted the captain's offer of mutual assistance and is being introduced to the crew. Awarded 100 XP for defeating the armored Drakanus commander; XP total is now 100.",
       "Checkpoint: Recorded Bogg's Manipulation Arkana study and practice at The Lantern Archive, including roll outcomes and the librarian's waived fee. Currency remains unrecorded; no money was gained or spent.",
       "Checkpoint: Bogg accepted the Farmers' Cooperative beast-hunt request, agreed to look for two missing hunters, received basic provisions and equipment from Harlan, and departed east toward the Old Road. Exact quantities of supplies remain unspecified.",
-      "Spellbook clarification: Reconfirmed and explicitly stored all three known spells in character.spellbook: Light (cantrip), Shield (level 1 reaction, +5 AC until start of Bogg's next turn, with documented unconventional applications demonstrated in play), and Detect Magic (level 1 ritual). No additional spells or spell slots were added."
+      "Spellbook clarification: Reconfirmed and explicitly stored all three known spells in character.spellbook: Light (cantrip), Shield (level 1 reaction, +5 AC until start of Bogg's next turn, with documented unconventional applications demonstrated in play), and Detect Magic (level 1 ritual). No additional spells or spell slots were added.",
+      "Checkpoint: Bogg obtained a spare wooden plank from Harlan and demonstrated low-altitude propulsion using a continuously pushing Shield construct. Stability practice was successful (d20 18 + INT 2 = 20); Bogg departed east toward the Old Road bridge site riding the plank. This is a demonstrated Shield application, not a new spell."
     ]
   }
 }
