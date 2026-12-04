@@ -204,7 +204,7 @@
     "conditions": [
       "Recovered consciousness after collapsing from a full-force Shield expansion during the escape. Exact HP and injuries remain unestablished."
     ],
-    "currency": "5 gold"
+    "currency": "0 gold"
   },
   "quests": [
     {
@@ -228,7 +228,7 @@
     {
       "name": "Lantern Archive librarian (unnamed)",
       "description": "A middle-aged Homonus woman who guided Bogg through practical exercises in Manipulation Arkana.",
-      "status": "Met; gave Bogg practice guidance and waived payment for the session."
+      "status": "Met; previously guided Bogg through practical Manipulation Arkana exercises and waived the session fee. On Bogg's return, she paid six gold for the librarian's help."
     },
     {
       "name": "Edrin",
@@ -277,11 +277,11 @@
     },
     {
       "name": "Unnamed dock",
-      "status": "Current port area; the raider vessel is moored here. The specific port and city are not yet established. Bogg woke aboard the vessel after the Old Road incident. Bogg has begun a commercial experiment with the Manyfold Company: the crew obtained five kegs of seawater. She processed one keg, extracting a substantial amount of coarse salt and freezing most of the remaining largely desalinated water into a substantial block of ice; a little concentrated brine and impurities remain. Four kegs of seawater are still unprocessed. Two of the three captured pirates had valid warrants and their bounties were collected; the third had no warrant and was released. The bounty payout amount, salt/ice quantities, buyers, and sale prices are not yet established. Bogg processed the remaining four seawater kegs using the same Arkana method, producing four more substantial batches of coarse salt and ice. She sold three batches of salt and three batches of ice to a local merchant through Garrick's negotiation; the agreed price and payment amount were not stated, so no currency total is recorded. Two batches of salt and two batches of ice were retained; one retained ice batch was used to chill beer for a crew celebration. Bogg helped prepare the celebration, then went to sleep while the crew celebrated as returning members came back. The celebration's duration, attendance, and any other purchases are not established."
+      "status": "Current port area; the raider vessel is moored here. The specific port and city are not yet established. Bogg woke aboard the vessel after the Old Road incident. Bogg has begun a commercial experiment with the Manyfold Company: the crew obtained five kegs of seawater. She processed one keg, extracting a substantial amount of coarse salt and freezing most of the remaining largely desalinated water into a substantial block of ice; a little concentrated brine and impurities remain. Four kegs of seawater are still unprocessed. Two of the three captured pirates had valid warrants and their bounties were collected; the third had no warrant and was released. The bounty payout amount, salt/ice quantities, buyers, and sale prices are not yet established. Bogg processed the remaining four seawater kegs using the same Arkana method, producing four more substantial batches of coarse salt and ice. She sold three batches of salt and three batches of ice to a local merchant through Garrick's negotiation; the agreed price and payment amount were not stated, so no currency total is recorded. Two batches of salt and two batches of ice were retained; one retained ice batch was used to chill beer for a crew celebration. Bogg helped prepare the celebration, then went to sleep while the crew celebrated as returning members came back. The celebration's duration, attendance, and any other purchases are not established. Locals confirmed this port is on the same island as The Lantern Archive. The Archive is uphill beyond the old clocktower; Bogg has now returned there."
     },
     {
       "name": "The Lantern Archive",
-      "status": "Small stone library on an unnamed island port; Bogg studied and practiced Manipulation Arkana here before departing."
+      "status": "Small stone library uphill beyond the old clocktower on the same island as the current unnamed port. Bogg previously studied and practiced Manipulation Arkana here with an unnamed middle-aged Homonus woman librarian, who guided her through practical exercises and waived the session fee. Bogg has now returned to the Archive."
     },
     {
       "name": "Farmers' Cooperative",
@@ -508,6 +508,10 @@
     {
       "type": "trade-and-rest",
       "description": "Bogg processed the remaining four seawater kegs, producing four additional substantial batches of coarse salt and ice. She instructed Garrick to sell three of the five salt batches and three of the five ice batches. Garrick handled negotiations and the merchant accepted the sale; the price and payment amount were not stated, so currency is unchanged in the ledger pending clarification. Bogg retained two batches of salt and two batches of ice, then used one retained ice batch to chill beer for a celebration after the rest of the crew returned. Bogg helped prepare the celebration and then went to sleep, leaving the crew to celebrate. One batch of ice remains after the beer chilling; two batches of salt remain. No exact quantities, sale proceeds, beer quantity, or celebration duration were established. Sleep checkpoint: Bogg went to sleep at the port; do not assume any additional recovery or elapsed duration beyond what is played."
+    },
+    {
+      "type": "archive-visit",
+      "description": "Bogg returned to The Lantern Archive after locals confirmed it is on the same island as the current unnamed port; the library stands uphill beyond the old clocktower. She paid the librarian six gold for her help. The sale of salt and ice had previously been recorded without a price; Bogg clarified that she took one gold from the sale, bringing her available 5 gold to 6 before paying the librarian. Currency is now 0 gold. Bogg also manipulated a bent coin, melting and reshaping it into a round coin before cooling it (d20 13 + INT 2 = 15). The coin's metal, value, and whether it was part of the payment are not established."
     }
   ],
   "lore": [],
@@ -651,7 +655,8 @@
       "Checkpoint: Backed up the Actual Ledger before recording the captain's name as Garrick Voss, Bogg's preferred nickname Bee, the proposed bounty-verification and release arrangement (accepted subject to identity and warrant checks), and the crew name Manyfold Company. Recorded one week of focused pebble practice (d20 15 + INT 2 = 17), establishing stable simultaneous levitation and rotation that continued unattended through sleep. No new spell, proficiency, or numeric bonus was granted.",
       "Sleep checkpoint: backed up the Actual Ledger before recording Bogg's departure from the cove toward the nearest port (estimated about one day's sailing) and her new in-progress Arkana exercise combining levitation, rotation, and repeated excitation/suppression of molecular motion in a rock. No result, new spell, proficiency, or numeric bonus has been assumed.",
       "Checkpoint: Backed up the Actual Ledger before recording the port bounty results and Bogg's first salt-and-ice production experiment. Two captured pirates had valid warrants and their bounties were collected; the third had no warrant and was released, with payout amount unspecified. Five kegs of seawater were obtained; one was processed into a substantial amount of coarse salt and a substantial block of ice from the largely desalinated water (checks 14 and 19). Four kegs remain unprocessed. No sales, prices, or new spell/proficiency/bonus were assumed.",
-      "Sleep checkpoint: Backed up the Actual Ledger before recording Bogg's sale of three batches of salt and three batches of ice, retention of two batches of each, use of one retained ice batch to chill beer for the crew celebration, and Bogg going to sleep. Garrick negotiated the sale, but no price or payment amount was stated; currency was not changed. One batch of ice and two batches of salt remain in retained stock."
+      "Sleep checkpoint: Backed up the Actual Ledger before recording Bogg's sale of three batches of salt and three batches of ice, retention of two batches of each, use of one retained ice batch to chill beer for the crew celebration, and Bogg going to sleep. Garrick negotiated the sale, but no price or payment amount was stated; currency was not changed. One batch of ice and two batches of salt remain in retained stock.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's return to The Lantern Archive, local confirmation that it is on the same island as the current unnamed port, her clarification that one gold came from the salt-and-ice sale, and her six-gold payment to the librarian. Currency is now 0 gold. Recorded her successful reshaping and cooling of a bent coin (d20 13 + INT 2 = 15); its metal, value, and relation to the payment remain unspecified."
     ]
   }
 }
