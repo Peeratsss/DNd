@@ -116,14 +116,14 @@
         "name": "Runic Flintlock",
         "quantity": 1,
         "category": "Weapons",
-        "equipped": false,
+        "equipped": true,
         "properties": "Not yet specified."
       },
       {
         "name": "Steampunk Cutlass",
         "quantity": 1,
         "category": "Weapons",
-        "equipped": false,
+        "equipped": true,
         "description": "A cutlass with a controllable hot-steam ejection mechanism. If the blade becomes lodged in a target or object, Bogg can trigger a controlled discharge of hot steam to forcefully propel the blade outward and help extract it.",
         "properties": {
           "steamEjection": "Controllable",
@@ -134,8 +134,29 @@
         }
       }
     ],
-    "equippedItems": [],
-    "spellbook": [],
+    "equippedItems": [
+      "Runic Flintlock (offhand)",
+      "Steampunk Cutlass (main hand)"
+    ],
+    "spellbook": [
+      {
+        "name": "Light",
+        "type": "cantrip",
+        "description": "Creates a mote of illumination."
+      },
+      {
+        "name": "Shield",
+        "level": 1,
+        "type": "reaction",
+        "description": "Creates a protective magical barrier; grants +5 AC until the start of Bogg's next turn. Bogg has also demonstrated unconventional remote and reshaped applications, with outcomes determined by checks."
+      },
+      {
+        "name": "Detect Magic",
+        "level": 1,
+        "type": "ritual",
+        "description": "Reveals nearby magical auras."
+      }
+    ],
     "spellSlots": [],
     "classFeatures": [],
     "limitedUseResources": [],
@@ -143,31 +164,80 @@
     "currency": null
   },
   "quests": [],
-  "npcs": [],
+  "npcs": [
+    {
+      "name": "Mother Veyra",
+      "description": "A rumored Gravebinder/necromancer said to work in the lower docks of Harshelands; Bogg has not met her.",
+      "status": "Rumored; location and capabilities unverified."
+    }
+  ],
   "relationships": [],
   "locations": [
     {
       "name": "Harshelands",
       "status": "Known from backstory; current starting position within the region not yet established."
+    },
+    {
+      "name": "Raider vessel",
+      "status": "Current location: upper deck during a raid against a massive Drakanus vessel."
+    },
+    {
+      "name": "Massive Drakanus vessel",
+      "status": "Enemy ship currently listing heavily after major hull damage and destruction of its steering assembly; still afloat at last observation."
     }
   ],
   "events": [
     {
       "type": "character-background",
       "description": "Bogg was orphaned by a raid involving a Drakanus user."
+    },
+    {
+      "type": "opening-scene",
+      "description": "Bogg awoke aboard a raider vessel during an assault on a massive Drakanus ship and joined the action on the upper deck."
+    },
+    {
+      "type": "combat",
+      "description": "Bogg used unconventional Arkana to tear open a large section of the Drakanus vessel's hull, then later struck and killed an armored commander with a Runic Flintlock headshot after the commander began gathering and releasing dark energy."
+    },
+    {
+      "type": "combat",
+      "description": "Bogg successfully formed a precise stationary Shield that intercepted and dissipated a dark-energy blast."
+    },
+    {
+      "type": "environment",
+      "description": "Bogg activated the steam mechanism of her Steampunk Cutlass, producing a dense cloud of hot steam that drifted across the deck."
+    },
+    {
+      "type": "sabotage",
+      "description": "Bogg used a grappling hook and rope from the armory to wrench the enemy vessel's steering assembly free, leaving the enemy ship without its steering connection and listing dangerously."
+    },
+    {
+      "type": "corpse",
+      "description": "Bogg attempted to retrieve the armored commander's corpse. While the retrieval crew hauled it across, she secretly formed and expanded a Shield inside it, splitting the corpse. She then kicked the remains into the water between the ships."
+    },
+    {
+      "type": "npc-rumor",
+      "description": "A grizzled raider told Bogg of Mother Veyra, a rumored Gravebinder in the lower docks of Harshelands."
     }
   ],
   "lore": [],
-  "journal": [],
+  "journal": [
+    {
+      "title": "Raid on the Drakanus vessel",
+      "summary": "Bogg awoke aboard a raider ship during an attack on a massive Drakanus vessel. She equipped her Runic Flintlock in her offhand and Steampunk Cutlass in her main hand, reviewed Light, Shield, and Detect Magic, then used unconventional Arkana to damage the enemy hull and block a dark-energy blast. She activated her cutlass's steam mechanism to create fog, further damaged the enemy ship with a concentrated Shield construct, and used a grappling hook to tear away its steering assembly. She shot an armored commander in the head, killing him. During an attempted corpse retrieval, she secretly split the corpse with an internal Shield construct and kicked the remains into the water. A raider mentioned the rumored necromancer Mother Veyra in Harshelands.",
+      "status": "Confirmed events; battle ongoing at last observation."
+    }
+  ],
   "terms": [],
   "sceneMap": null,
   "metadata": {
     "initialized": true,
-    "status": "starting-character-record",
+    "status": "campaign-in-progress",
     "notes": [
       "This is the initial Arkana ledger, not a copy of another campaign.",
       "Unspecified mechanics and personal character details are intentionally left undefined.",
-      "Do not infer or invent changes to this ledger."
+      "Do not infer or invent changes to this ledger.",
+      "Session checkpoint saved after the opening raid sequence. The Drakanus vessel remains afloat but heavily damaged; the current battle outcome is unresolved."
     ]
   }
 }
