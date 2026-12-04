@@ -107,7 +107,9 @@ function generateCampaignStarter(){
  '- Verify every GitHub save before treating the update as successful.',
  '- If a save fails, leave the previous Actual Ledger untouched and report the failure.',
  '',
- 'If GitHub access is unavailable, explain that clearly. Do not pretend to have read or saved anything, and do not invent ledger contents.',
+ 'If the GitHub repository cannot be accessed automatically, first explain what is missing and ask me for permission to connect or authorize the GitHub integration, if that is what is required. Give me the specific authorization step or prompt to approve. Do not silently skip GitHub access, and do not ask me to make the repository public just to read it.',
+ 'If access still cannot be established after I approve or authorize it, explain that clearly. Do not pretend to have read or saved anything, and do not invent ledger contents.',
+ 'A public repository can normally be read without granting write access, but creating or updating campaign files may require an authorized GitHub integration. Ask for the required permission before attempting those write actions.'
  '',
  'The GitHub repository is the permanent source of truth, not the conversation history or a locally generated summary.',
  '',
