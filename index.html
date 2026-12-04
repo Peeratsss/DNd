@@ -62,11 +62,13 @@ function movePlayer(x,y){
  const c=current();if(!c)return;const map=c.map||blankMap(),from=playerPosition(map);
  if(!from){toast('Place a Player token on the map first.');return}
  const tile=map[y]?.[x];if(!tile||['wall','water','enemy'].includes(tile)){toast('That tile is blocked.');return}
- const distance=Math.abs(x-from.x)+Math.abs(y-from.y),speed=parseInt(String(c.character?.speed||'30').match(/\d+/)?.[0]||'30',10),limit=Math.max(1,Math.floor(speed/5));
+ const distance=Math.abs(x-from.x)+Math.abs(y-from.y),speed=parseInt(String(c.character?.speed||'30').match(/\d+/)?.[0]||'30',10),combat=c.combat;
+ if(combat?.active&&combat.order[combat.turn]?.kind!=='player'){toast('Wait for your character’s turn to move.');return}
+ const used=combat?.active?(combat.movementUsed||0):0,remaining=Math.max(0,speed-used),limit=Math.floor(remaining/5);
  if(distance===0){toast('You are already there.');return}
- if(distance>limit){toast('Too far: you can move up to '+limit+' tiles ('+speed+' ft) per move.');return}
- map[from.y][from.x]='floor';map[y][x]='player';c.map=map;c.updated=new Date().toISOString();
- $('movementStatus').textContent='Moved '+distance+' tile(s) · '+(distance*5)+' ft. Movement limit: '+speed+' ft.';
+ if(distance>limit){toast('Movement remaining this turn: '+remaining+' ft ('+limit+' tiles).');return}
+ map[from.y][from.x]='floor';map[y][x]='player';c.map=map;if(combat?.active)combat.movementUsed=used+distance*5;c.updated=new Date().toISOString();
+ $('movementStatus').textContent='Moved '+distance+' tile(s) · '+(distance*5)+' ft. '+(combat?.active?'Remaining this turn: '+Math.max(0,speed-(combat.movementUsed||0))+' ft.':'Speed limit per move: '+speed+' ft.');
  renderMap();persist();
 }
 function renderCombat(){
@@ -83,9 +85,9 @@ function startCombat(){
  if(!enemies.length){toast('Place at least one Enemy tile on the map first.');return}
  let ch=c.character||blankCharacter(),pInit=1+Math.floor(Math.random()*20)+parseBonus(ch.initiative);
  let order=[{id:'player',kind:'player',name:ch.name||'Player',initiative:pInit},...enemies.map(e=>({id:e.id,kind:'enemy',name:e.name,initiative:1+Math.floor(Math.random()*20)}))].sort((a,b)=>b.initiative-a.initiative);
- c.combat={active:true,round:1,turn:0,order,enemies,deathSaves:{success:0,fail:0,stable:false,dead:false}};persist();renderCombat();toast('Combat started. Initiative rolled!');
+ c.combat={active:true,round:1,turn:0,movementUsed:0,order,enemies,deathSaves:{success:0,fail:0,stable:false,dead:false}};persist();renderCombat();toast('Combat started. Initiative rolled!');
 }
-function nextTurn(){let c=current(),b=c?.combat;if(!b?.active)return toast('Start combat first.');b.turn++;if(b.turn>=b.order.length){b.turn=0;b.round++}persist();renderCombat()}
+function nextTurn(){let c=current(),b=c?.combat;if(!b?.active)return toast('Start combat first.');b.turn++;if(b.turn>=b.order.length){b.turn=0;b.round++}if(b.order[b.turn]?.kind==='player')b.movementUsed=0;persist();renderCombat()}
 function endCombat(){let c=current();if(!c?.combat)return;c.combat.active=false;persist();renderCombat();toast('Combat ended.')}
 function changeTargetHp(healing){
  if(!ensure())return;let c=current(),b=c.combat;if(!b?.active)return toast('Start combat first.');
