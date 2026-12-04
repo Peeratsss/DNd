@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 1,
+  "campaign": {
+    "id": "arkana",
+    "name": "Arkana",
+    "ruleset": "homebrew",
+    "genre": "dark fantasy",
+    "tone": "grim",
+    "difficulty": "balanced",
+    "startingLevel": 1,
+    "setting": {
+      "world": "A steampunk magic world",
+      "region": "Topland",
+      "magicSystems": {
+        "Arkana": "Common magic that bends, mends, and alters the building blocks of matter.",
+        "Drakanus": "Forbidden ancient magic that destroys matter; known uses include strength enhancement and powerful blasts."
+      },
+      "factions": [
+        {
+          "name": "Homonus",
+          "description": "Humans."
+        },
+        {
+          "name": "Orkathee",
+          "description": "Orks."
+        },
+        {
+          "name": "Ur",
+          "description": "Dwarves."
+        },
+        {
+          "name": "Nov'l",
+          "description": "Elves."
+        },
+        {
+          "name": "Drakus",
+          "description": "A newer faction that follows and worships the ancient ones; not a mixed-settlement faction."
+        }
+      ],
+      "settlementNotes": "Main cities correspond to the races. Mixed-race settlements exist for all groups except Drakus.",
+      "languageNotes": {
+        "Orkish": "Vocabulary uses many K and Z sounds.",
+        "Human": "Ordinary human languages.",
+        "DwarvenAndElven": "Languages adjacent to the Ancient tongue.",
+        "Drakus": "A language older than the oldest recorded dwarven and elven kingdom records."
+      },
+      "worldRules": [
+        "Use d20 rolls where appropriate.",
+        "The player character can die.",
+        "The world is dangerous and actively threatens the character."
+      ]
+    }
+  },
+  "character": {
+    "name": "Bogg Shogoth",
+    "ancestry": "Half-orc, half-human",
+    "class": "Marksman Mage",
+    "level": 1,
+    "experience": 100,
+    "abilityScores": {
+      "STR": 11,
+      "DEX": 11,
+      "CON": 8,
+      "INT": 15,
+      "WIS": 10,
+      "CHA": 15
+    },
+    "hitPoints": {
+      "current": 10,
+      "maximum": 10
+    },
+    "armorClass": 10,
+    "speed": 30,
+    "initiative": 0,
+    "proficiencyBonus": 2,
+    "statGeneration": "pointbuy",
+    "skillsAndSpecializations": [
+      {
+        "name": "Pickpocketing",
+        "type": "skill concept",
+        "mechanicalProficiency": "not yet specified"
+      },
+      {
+        "name": "Stealth",
+        "type": "skill concept",
+        "mechanicalProficiency": "not yet specified"
+      },
+      {
+        "name": "Unconventional use of Arkana",
+        "type": "custom specialization",
+        "mechanicalBenefits": "not yet defined"
+      },
+      {
+        "name": "Advanced Marksman",
+        "type": "custom specialization",
+        "mechanicalBenefits": "not yet defined"
+      }
+    ],
+    "personality": null,
+    "ideals": null,
+    "bonds": null,
+    "flaws": null,
+    "backstory": {
+      "established": [
+        "Bogg was orphaned by a raid involving a Drakanus user.",
+        "She taught herself Arkana in the Harshelands by watching mages, sneaking into libraries, and learning through trial and error.",
+        "Her method of using Arkana differs from conventional practitioners.",
+        "She does not know who was responsible for the raid."
+      ],
+      "unresolved": [
+        "Further details of the raid and her early life."
+      ]
+    },
+    "inventory": [
+      {
+        "name": "Runic Flintlock",
+        "quantity": 1,
+        "category": "Weapons",
+        "equipped": true,
+        "properties": "Not yet specified."
+      },
+      {
+        "name": "Steampunk Cutlass",
+        "quantity": 1,
+        "category": "Weapons",
+        "equipped": false,
+        "description": "A cutlass with a controllable hot-steam ejection mechanism. It is currently left with the Ur engineers aboard the raider vessel for inspection and possible refill capsules; Bogg does not have it with her.",
+        "properties": {
+          "steamEjection": "Controllable",
+          "triggerCondition": "Blade is lodged in a target or object",
+          "effect": "Forcefully propels the blade outward to assist extraction",
+          "pressureOrFuelLimits": "Not yet specified",
+          "damageOrCombatBonuses": "Not yet specified"
+        }
+      },
+      {
+        "name": "Dried meat and bread",
+        "quantity": 1,
+        "category": "Provisions",
+        "description": "A small bundle provided by the Farmers' Cooperative; exact quantity unspecified."
+      },
+      {
+        "name": "Waterskin",
+        "quantity": 1,
+        "category": "Provisions",
+        "description": "Filled with water; capacity unspecified."
+      },
+      {
+        "name": "Rope",
+        "quantity": 1,
+        "category": "Equipment",
+        "description": "A coil of rope provided by the Farmers' Cooperative; length unspecified."
+      },
+      {
+        "name": "Lantern oil",
+        "quantity": 1,
+        "category": "Supplies",
+        "description": "A small supply provided by the Farmers' Cooperative; volume unspecified."
+      },
+      {
+        "name": "Basic tool kit",
+        "quantity": 1,
+        "category": "Tools",
+        "description": "A basic kit loaned/provided by the Farmers' Cooperative; contents unspecified."
+      },
+      {
+        "name": "Wooden plank",
+        "quantity": 1,
+        "category": "Equipment",
+        "description": "A sturdy spare plank given to Bogg by Harlan. Bogg used it as a Shield-propelled riding platform, then sent it crashing into the roadside near the Old Road bridge; it has not been recovered."
+      }
+    ],
+    "equippedItems": [
+      "Runic Flintlock (offhand)"
+    ],
+    "spellbook": [
+      {
+        "name": "Light",
+        "type": "cantrip",
+        "description": "Creates a mote of illumination for basic lighting."
+      },
+      {
+        "name": "Shield",
+        "level": 1,
+        "type": "reaction",
+        "description": "Creates a protective magical barrier; grants +5 AC until the start of Bogg's next turn. Bogg has demonstrated unconventional control beyond ordinary self-protection: precise placement at a chosen location, remote barrier creation, moving a Shield construct to push a target, applying force against structures including a ship's hull, intercepting and dissipating a dark-energy blast, and internal manipulation demonstrated against the armored commander. These are demonstrated applications, not guaranteed automatic successes."
+      },
+      {
+        "name": "Detect Magic",
+        "level": 1,
+        "type": "ritual",
+        "description": "Reveals nearby magical auras."
+      }
+    ],
+    "spellSlots": [],
+    "classFeatures": [],
+    "limitedUseResources": [],
+    "conditions": [
+      "Unconscious; collapsed after sustaining a full-force Shield expansion to clear the underground exit. Breathing; exact HP and damage are not established."
+    ],
+    "currency": null
+  },
+  "quests": [
+    {
+      "name": "Beasts Near the Old Road",
+      "description": "Investigate and deal with the creatures attacking livestock near an abandoned stone bridge in the woods east of the Farmers' Cooperative. At least three distinct sets of tracks have been found; exact number and species unknown. Two hunters who went to investigate have not returned. Finding them, preferably alive, is an additional priority.",
+      "status": "Active; Bogg destroyed the underground apparatus and stopped the root growth, found missing hunters Edrin and Marek alive, and fought a large magical beast at the chamber exit. The chamber collapsed after Bogg cleared the opening with Shield. Bogg is unconscious; Edrin is conscious and attempting to evacuate Bogg and Marek. The deeper knocking presence and other creatures remain unresolved.",
+      "reward": "25 gold for resolving the beast threat; Harlan promised an unspecified extra reward if both missing hunters are brought home alive. Partial payment may be discussed."
+    }
+  ],
+  "npcs": [
+    {
+      "name": "Mother Veyra",
+      "description": "A rumored Gravebinder/necromancer said to work in the lower docks of Harshelands; Bogg has not met her.",
+      "status": "Rumored; location and capabilities unverified."
+    },
+    {
+      "name": "Raider captain (unnamed)",
+      "description": "Captain of the raider vessel. Leads a mixed crew that takes contracts, escort work, salvage, and raids. Offered Bogg a place aboard without obligation.",
+      "status": "Met; Bogg accepted an open-ended working arrangement to help the crew in exchange for their help hunting the beasts she wants extinct."
+    },
+    {
+      "name": "Lantern Archive librarian (unnamed)",
+      "description": "A middle-aged Homonus woman who guided Bogg through practical exercises in Manipulation Arkana.",
+      "status": "Met; gave Bogg practice guidance and waived payment for the session."
+    },
+    {
+      "name": "Edrin",
+      "description": "One of the two missing hunters found underground beneath the Old Road clearing. His companion is Marek.",
+      "status": "Alive; conscious but injured and exhausted. Tethered to Bogg with the cooperative rope; currently attempting to get Bogg and Marek out of the collapsing chamber."
+    },
+    {
+      "name": "Marek",
+      "description": "One of the two missing hunters found face-down beside the strange metal apparatus underground.",
+      "status": "Alive but unconscious/weak; roots had been spreading around him. Freed when Bogg destroyed the apparatus. Tethered to Bogg and Edrin."
+    }
+  ],
+  "relationships": [
+    {
+      "parties": [
+        "Bogg Shogoth",
+        "Raider crew"
+      ],
+      "status": "New ally/crew association; Bogg agreed to help the crew when work calls, and the captain agreed to help her hunt the beasts. No ownership or obligation to remain."
+    }
+  ],
+  "locations": [
+    {
+      "name": "Harshelands",
+      "status": "Known from backstory; current starting position within the region not yet established."
+    },
+    {
+      "name": "Raider vessel",
+      "status": "Moored at an unnamed dock; Bogg woke aboard the vessel after sleeping."
+    },
+    {
+      "name": "Massive Drakanus vessel",
+      "status": "Enemy ship currently listing heavily after major hull damage and destruction of its steering assembly; still afloat at last observation."
+    },
+    {
+      "name": "Unnamed dock",
+      "status": "Current location; the raider vessel is moored here. The specific port and city are not yet established."
+    },
+    {
+      "name": "The Lantern Archive",
+      "status": "Small stone library on an unnamed island port; Bogg studied and practiced Manipulation Arkana here before departing."
+    },
+    {
+      "name": "Farmers' Cooperative",
+      "status": "Harlan supplied provisions, rope, lantern oil, a basic tool kit, and a sturdy spare plank; Bogg departed east toward the Old Road."
+    },
+    {
+      "name": "Old Road clearing",
+      "status": "A clearing beyond the abandoned stone bridge. Bogg toppled the root-entwined stone structure and entered the underground chamber. The apparatus beneath was destroyed; the chamber suffered a major collapse. Bogg is currently unconscious during evacuation; Edrin is dragging her and Marek toward the cleared surface opening."
+    },
+    {
+      "name": "Underground chamber beneath the Old Road",
+      "status": "The circular stone door was forced out of its frame. Bogg found Edrin and Marek beside a root-entangled metal apparatus. Bogg encased and crushed the apparatus with Shield, stopping the roots; a deeper unknown presence continued knocking. Bogg then forced the ceiling upward to create an exit, fought the large beast at the opening, and caused a major collapse. The chamber is now heavily damaged and unstable."
+    }
+  ],
+  "events": [
+    {
+      "type": "character-background",
+      "description": "Bogg was orphaned by a raid involving a Drakanus user."
+    },
+    {
+      "type": "opening-scene",
+      "description": "Bogg awoke aboard a raider vessel during an assault on a massive Drakanus ship and joined the action on the upper deck."
+    },
+    {
+      "type": "combat",
+      "description": "Bogg used unconventional Arkana to tear open a large section of the Drakanus vessel's hull, then later struck and killed an armored commander with a Runic Flintlock headshot after the commander began gathering and releasing dark energy."
+    },
+    {
+      "type": "combat",
+      "description": "Bogg successfully formed a precise stationary Shield that intercepted and dissipated a dark-energy blast."
+    },
+    {
+      "type": "environment",
+      "description": "Bogg activated the steam mechanism of her Steampunk Cutlass, producing a dense cloud of hot steam that drifted across the deck."
+    },
+    {
+      "type": "sabotage",
+      "description": "Bogg used a grappling hook and rope from the armory to wrench the enemy vessel's steering assembly free, leaving the enemy ship without its steering connection and listing dangerously."
+    },
+    {
+      "type": "corpse",
+      "description": "Bogg attempted to retrieve the armored commander's corpse. While the retrieval crew hauled it across, she secretly formed and expanded a Shield inside it, splitting the corpse. She then kicked the remains into the water between the ships."
+    },
+    {
+      "type": "npc-rumor",
+      "description": "A grizzled raider told Bogg of Mother Veyra, a rumored Gravebinder in the lower docks of Harshelands."
+    },
+    {
+      "type": "sleep-and-location",
+      "description": "Bogg slept after the raid sequence and later woke aboard the raider vessel, which was moored at an unnamed dock. The exact dock, elapsed time, and any mechanical rest recovery have not been established."
+    },
+    {
+      "type": "xp-award",
+      "description": "Awarded Bogg 100 XP for defeating the armored Drakanus commander during the raid. This is a DM-awarded milestone reward for the significant enemy, not a previously recorded automatic XP calculation."
+    },
+    {
+      "type": "agreement",
+      "description": "Bogg told the captain she wants to make the beasts extinct and offered to help his crew. The captain offered mutual assistance without chains or ownership; Bogg accepted."
+    },
+    {
+      "type": "crew-introduction",
+      "description": "Bogg agreed to follow the captain to meet the crew. The captain's crew includes mostly Homonus, a few Orkathee, and a couple of Ur engineers; they take contracts, escort work, salvage, and raids, and do not take orders from any kingdom."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "At The Lantern Archive, Bogg practiced Manipulation Arkana with a metal coin. She demonstrated sustained levitation for several minutes with d20 18 + INT 2 = 20. A later attempt to maintain levitation while spinning the coin failed with d20 8 + INT 2 = 10; the coin wobbled and fell."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "Bogg attempted structural manipulation to compress a coin into a sphere. The attempt failed with d20 7 + INT 2 = 9, leaving the coin misshapen. She then attempted a compound process involving vibration, heating, compression, and cooling; it failed with d20 2 + INT 2 = 4, causing uneven heating and a small fleck of hot metal to break away. The librarian advised practicing the component techniques separately."
+    },
+    {
+      "type": "service",
+      "description": "The Lantern Archive librarian waived payment for Bogg's practice session after Bogg explained she had no money. Bogg said she hoped to return with gold she could manipulate. No currency was gained or spent."
+    },
+    {
+      "type": "quest-accepted",
+      "description": "Bogg accepted the Farmers' Cooperative request to investigate and deal with beasts attacking livestock near the abandoned stone bridge on the Old Road, and to look for two missing hunters. Harlan reported at least three distinct sets of tracks, including one considerably larger than the others; exact number and species remain unknown. Reward is 25 gold, with an unspecified extra reward promised personally by Harlan if both hunters are brought home alive. Harlan supplied a small bundle of dried meat and bread, a filled waterskin, a coil of rope, a small supply of lantern oil, and a basic tool kit. Bogg departed east toward the Old Road."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "Bogg experimented with using a Shield construct beneath a wooden plank as a continuously upward- and forward-pushing propulsion platform. She achieved initial stable low-altitude flight with d20 20 + INT 2 = 22, then practiced maintaining vertical, directional, and balance stability with d20 18 + INT 2 = 20. She kept the plank low and steady for several minutes, correcting small wobbles. This is a demonstrated application requiring concentration, not a new spell or automatic mastery."
+    },
+    {
+      "type": "departure",
+      "description": "After practicing Shield-propelled plank flight, Bogg said goodbye to the Farmers' Cooperative and departed east toward the abandoned stone bridge site on the Old Road, riding the plank."
+    },
+    {
+      "type": "stealth",
+      "description": "Near the abandoned stone bridge, Bogg used Detect Magic and detected faint old residue on the bridge stones and a stronger intermittent magical presence beyond the bridge among the trees. She hid behind a tree; Stealth check d20 12 + DEX 0 = 12. A beast approached the crashed plank and did not initially spot her."
+    },
+    {
+      "type": "combat",
+      "description": "Bogg attempted to entrap the beast with a Shield construct; the attempt failed (d20 6 + INT 2 = 8), briefly catching its hindquarters before the construct fractured. The beast spotted Bogg. She then attempted to propel a rice-grain-sized Shield sphere into its throat; the first attempt clipped its teeth and burst apart (d20 9 + INT 2 = 11). On a second attempt, the same tiny construct successfully reached the beast's throat (d20 13 + INT 2 = 15), interrupting its charge. The creature's final condition and consequences remain to be resolved."
+    },
+    {
+      "type": "combat",
+      "description": "During the Old Road encounter, Bogg fired at the first beast while it was choking from the tiny Shield construct in its throat. The first follow-up shot missed (d20 7 + DEX 0 = 7). Bogg then released the construct's compression force, allowing the beast to cough and breathe again. While retreating toward cover, she fired a second follow-up shot that missed (d20 3 + DEX 0 = 3). On a later shot while moving farther into the woods, she rolled d20 18 + DEX 0 = 18; the bullet struck the beast in the head and it went limp. Bogg continued into thicker trees for cover. A second, heavier creature's footsteps approached and then stopped nearby; its location and identity remain unknown."
+    },
+    {
+      "type": "environment",
+      "description": "At the clearing beyond the Old Road bridge, Bogg attempted to shove the old stone structure toward the rocky ravine using a broad Shield construct. The first attempt failed (d20 4 + INT 2 = 6), shifting a few stones and breaking off a chunk that rolled down the slope; the magical aura beneath the structure pulsed brighter and a deep thump came from below. Bogg then committed everything to a second attempt. The all-out manipulation succeeded (d20 15 + INT 2 = 17): the roots tore loose, the structure broke free, slid toward the drop, and tumbled down the slope. Its removal exposed a dark underground opening beneath the roots. The intermittent magical aura is now much stronger and appears to come from inside. The interior and what caused the thump remain unknown."
+    },
+    {
+      "type": "underground-discovery",
+      "description": "Behind the circular stone door beneath the Old Road clearing, Bogg found two missing hunters: Edrin, slumped but conscious, and Marek, face-down and barely responsive beside a strange metal apparatus. Dark root-like growths were spreading around the apparatus and Marek. Edrin said they had found the source beneath the Old Road; Marek touched it and the growth began. The apparatus emitted magical pulses and metallic clicks. Bogg formed a Shield shell around it and compressed it with full effort (d20 19 + INT 2 = 21), crushing the apparatus and stopping the roots. A deeper, unidentified presence continued knocking from below."
+    },
+    {
+      "type": "combat-and-escape",
+      "description": "Bogg forced the chamber ceiling upward with Shield (d20 14 + INT 2 = 16), opening an exit to the surface. A large magical beast appeared at the opening. Bogg shot it in the head; it was struck but remained active. She then propelled a tiny Shield sphere into its throat and expanded it, forcing the beast to recoil and fall outside the opening; the construct destabilized and burst. Bogg then shot the beast again in the head (d20 15 + DEX 0 = 15), after which it collapsed motionless. Bogg attempted to propel herself, Edrin, and Marek upward on a Shield platform, but the attempt critically failed (d20 1 + INT 2 = 3); the construct tilted and fractured, and all three fell back onto the chamber floor. Bogg next encased all three in a Shield sphere and expanded outward with full force (d20 14 + INT 2 = 16), clearing debris and throwing the beast's body away from the opening while the chamber collapsed around the shell. The exit was cleared and the Shield held temporarily. Bogg then lost consciousness. Edrin caught her; Bogg was breathing. Edrin and Marek were still alive, and all three were tethered together with Bogg's rope. Edrin began dragging them toward the opening. Bogg's exact HP, injuries, and the beast's confirmed death are not established."
+    }
+  ],
+  "lore": [],
+  "journal": [
+    {
+      "title": "Raid on the Drakanus vessel",
+      "summary": "Bogg awoke aboard a raider ship during an attack on a massive Drakanus vessel. She equipped her Runic Flintlock in her offhand and Steampunk Cutlass in her main hand, reviewed Light, Shield, and Detect Magic, then used unconventional Arkana to damage the enemy hull and block a dark-energy blast. She activated her cutlass's steam mechanism to create fog, further damaged the enemy ship with a concentrated Shield construct, and used a grappling hook to tear away its steering assembly. She shot an armored commander in the head, killing him. During an attempted corpse retrieval, she secretly split the corpse with an internal Shield construct and kicked the remains into the water. A raider mentioned the rumored necromancer Mother Veyra in Harshelands.",
+      "status": "Confirmed events; battle ongoing at last observation."
+    },
+    {
+      "title": "Rest and arrival at the docks",
+      "summary": "After the battle sequence, Bogg slept. She later woke aboard the raider vessel at an unnamed dock. The exact port, elapsed time, and any mechanical rest recovery remain unspecified.",
+      "status": "Confirmed sleep and current waking location."
+    },
+    {
+      "title": "Joining the raider crew",
+      "summary": "At the unnamed dock, Bogg spoke with the captain, said she wanted to make the beasts extinct, and offered to help the crew. The captain offered mutual assistance without ownership or obligation to stay. Bogg accepted and agreed to meet the crew.",
+      "status": "Confirmed agreement; crew introduction underway."
+    },
+    {
+      "title": "Lessons at The Lantern Archive",
+      "summary": "Bogg found The Lantern Archive on an unnamed island port and studied The Art of Manipulation: Principles of Force, Motion, and Material Control. Under the guidance of its unnamed librarian, she practiced levitating a coin for several minutes, then struggled to maintain levitation while adding rotation. She also attempted to reshape the coin and later tried a compound technique involving vibration, heating, compression, and cooling; both attempts were unsuccessful. The librarian advised breaking the process into separate skills. Bogg had no money to pay, so the librarian waived the fee. Bogg said she hoped to return with gold she could manipulate.",
+      "status": "Confirmed study and practice outcomes; Bogg remains at The Lantern Archive unless she chooses to leave."
+    },
+    {
+      "title": "The Old Road request",
+      "summary": "Bogg took the notice concerning beasts near the Old Road and spoke with Harlan at the Farmers' Cooperative. Harlan reported livestock attacks near an abandoned stone bridge about an hour east of the cooperative, at least three distinct sets of tracks, and two missing hunters last seen heading toward the bridge. The cooperative offers 25 gold for resolving the threat and an unspecified extra reward if both hunters are brought home alive. Harlan provided a small bundle of dried meat and bread, a filled waterskin, a coil of rope, a small supply of lantern oil, and a basic tool kit. Bogg set out east.",
+      "status": "Active; Bogg is traveling toward the Old Road."
+    },
+    {
+      "title": "Shield-propelled plank flight",
+      "summary": "Bogg asked Harlan for a spare plank, then formed a Shield construct beneath it and used continuous upward and forward force to ride it. She achieved initial stable low-altitude flight with d20 20 + INT 2 = 22. She then practiced maintaining control, keeping the plank low and steady and correcting small wobbles with d20 18 + INT 2 = 20. The practice demonstrated a novel propulsion application of Shield, requiring ongoing concentration. Bogg said goodbye to the farmers and departed east toward the Old Road bridge site.",
+      "status": "Confirmed practice and departure; destination not yet reached."
+    },
+    {
+      "title": "The beast at the Old Bridge",
+      "summary": "Bogg arrived near the abandoned stone bridge riding a Shield-propelled plank, then sent the plank crashing ahead to make noise and draw out anything nearby. Detect Magic revealed faint residue on the bridge stones and a stronger intermittent magical presence beyond the bridge among the trees. Bogg hid behind a tree (Stealth 12), but a beast investigating the noise eventually spotted her. An attempted Shield entrapment failed; a tiny Shield sphere aimed at its throat missed once before reaching its throat on a second attempt (d20 13 + INT 2 = 15). Bogg released the compression force, then fired three follow-up shots: the first two missed (totals 7 and 3), while the third struck the beast in the head (d20 18 + DEX 0 = 18), leaving it limp. A second, heavier creature approached through the woods and stopped nearby; its identity and exact position remain unknown. Bogg used Detect Magic and detected a new, stronger magical signature moving slowly through the woods, then successfully sneaked toward the intermittent aura (Stealth 17). She reached a clearing containing a roughly 2-meter-tall, 1.5-meter-wide old stone structure entwined in roots. A rocky slope and 5–6-meter drop lay about 12 meters to its left. Her first attempt to shove the structure with a broad Shield construct failed (d20 4 + INT 2 = 6), dislodging a stone and triggering a brighter pulse and deep thump from beneath. On an all-out second attempt (d20 15 + INT 2 = 17), she tore the roots free and sent the structure tumbling down the slope. Its removal exposed a dark underground opening from which the stronger magical aura appears to emanate. Bogg has not entered the opening; its interior, the source of the thump, the second creature, and the missing hunters remain unresolved. Bogg followed the intermittent aura underground and found the two missing hunters, Edrin and Marek, beside a root-entangled magical apparatus. Edrin explained that Marek had touched it and roots began growing. Bogg enclosed and crushed the apparatus with Shield (d20 19 + INT 2 = 21), stopping the roots, though a deeper unknown presence continued knocking. She forced the ceiling open (d20 14 + INT 2 = 16), encountered a large magical beast at the exit, disrupted it with a Shield sphere expanded in its throat, then shot it in the head (d20 15 + DEX 0 = 15); it collapsed motionless, but death is unconfirmed. An attempted Shield lift for all three failed critically (d20 1 + INT 2 = 3). Bogg then encased herself, Edrin, and Marek in a Shield sphere and expanded outward (d20 14 + INT 2 = 16), clearing the opening as the chamber collapsed. Bogg passed out from the exertion; she was breathing, and Edrin began dragging her and Marek toward the surface. All three are tethered with Bogg's rope. Bogg's current HP and any injuries are unestablished.",
+      "status": "Active; Bogg is unconscious during evacuation from the collapsed underground chamber. Edrin and Marek are alive; Edrin is attempting to bring them to the surface. The deeper presence and remaining beast threat are unresolved."
+    }
+  ],
+  "terms": [],
+  "sceneMap": null,
+  "metadata": {
+    "initialized": true,
+    "status": "campaign-in-progress",
+    "notes": [
+      "This is the initial Arkana ledger, not a copy of another campaign.",
+      "Unspecified mechanics and personal character details are intentionally left undefined.",
+      "Do not infer or invent changes to this ledger.",
+      "Session checkpoint saved after the opening raid sequence. The Drakanus vessel remains afloat but heavily damaged; the current battle outcome is unresolved.",
+      "Sleep-triggered checkpoint: Bogg slept after the raid sequence and woke aboard the raider vessel at an unnamed dock; no unconfirmed rest recovery or elapsed duration was added.",
+      "Checkpoint: Bogg accepted the captain's offer of mutual assistance and is being introduced to the crew. Awarded 100 XP for defeating the armored Drakanus commander; XP total is now 100.",
+      "Checkpoint: Recorded Bogg's Manipulation Arkana study and practice at The Lantern Archive, including roll outcomes and the librarian's waived fee. Currency remains unrecorded; no money was gained or spent.",
+      "Checkpoint: Bogg accepted the Farmers' Cooperative beast-hunt request, agreed to look for two missing hunters, received basic provisions and equipment from Harlan, and departed east toward the Old Road. Exact quantities of supplies remain unspecified.",
+      "Spellbook clarification: Reconfirmed and explicitly stored all three known spells in character.spellbook: Light (cantrip), Shield (level 1 reaction, +5 AC until start of Bogg's next turn, with documented unconventional applications demonstrated in play), and Detect Magic (level 1 ritual). No additional spells or spell slots were added.",
+      "Checkpoint: Bogg obtained a spare wooden plank from Harlan and demonstrated low-altitude propulsion using a continuously pushing Shield construct. Stability practice was successful (d20 18 + INT 2 = 20); Bogg departed east toward the Old Road bridge site riding the plank. This is a demonstrated Shield application, not a new spell.",
+      "Checkpoint: Recorded Bogg's approach to the Old Bridge, Detect Magic observations, successful concealment, failed entrapment, and two tiny Shield-sphere attacks. The second sphere reached the beast's throat (total 15); do not assume death or any further outcome until played.",
+      "Checkpoint: Recorded Bogg's two missed follow-up shots, release of the tiny Shield's compression force, successful moving shot (d20 18 + DEX 0 = 18) that struck the first beast in the head and left it limp, and retreat into thicker tree cover. A second creature approached and stopped nearby; its identity and exact location remain unknown.",
+      "Checkpoint: Recorded Bogg's stealthy approach to the intermittent aura (Stealth 17), discovery of the rooted stone structure and nearby rocky ravine, failed initial shove (6), and successful all-out Shield manipulation (17) that toppled the structure down the slope and exposed an underground opening emitting a stronger magical aura.",
+      "Story reconciliation: Re-read the full Actual Ledger and updated stale campaign state. The Steampunk Cutlass remains with the Ur engineers and is not equipped or carried by Bogg; the wooden plank was crashed near the Old Road bridge and has not been recovered. Updated the quest, Old Road location, and journal to reflect Bogg's current position at the exposed underground opening. No unconfirmed creature deaths, hunter outcomes, or underground discoveries were added.",
+      "Checkpoint: Bogg found missing hunters Edrin and Marek underground. She crushed the root-entangled apparatus with Shield (21), stopping the roots; a deeper presence continued knocking. She opened the ceiling (16), fought a large beast at the exit, and shot it in the head (15), leaving it motionless but not confirmed dead. A group Shield lift critically failed (3). Bogg then expanded a Shield shell outward (16), clearing the exit during a chamber collapse. Bogg lost consciousness but remained breathing; Edrin is dragging her and Marek toward the surface. They are tethered together with Bogg's rope. Do not invent HP loss, injuries, or confirmed creature death."
+    ]
+  }
+}
