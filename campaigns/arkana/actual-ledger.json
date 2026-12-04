@@ -285,7 +285,7 @@
     },
     {
       "name": "Sheltered cove between two rocky islands",
-      "status": "Current operation: Bogg is aboard the larger rival pirate vessel on the lowest storage deck. After a partial attempt to drill through the deck with two rough stones split a plank and alerted two crewmen, Bogg successfully enclosed both crewmen in a Shield construct and compressed them together with overwhelming force (d20 20 + INT 2 = 22). Both are pinned and severely crushed; their exact injuries and whether they are alive are not yet established. The noise has carried through the ship and hurried footsteps are approaching from above. Rusk, Talla, and Bren separately infiltrated the smaller escort ship; their progress remains unknown."
+      "status": "Current operation: Bogg is concealed near crates on the lowest storage deck of the larger rival pirate vessel. Two crewmen were enclosed and severely crushed inside Shield, then dragged beneath the stairs and hidden under crates and canvas; Shield was collapsed. Their exact injuries and whether they are alive remain unconfirmed. A lantern-bearing pirate entered to investigate the damaged planks but did not discover Bogg or the concealed men; after searching, he left through the hatch. Bogg then used her two rough stones to drill through the lower hull (d20 14 + INT 2 = 16), creating a small breach through which seawater is now jetting and trickling into the compartment. A crewman shouted that water had entered and called for the bilge to be checked. The ship remains afloat; extent of flooding and crew response are unknown. Rusk, Talla, and Bren remain aboard the smaller escort ship; their progress is unknown."
     }
   ],
   "events": [
@@ -432,6 +432,14 @@
     {
       "type": "combat",
       "description": "On the lowest storage deck of the larger rival pirate vessel, Bogg used Shield to enclose two approaching crewmen and compress them together (d20 20 + INT 2 = 22). Both were pinned and severely crushed; their exact injuries and whether they survived remain unconfirmed. The noise carried through the ship, and hurried footsteps approached from above."
+    },
+    {
+      "type": "stealth",
+      "description": "After hiding the two severely crushed crewmen beneath the stairs under crates and canvas (d20 20 + INT 2 = 22), Bogg collapsed Shield and remained concealed near storage crates. A lantern-bearing pirate entered the storage deck, inspected the damaged planks, and searched the room but did not spot Bogg or the hidden men. He called up that the damage was only to the boards and left through the hatch."
+    },
+    {
+      "type": "sabotage",
+      "description": "Bogg resumed drilling with both rough stones, this time cutting through the outer hull beneath the lowest storage deck. Check: d20 14 + INT 2 = 16. The stones broke through the final layer, creating a small breach and allowing seawater to jet and trickle into the compartment. A crewman shouted that water was entering and called for the bilge to be checked. The ship remains afloat; flooding rate, damage extent, and crew response are not yet known."
     }
   ],
   "lore": [],
