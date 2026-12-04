@@ -15,7 +15,10 @@ Campaigns are stored in the browser's local storage on that PC and browser. Use 
 - Campaign creation with 5e SRD-compatible, Homebrew, and custom ruleset choices.
 - Editable character sheet with five editable sample character templates.
 - 14 × 10 tile map with floor, wall, water, door, player, and enemy tiles.
-- Dice roller for common dice and expressions such as `2d6+3`.
+- Click-to-move player token with speed-based movement limits and blocked terrain.
+- Turn-based combat with initiative order, enemy HP/AC, damage, healing, and death saves.
+- Ability checks that roll a d20 plus the selected ability modifier against a chosen DC.
+- Dice roller for common dice and expressions such as `2d6+3`, plus ability checks.
 - Journal entries and local campaign save/load.
 - JSON backup export and import.
 - AI Dungeon Master chat using an OpenAI-compatible chat-completions endpoint.
