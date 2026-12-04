@@ -22,6 +22,7 @@
 </main></div><footer>SoloQuest · Campaign data stays in this browser · No account required</footer><div id="toast" class="toast hidden"></div>
 <script>
 const KEY='soloquest_campaigns_v1',ACTIVE='soloquest_active_v1',$=id=>document.getElementById(id);let campaigns={},activeId=null,tool='floor',rolls=[];
+try{['soloquest_dm_provider_configs_v1','soloquest_shared_dm_instructions_v1','soloquest_dm_settings_v1','soloquest_dm_provider'].forEach(key=>localStorage.removeItem(key))}catch(e){}
 
 const blankMap=()=>Array.from({length:10},(_,y)=>Array.from({length:14},(_,x)=>(x===0||y===0||x===13||y===9)?'wall':'floor'));
 const blankCharacter=()=>({name:'',species:'',charClass:'',background:'',level:1,xp:0,str:10,dex:10,con:10,int:10,wis:10,cha:10,hp:10,maxHp:10,ac:10,speed:'30 ft',initiative:'+0',prof:'+2',skills:'',inventory:'',spells:[],spellSlots:[],personality:'',backstory:'',features:[],resources:[]});
