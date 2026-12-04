@@ -1,0 +1,743 @@
+{
+  "schemaVersion": 1,
+  "campaign": {
+    "id": "arkana",
+    "name": "Arkana",
+    "ruleset": "homebrew",
+    "genre": "dark fantasy",
+    "tone": "grim",
+    "difficulty": "balanced",
+    "startingLevel": 1,
+    "setting": {
+      "world": "A steampunk magic world",
+      "region": "Topland",
+      "magicSystems": {
+        "Arkana": "Common magic that bends, mends, and alters the building blocks of matter.",
+        "Drakanus": "Forbidden ancient magic that destroys matter; known uses include strength enhancement and powerful blasts."
+      },
+      "factions": [
+        {
+          "name": "Homonus",
+          "description": "Humans."
+        },
+        {
+          "name": "Orkathee",
+          "description": "Orks."
+        },
+        {
+          "name": "Ur",
+          "description": "Dwarves."
+        },
+        {
+          "name": "Nov'l",
+          "description": "Elves."
+        },
+        {
+          "name": "Drakus",
+          "description": "A newer faction that follows and worships the ancient ones; not a mixed-settlement faction."
+        }
+      ],
+      "settlementNotes": "Main cities correspond to the races. Mixed-race settlements exist for all groups except Drakus.",
+      "languageNotes": {
+        "Orkish": "Vocabulary uses many K and Z sounds.",
+        "Human": "Ordinary human languages.",
+        "DwarvenAndElven": "Languages adjacent to the Ancient tongue.",
+        "Drakus": "A language older than the oldest recorded dwarven and elven kingdom records."
+      },
+      "worldRules": [
+        "Use d20 rolls where appropriate.",
+        "The player character can die.",
+        "The world is dangerous and actively threatens the character."
+      ]
+    }
+  },
+  "character": {
+    "name": "Bogg Shogoth",
+    "ancestry": "Half-orc, half-human",
+    "class": "Marksman Mage",
+    "level": 1,
+    "experience": 100,
+    "abilityScores": {
+      "STR": 11,
+      "DEX": 11,
+      "CON": 8,
+      "INT": 15,
+      "WIS": 10,
+      "CHA": 15
+    },
+    "hitPoints": {
+      "current": 10,
+      "maximum": 10
+    },
+    "armorClass": 10,
+    "speed": 30,
+    "initiative": 0,
+    "proficiencyBonus": 2,
+    "statGeneration": "pointbuy",
+    "skillsAndSpecializations": [
+      {
+        "name": "Pickpocketing",
+        "type": "skill concept",
+        "mechanicalProficiency": "not yet specified"
+      },
+      {
+        "name": "Stealth",
+        "type": "skill concept",
+        "mechanicalProficiency": "not yet specified"
+      },
+      {
+        "name": "Unconventional use of Arkana",
+        "type": "custom specialization",
+        "mechanicalBenefits": "not yet defined"
+      },
+      {
+        "name": "Advanced Marksman",
+        "type": "custom specialization",
+        "mechanicalBenefits": "not yet defined"
+      }
+    ],
+    "personality": null,
+    "ideals": null,
+    "bonds": null,
+    "flaws": null,
+    "backstory": {
+      "established": [
+        "Bogg was orphaned by a raid involving a Drakanus user.",
+        "She taught herself Arkana in the Harshelands by watching mages, sneaking into libraries, and learning through trial and error.",
+        "Her method of using Arkana differs from conventional practitioners.",
+        "She does not know who was responsible for the raid."
+      ],
+      "unresolved": [
+        "Further details of the raid and her early life."
+      ]
+    },
+    "inventory": [
+      {
+        "name": "Runic Flintlock",
+        "quantity": 1,
+        "category": "Weapons",
+        "equipped": true,
+        "properties": "Not yet specified."
+      },
+      {
+        "name": "Steampunk Cutlass",
+        "quantity": 1,
+        "category": "Weapons",
+        "equipped": true,
+        "description": "Retrieved from the Ur engineers aboard the Manyfold Company ship after inspection. The mechanism was found sound, with no cracks or leaks; no modifications or refill capsules were installed. It remains unchanged from its prior configuration.",
+        "properties": {
+          "steamEjection": "Controllable",
+          "triggerCondition": "Blade is lodged in a target or object",
+          "effect": "Forcefully propels the blade outward to assist extraction",
+          "pressureOrFuelLimits": "Not yet specified",
+          "damageOrCombatBonuses": "Not yet specified"
+        }
+      },
+      {
+        "name": "Dried meat and bread",
+        "quantity": 1,
+        "category": "Provisions",
+        "description": "A small bundle provided by the Farmers' Cooperative; exact quantity unspecified."
+      },
+      {
+        "name": "Waterskin",
+        "quantity": 1,
+        "category": "Provisions",
+        "description": "Filled with water; capacity unspecified."
+      },
+      {
+        "name": "Rope",
+        "quantity": 1,
+        "category": "Equipment",
+        "description": "A coil of rope provided by the Farmers' Cooperative; length unspecified."
+      },
+      {
+        "name": "Lantern oil",
+        "quantity": 1,
+        "category": "Supplies",
+        "description": "A small supply provided by the Farmers' Cooperative; volume unspecified."
+      },
+      {
+        "name": "Basic tool kit",
+        "quantity": 1,
+        "category": "Tools",
+        "description": "A basic kit loaned/provided by the Farmers' Cooperative; contents unspecified."
+      },
+      {
+        "name": "Wooden plank",
+        "quantity": 1,
+        "category": "Equipment",
+        "description": "A sturdy spare plank given to Bogg by Harlan. Bogg used it as a Shield-propelled riding platform, then sent it crashing into the roadside near the Old Road bridge; it has not been recovered."
+      },
+      {
+        "name": "Rough stones",
+        "quantity": 2,
+        "category": "Tools / practice objects",
+        "description": "Two palm-sized rough stones used for Arkana control practice; Bogg confirmed she brought both ashore and aboard the rival ship."
+      },
+      {
+        "name": "Reinforced armor",
+        "quantity": 1,
+        "category": "Armor",
+        "equipped": true,
+        "description": "An old reinforced armor set taken from the Manyfold Company's spare equipment. Inspected by Bogg (d20 16 + INT 2 = 18): scratched but structurally sound, no cracks, inner padding intact, replacement straps and stitching secure, joints move freely. Exact armor rating and weight have not been established."
+      },
+      {
+        "name": "Ship provisions",
+        "quantity": 1,
+        "category": "Provisions",
+        "equipped": false,
+        "description": "Additional food taken from the ship's stores; exact contents and quantity unspecified."
+      }
+    ],
+    "equippedItems": [
+      "Runic Flintlock (offhand)",
+      "Steampunk Cutlass",
+      "Reinforced armor (armor rating not established)"
+    ],
+    "spellbook": [
+      {
+        "name": "Light",
+        "type": "cantrip",
+        "description": "Creates a mote of illumination for basic lighting."
+      },
+      {
+        "name": "Shield",
+        "level": 1,
+        "type": "reaction",
+        "description": "Creates a protective magical barrier; grants +5 AC until the start of Bogg's next turn. Bogg has demonstrated unconventional control beyond ordinary self-protection: precise placement at a chosen location, remote barrier creation, moving a Shield construct to push a target, applying force against structures including a ship's hull, intercepting and dissipating a dark-energy blast, and internal manipulation demonstrated against the armored commander. These are demonstrated applications, not guaranteed automatic successes."
+      },
+      {
+        "name": "Detect Magic",
+        "level": 1,
+        "type": "ritual",
+        "description": "Reveals nearby magical auras."
+      }
+    ],
+    "spellSlots": [],
+    "classFeatures": [],
+    "limitedUseResources": [],
+    "conditions": [
+      "Recovered consciousness after collapsing from a full-force Shield expansion during the escape. Exact HP and injuries remain unestablished."
+    ],
+    "currency": "0 gold"
+  },
+  "quests": [
+    {
+      "name": "Beasts Near the Old Road",
+      "description": "Investigate and deal with the creatures attacking livestock near an abandoned stone bridge in the woods east of the Farmers' Cooperative. At least three distinct sets of tracks have been found; exact number and species unknown. Two hunters who went to investigate have not returned. Finding them, preferably alive, is an additional priority.",
+      "status": "Active; Bogg destroyed the underground apparatus and stopped the root growth, and both missing hunters, Edrin and Marek, were brought back alive. Bogg regained consciousness aboard the raider vessel at the docks, then visited Harlan at the Farmers' Cooperative. Harlan paid the promised 25 gold; Bogg returned 15 gold to the cooperative for those in need and kept 10 gold initially; she later contributed 5 gold to the raider captain as voluntary rent, leaving 5 gold. Bogg requested help from the island's higher authorities because she does not know whether the deeper presence was stopped. The deeper knocking presence and remaining creatures remain unresolved.",
+      "reward": "25 gold for resolving the beast threat; Harlan promised an unspecified extra reward if both missing hunters are brought home alive. Partial payment may be discussed."
+    }
+  ],
+  "npcs": [
+    {
+      "name": "Mother Veyra",
+      "description": "A rumored Gravebinder/necromancer said to work in the lower docks of Harshelands; Bogg has not met her.",
+      "status": "Rumored; location and capabilities unverified."
+    },
+    {
+      "name": "Raider captain (unnamed)",
+      "description": "Captain of the raider vessel. Leads a mixed crew that takes contracts, escort work, salvage, and raids. Offered Bogg a place aboard without obligation.",
+      "status": "Met; Bogg accepted an open-ended working arrangement to help the crew in exchange for their help hunting the beasts she wants extinct. Bogg voluntarily contributed 5 gold as rent; the captain accepted, noting he had not requested payment and that their mutual arrangement remains unchanged."
+    },
+    {
+      "name": "Lantern Archive librarian (unnamed)",
+      "description": "A middle-aged Homonus woman who guided Bogg through practical exercises in Manipulation Arkana.",
+      "status": "Met; previously guided Bogg through practical Manipulation Arkana exercises and waived the session fee. On Bogg's return, she paid six gold for the librarian's help."
+    },
+    {
+      "name": "Edrin",
+      "description": "One of the two missing hunters found underground beneath the Old Road clearing. His companion is Marek.",
+      "status": "Alive; returned to the Farmers' Cooperative after rescue. Conscious but injured and exhausted; available to give an account of the underground events."
+    },
+    {
+      "name": "Marek",
+      "description": "One of the two missing hunters found face-down beside the strange metal apparatus underground.",
+      "status": "Alive; returned to the Farmers' Cooperative after rescue. Recovering after being freed from the root growth; exact condition not established."
+    },
+    {
+      "name": "Garrick Voss",
+      "description": "Captain of the mixed raider crew, now called the Manyfold Company.",
+      "status": "Name disclosed to Bogg; she may call him Garrick. He agreed to verify captured pirates for bounties and warrants, collect valid bounties, and release those without bounties. He named the crew the Manyfold Company."
+    },
+    {
+      "name": "Magistrate Corven",
+      "description": "A stern Homonus man in a dark green coat, overseeing the island authority office.",
+      "status": "Taking Bogg's Old Road report seriously; requested original report and separate statements from Edrin and Marek, and intends to assemble a prepared survey team. Bogg agreed to accompany it and warned the underground chamber may have collapsed. Crew notification remains pending. Bogg sent an upward white Light-mote 'I'm okay' signal to the Manyfold Company from outside the office (d20 20 + INT 2 = 22); a faint white answering flash came from the ship's direction."
+    }
+  ],
+  "relationships": [
+    {
+      "parties": [
+        "Bogg Shogoth",
+        "Raider crew"
+      ],
+      "status": "New ally/crew association; Bogg agreed to help the crew when work calls, and the captain agreed to help her hunt the beasts. No ownership or obligation to remain."
+    },
+    {
+      "parties": [
+        "Bogg Shogoth",
+        "Manyfold Company"
+      ],
+      "status": "Bogg and Captain Garrick Voss agreed to use the name Manyfold Company for the diverse crew. Bogg is associated with the group as an ally/member by mutual arrangement, without ownership or obligation to remain."
+    }
+  ],
+  "locations": [
+    {
+      "name": "Harshelands",
+      "status": "Known from backstory; current starting position within the region not yet established."
+    },
+    {
+      "name": "Raider vessel",
+      "status": "Moored at an unnamed dock. Bogg is aboard and preparing an advance sabotage party with Rusk, Talla, and Bren. The captain has confirmed the rival pirates' sheltered cove location and discussed a visual signal plan."
+    },
+    {
+      "name": "Massive Drakanus vessel",
+      "status": "Enemy ship currently listing heavily after major hull damage and destruction of its steering assembly; still afloat at last observation."
+    },
+    {
+      "name": "Unnamed dock",
+      "status": "Current port area; the raider vessel is moored here. The specific port and city are not yet established. Bogg woke aboard the vessel after the Old Road incident. Bogg has begun a commercial experiment with the Manyfold Company: the crew obtained five kegs of seawater. She processed one keg, extracting a substantial amount of coarse salt and freezing most of the remaining largely desalinated water into a substantial block of ice; a little concentrated brine and impurities remain. Four kegs of seawater are still unprocessed. Two of the three captured pirates had valid warrants and their bounties were collected; the third had no warrant and was released. The bounty payout amount, salt/ice quantities, buyers, and sale prices are not yet established. Bogg processed the remaining four seawater kegs using the same Arkana method, producing four more substantial batches of coarse salt and ice. She sold three batches of salt and three batches of ice to a local merchant through Garrick's negotiation; the agreed price and payment amount were not stated, so no currency total is recorded. Two batches of salt and two batches of ice were retained; one retained ice batch was used to chill beer for a crew celebration. Bogg helped prepare the celebration, then went to sleep while the crew celebrated as returning members came back. The celebration's duration, attendance, and any other purchases are not established. Locals confirmed this port is on the same island as The Lantern Archive. The Archive is uphill beyond the old clocktower; Bogg has now returned there. Bogg is currently away from the dock at the island authority office. She is wearing a plain dark travelling cloak and simple half-mask borrowed from Garrick; these are to be returned. She asked Magistrate Corven's office to inform the Manyfold Company that she is accompanying an official survey to the Old Road; notification is pending. Bogg sent an upward white Light-mote 'I'm okay' signal from outside the authority office; it was clearly visible from the harbor (d20 20 + INT 2 = 22), and a faint white answering flash came from the ship's direction. This confirms the crew received or acknowledged a signal, but no message beyond the visible exchange is established. Bogg returned to the Manyfold Company ship, retrieved her Steampunk Cutlass after the Ur engineers inspected it and found no cracks or leaks; no modifications or refill capsules were installed. She took an old reinforced armor set from the ship's spare equipment and additional food provisions; armor rating and food quantity remain unspecified. Bogg is currently aboard the ship. Bogg inspected the reinforced armor herself (d20 16 + INT 2 = 18): it is scratched but structurally sound, with intact padding, secure straps and stitching, and freely moving joints. The maker's mark beneath the left shoulder plate is mostly obscured by grime and remains unidentified. Bogg then left the ship carrying her retrieved cutlass, reinforced armor, flintlock, and additional ship provisions, returning toward Magistrate Corven and the assembled survey group; arrival and the group's departure status remain pending."
+    },
+    {
+      "name": "The Lantern Archive",
+      "status": "Small stone library uphill beyond the old clocktower on the same island as the current unnamed port. Bogg previously studied and practiced Manipulation Arkana here with an unnamed middle-aged Homonus woman librarian, who guided her through practical exercises and waived the session fee. Bogg has now returned to the Archive."
+    },
+    {
+      "name": "Farmers' Cooperative",
+      "status": "Harlan supplied Bogg's initial provisions and equipment. After the Old Road incident, Bogg returned here, received the 25-gold reward, donated 15 gold back to the cooperative for those in need, and retained 10 gold. Harlan is arranging contact with the island authorities at Bogg's request. Edrin and Marek have returned alive."
+    },
+    {
+      "name": "Old Road clearing",
+      "status": "Current survey site. Bogg led Magistrate Corven and the prepared survey party to the clearing. She formed a rapidly rotating stone cutting disc from fused pebbles (d20 19 + INT 2 = 21) and used it to cut loose rubble into gravel and dust. The disc struck an embedded curved metal object, producing sparks and a metallic clang; Bogg stopped the disc. A knock sounded from beneath the rubble. Bogg then suspended molten stone above the exposed metal and used a remote Shield construct to shove the metal aside (d20 13 + INT 2 = 15), dislodging it without collapsing the remaining entrance. A strange resistance beneath the metal moved with it and disappeared when the metal was displaced. A dark opening was exposed. Bogg divided the molten stone into four independently controlled blobs for illumination and defense, then advanced into the passage while maintaining them (d20 20 + INT 2 = 22). The blobs remain stable and evenly spaced. Inside, old deliberate grooves are visible in the stone walls. A hunched, partially obscured shape is visible farther down beyond a bend; wet breathing is audible. Its identity, distance, and intent are unknown. Magistrate Corven and the survey party remain outside; Corven called after Bogg, and the party retreated behind the trees. Bogg cast Light to illuminate the passage and chamber. The hunched figure was revealed as a gaunt, mud-caked man with dark root-like tendrils emerging beneath his clothing and entering cracks in the stone; he appeared conscious and recognized Bogg. Bogg used one molten blob to sever the tendrils. The severed tendrils writhed on the floor and one lashed at Bogg's boot before recoiling from the heat. The man warned, 'Now it knows.' A heavy thud came from deeper underground. Bogg began reshaping two of the four molten blobs into stone gloves and attempting to cool them; this work was interrupted before a result was established. She then hauled the man out of the passage (d20 15 + STR 0 = 15). Corven and two guards caught and lowered him onto a blanket; the older woman began examining his breathing and the severed tendrils. A further heavy thud came from directly beneath the clearing. The man's identity, condition, and the source of the thuds remain unknown. After Bogg asked Corven to cuff the rescued man, two guards secured his wrists in iron cuffs and moved him under guard; the older woman noticed faint dark branching lines beneath his skin. A heavy thud followed. Bogg then attempted to tear the earth open with her four molten blobs ready; d20 19 + INT 2 = 21. She split the clearing into a widening trench, exposing a gigantic buried mass of stone, soil, and tangled black roots. The creature began rising, with pale narrow openings unfolding where its head should be. Its roots began whipping toward the surface. Corven ordered a retreat; the cuffed man began laughing. The creature's nature, capabilities, and next action remain unknown. Bogg reshaped the four molten blobs into two long tapered molten spikes and two articulated floating hands. She launched both spikes into the creature; both penetrated its upper mass, but the surrounding roots tightened around the impact points and began drawing the heat inward, suggesting it may be absorbing or interacting with the heat. The two floating hands remained under her control. Bogg then formed a complete Shield enclosure around the creature and its exposed underground mass (d20 14 + INT 2 = 16); the barrier held against roots striking from within. She compressed the enclosure (d20 15 + INT 2 = 17), compacting the creature and surrounding mass until the Shield stopped at approximately twelve feet across. Further compression was resisted by an unfamiliar force pressing against her Arkana. A voice entered Bogg's mind, claiming to be Ancient, but explicitly stating it was not Drakanus; it said it had been beneath roads and cities and recognized something familiar in Bogg's way of using Arkana. Bogg shouted for it to leave her head and attempted to expel it (d20 11 + INT 2 = 13). The mental pressure loosened and the voice withdrew to a distant, muffled presence; Bogg regained control of her thoughts, but whether the presence was fully expelled is unknown. The Shield remains active around the creature, with the two molten spikes embedded inside and the two floating hands still under Bogg's control. The cuffed man warned Bogg not to fight the presence because that is how it finds a way in; the warning's meaning is unverified. Bogg asked whether a runecaster was available and clarified that she needed someone capable of creating a binding rune immediately. Corven said no specialist was present; the older surveyor could read some old inscriptions but was not a proper runecaster. The cuffed man warned that binding the creature could give it a connection or way in; he instead claimed it should be disconnected from the root network through its metal anchor, though the danger of damaging the wrong part was unknown. Bogg heated the exposed metal ring and melted it completely, destroying all carved inscriptions (d20 17 + INT 2 = 19). The Shield sphere pulsed violently during the melting, but the creature did not break free. Bogg then released the Shield. The sphere vanished; the two embedded molten spikes fell into the rubble. The creature remained slumped and apparently motionless; one black root twitched. No telepathic voice or vibration followed immediately. Its death, disconnection from the root network, and current threat remain unconfirmed. Bogg's two floating Arkana hands remain under her control. Corven and the survey party remain at the clearing, watching cautiously. After releasing the Shield, Bogg attempted to melt the creature's body with Arkana (d20 19 + INT 2 = 21). The exposed stone glowed and softened, cracks spread, and roots blackened, curled, and burned; however, the creature contracted violently, its pale openings unfolded with intense light, and a deep vibration shook the clearing. The creature remained active despite severe damage. Bogg then began tearing open more earth to expose what lay beneath; thick roots shot downward as if trying to anchor themselves, and Corven warned that it was reaching deeper layers. Bogg redirected her effort to search for whatever powered it, succeeding with d20 18 + INT 2 = 20. She spotted that most roots converged beneath the creature's central mass. Removing more soil revealed a dark, glass-like formation embedded deep underground, threaded with faint violet-lit veins. The roots connect directly to it. Unlike the creature's body, the formation showed no visible softening or cracking from the heat. The older surveyor called it a possible core or something acting as one. It pulsed once, and all remaining roots tightened simultaneously. Its nature, function, and vulnerability remain unknown."
+    },
+    {
+      "name": "Underground chamber beneath the Old Road",
+      "status": "The circular stone door was forced out of its frame. Bogg found Edrin and Marek beside a root-entangled metal apparatus. Bogg encased and crushed the apparatus with Shield, stopping the roots; a deeper unknown presence continued knocking. Bogg then forced the ceiling upward to create an exit, fought the large beast at the opening, and caused a major collapse. The chamber is now heavily damaged and unstable."
+    },
+    {
+      "name": "Sheltered cove between two rocky islands",
+      "status": "Current operation: Bogg infiltrated the larger rival pirate vessel while Rusk, Talla, and Bren infiltrated the smaller escort. On the larger ship, Bogg sabotaged the hull and caused it to capsize; two crewmen were severely crushed and hidden beneath stairs (survival unconfirmed), and two pirates were pulled underwater (fate unresolved). Bogg later captured three rival pirates alive on the far flank. The smaller escort was split lengthwise with Shield (d20 17 + INT 2 = 19) while Bogg held both halves apart so Rusk, Talla, and crew could rescue Bren from the flooded engine room. Bren was extracted alive. Bogg then attempted to push both hull halves away from people before releasing Shield, but critically failed (d20 1 + INT 2 = 3); one section twisted, a timber snapped, and the section nearest the rescue boat slammed into the water, washing two sailors off their feet. Rusk pulled Bren clear; no one is confirmed injured. The remaining section began sinking. Bogg redirected efforts to salvage and successfully pulled the wreck sections toward shore with Shield (d20 12 + INT 2 = 14). The forward section rests on sand and is relatively stable; the rear section's cracked keel rests against a submerged rock and could roll if disturbed; central debris has heavy beams wedged above a flooded compartment, with one beam carrying much of the weight. Bogg warned the crew not to touch the unstable section. She has now ordered the crew to temporarily reinforce the wreck themselves and recover all usable material, including hull timber and nails, while she goes to speak with the captain. The crew's reinforcement and salvage progress, and the captain conversation, remain unresolved. Bogg is now beside a conscious pirate pinned beneath the wreckage; the pirate reports he cannot feel his legs. Rusk warns that the load-bearing beam must not be shifted carelessly. Bogg has manipulated one gold coin from her purse into a controlled, white-hot rotating molten-gold saw (d20 11 + INT 2 = 13; d20 16 + INT 2 = 18; d20 20 + INT 2 = 22). She has not yet used it to cut the pirate or wreckage. Bogg then used the controlled white-hot rotating gold saw to amputate the trapped pirate's pinned leg (d20 18 + INT 2 = 20). The cut was controlled and the pirate was freed; the intense heat seared the wound but does not guarantee complete bleeding control or prevent shock. Rusk and nearby crew are assisting him. His survival and longer-term condition remain unresolved. After the pirate's amputation, Bogg spoke with the captain, learned his name is Garrick Voss, and told him she prefers to be called Bee. She proposed checking captured pirates for bounties and releasing those without bounties; Garrick agreed, subject to verifying identities and warrants first. Garrick named the crew the Manyfold Company, representing its diverse membership, and the crew reacted positively. Bogg then spent a week practicing simultaneous levitation and rotation of a pebble, achieving stable unattended rotation that continued through sleep. The pirate's medical outcome, prisoner verification, salvage results, and any next destination remain unresolved. Bogg checked on the amputated pirate after approximately one week; he survived but remains weak and has been unconscious much of the time. He mentioned the black-banner ship and the merchant Darik, whose sealed letter bore three hooked lines around a circle, as a possible lead toward the Drakus. Garrick estimates about a day's sailing to the nearest port, where the three captured pirates can be checked against warrants and bounty records. Bogg has chosen to sleep during the voyage while practicing temperature manipulation in a levitating, rotating rock; the practice result and arrival details remain pending."
+    }
+  ],
+  "events": [
+    {
+      "type": "character-background",
+      "description": "Bogg was orphaned by a raid involving a Drakanus user."
+    },
+    {
+      "type": "opening-scene",
+      "description": "Bogg awoke aboard a raider vessel during an assault on a massive Drakanus ship and joined the action on the upper deck."
+    },
+    {
+      "type": "combat",
+      "description": "Bogg used unconventional Arkana to tear open a large section of the Drakanus vessel's hull, then later struck and killed an armored commander with a Runic Flintlock headshot after the commander began gathering and releasing dark energy."
+    },
+    {
+      "type": "combat",
+      "description": "Bogg successfully formed a precise stationary Shield that intercepted and dissipated a dark-energy blast."
+    },
+    {
+      "type": "environment",
+      "description": "Bogg activated the steam mechanism of her Steampunk Cutlass, producing a dense cloud of hot steam that drifted across the deck."
+    },
+    {
+      "type": "sabotage",
+      "description": "Bogg used a grappling hook and rope from the armory to wrench the enemy vessel's steering assembly free, leaving the enemy ship without its steering connection and listing dangerously."
+    },
+    {
+      "type": "corpse",
+      "description": "Bogg attempted to retrieve the armored commander's corpse. While the retrieval crew hauled it across, she secretly formed and expanded a Shield inside it, splitting the corpse. She then kicked the remains into the water between the ships."
+    },
+    {
+      "type": "npc-rumor",
+      "description": "A grizzled raider told Bogg of Mother Veyra, a rumored Gravebinder in the lower docks of Harshelands."
+    },
+    {
+      "type": "sleep-and-location",
+      "description": "Bogg slept after the raid sequence and later woke aboard the raider vessel, which was moored at an unnamed dock. The exact dock, elapsed time, and any mechanical rest recovery have not been established."
+    },
+    {
+      "type": "xp-award",
+      "description": "Awarded Bogg 100 XP for defeating the armored Drakanus commander during the raid. This is a DM-awarded milestone reward for the significant enemy, not a previously recorded automatic XP calculation."
+    },
+    {
+      "type": "agreement",
+      "description": "Bogg told the captain she wants to make the beasts extinct and offered to help his crew. The captain offered mutual assistance without chains or ownership; Bogg accepted."
+    },
+    {
+      "type": "crew-introduction",
+      "description": "Bogg agreed to follow the captain to meet the crew. The captain's crew includes mostly Homonus, a few Orkathee, and a couple of Ur engineers; they take contracts, escort work, salvage, and raids, and do not take orders from any kingdom."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "At The Lantern Archive, Bogg practiced Manipulation Arkana with a metal coin. She demonstrated sustained levitation for several minutes with d20 18 + INT 2 = 20. A later attempt to maintain levitation while spinning the coin failed with d20 8 + INT 2 = 10; the coin wobbled and fell."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "Bogg attempted structural manipulation to compress a coin into a sphere. The attempt failed with d20 7 + INT 2 = 9, leaving the coin misshapen. She then attempted a compound process involving vibration, heating, compression, and cooling; it failed with d20 2 + INT 2 = 4, causing uneven heating and a small fleck of hot metal to break away. The librarian advised practicing the component techniques separately."
+    },
+    {
+      "type": "service",
+      "description": "The Lantern Archive librarian waived payment for Bogg's practice session after Bogg explained she had no money. Bogg said she hoped to return with gold she could manipulate. No currency was gained or spent."
+    },
+    {
+      "type": "quest-accepted",
+      "description": "Bogg accepted the Farmers' Cooperative request to investigate and deal with beasts attacking livestock near the abandoned stone bridge on the Old Road, and to look for two missing hunters. Harlan reported at least three distinct sets of tracks, including one considerably larger than the others; exact number and species remain unknown. Reward is 25 gold, with an unspecified extra reward promised personally by Harlan if both hunters are brought home alive. Harlan supplied a small bundle of dried meat and bread, a filled waterskin, a coil of rope, a small supply of lantern oil, and a basic tool kit. Bogg departed east toward the Old Road."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "Bogg experimented with using a Shield construct beneath a wooden plank as a continuously upward- and forward-pushing propulsion platform. She achieved initial stable low-altitude flight with d20 20 + INT 2 = 22, then practiced maintaining vertical, directional, and balance stability with d20 18 + INT 2 = 20. She kept the plank low and steady for several minutes, correcting small wobbles. This is a demonstrated application requiring concentration, not a new spell or automatic mastery."
+    },
+    {
+      "type": "departure",
+      "description": "After practicing Shield-propelled plank flight, Bogg said goodbye to the Farmers' Cooperative and departed east toward the abandoned stone bridge site on the Old Road, riding the plank."
+    },
+    {
+      "type": "stealth",
+      "description": "Near the abandoned stone bridge, Bogg used Detect Magic and detected faint old residue on the bridge stones and a stronger intermittent magical presence beyond the bridge among the trees. She hid behind a tree; Stealth check d20 12 + DEX 0 = 12. A beast approached the crashed plank and did not initially spot her."
+    },
+    {
+      "type": "combat",
+      "description": "Bogg attempted to entrap the beast with a Shield construct; the attempt failed (d20 6 + INT 2 = 8), briefly catching its hindquarters before the construct fractured. The beast spotted Bogg. She then attempted to propel a rice-grain-sized Shield sphere into its throat; the first attempt clipped its teeth and burst apart (d20 9 + INT 2 = 11). On a second attempt, the same tiny construct successfully reached the beast's throat (d20 13 + INT 2 = 15), interrupting its charge. The creature's final condition and consequences remain to be resolved."
+    },
+    {
+      "type": "combat",
+      "description": "During the Old Road encounter, Bogg fired at the first beast while it was choking from the tiny Shield construct in its throat. The first follow-up shot missed (d20 7 + DEX 0 = 7). Bogg then released the construct's compression force, allowing the beast to cough and breathe again. While retreating toward cover, she fired a second follow-up shot that missed (d20 3 + DEX 0 = 3). On a later shot while moving farther into the woods, she rolled d20 18 + DEX 0 = 18; the bullet struck the beast in the head and it went limp. Bogg continued into thicker trees for cover. A second, heavier creature's footsteps approached and then stopped nearby; its location and identity remain unknown."
+    },
+    {
+      "type": "environment",
+      "description": "At the clearing beyond the Old Road bridge, Bogg attempted to shove the old stone structure toward the rocky ravine using a broad Shield construct. The first attempt failed (d20 4 + INT 2 = 6), shifting a few stones and breaking off a chunk that rolled down the slope; the magical aura beneath the structure pulsed brighter and a deep thump came from below. Bogg then committed everything to a second attempt. The all-out manipulation succeeded (d20 15 + INT 2 = 17): the roots tore loose, the structure broke free, slid toward the drop, and tumbled down the slope. Its removal exposed a dark underground opening beneath the roots. The intermittent magical aura is now much stronger and appears to come from inside. The interior and what caused the thump remain unknown."
+    },
+    {
+      "type": "underground-discovery",
+      "description": "Behind the circular stone door beneath the Old Road clearing, Bogg found two missing hunters: Edrin, slumped but conscious, and Marek, face-down and barely responsive beside a strange metal apparatus. Dark root-like growths were spreading around the apparatus and Marek. Edrin said they had found the source beneath the Old Road; Marek touched it and the growth began. The apparatus emitted magical pulses and metallic clicks. Bogg formed a Shield shell around it and compressed it with full effort (d20 19 + INT 2 = 21), crushing the apparatus and stopping the roots. A deeper, unidentified presence continued knocking from below."
+    },
+    {
+      "type": "combat-and-escape",
+      "description": "Bogg forced the chamber ceiling upward with Shield (d20 14 + INT 2 = 16), opening an exit to the surface. A large magical beast appeared at the opening. Bogg shot it in the head; it was struck but remained active. She then propelled a tiny Shield sphere into its throat and expanded it, forcing the beast to recoil and fall outside the opening; the construct destabilized and burst. Bogg then shot the beast again in the head (d20 15 + DEX 0 = 15), after which it collapsed motionless. Bogg attempted to propel herself, Edrin, and Marek upward on a Shield platform, but the attempt critically failed (d20 1 + INT 2 = 3); the construct tilted and fractured, and all three fell back onto the chamber floor. Bogg next encased all three in a Shield sphere and expanded outward with full force (d20 14 + INT 2 = 16), clearing debris and throwing the beast's body away from the opening while the chamber collapsed around the shell. The exit was cleared and the Shield held temporarily. Bogg then lost consciousness. Edrin caught her; Bogg was breathing. Edrin and Marek were still alive, and all three were tethered together with Bogg's rope. Edrin began dragging them toward the opening. Bogg's exact HP, injuries, and the beast's confirmed death are not established."
+    },
+    {
+      "type": "recovery-and-reward",
+      "description": "After the chamber collapse, Bogg regained consciousness aboard the raider vessel at the docks; exact elapsed time, HP recovery, and injuries remain unestablished. She visited Harlan at the Farmers' Cooperative and learned Edrin and Marek had both returned alive. Harlan paid the promised 25 gold reward for the beast threat. Bogg returned 15 gold to the cooperative so they could help those in need, keeping 10 gold. She told Harlan she did not know whether the deeper presence had been stopped and asked him to seek help from the island's higher authorities. Harlan agreed to contact the island authorities and arrange for the island watch or other appropriate officials to investigate. Bogg then went to check on Edrin and Marek."
+    },
+    {
+      "type": "crew-plan",
+      "description": "Bogg agreed to join a raid against a rival pirate crew operating south of the current waters, reportedly near a chain of rocky islands. The captain's information is preliminary: the rival crew's ship, numbers, cargo, and readiness are unknown. The captain will scout and tell Bogg when and where the target is located. Bogg is training Arkana control while waiting."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "While waiting for the captain to scout the rival pirates, Bogg trained Arkana control with a small stone under the guidance of an older Ur engineer aboard the raider vessel. Her first attempt to levitate and hold the stone wobbled and fell (d20 8 + INT 2 = 10). On the second attempt she achieved exceptionally steady control (d20 20 + INT 2 = 22), holding the stone motionless in the air. This records a successful practice result, not a new spell, proficiency, or automatic mechanical bonus."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "Bogg advanced her control practice with two stones under the older Ur engineer's guidance. She lifted and held both at once with d20 17 + INT 2 = 19, maintaining separate forces though one stone briefly dipped and trembled. She then moved them in opposite directions while keeping their height, successfully establishing separate movement. She next made them orbit a shared center with d20 14 + INT 2 = 16; after initial unevenness, she corrected their paths and maintained several smooth rotations at consistent height and spacing. Her first attempt to reverse the orbit was imperfect (d20 9 + INT 2 = 11): one stone reversed first while the other continued forward, disrupting spacing; she caught the second stone before collision. A second attempt to slow and reverse both together also produced a modest result (d20 9 + INT 2 = 11); she has not yet demonstrated a synchronized reversal. These are practice outcomes only, not a new spell, proficiency, or automatic mechanical bonus."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "Bogg practiced maintaining a levitating stone above her shoulder while walking around the ship and doing chores. Check: d20 12 + INT 2 = 14. The stone dipped when her attention shifted to lifting a crate, but she corrected it and maintained the hover while continuing her tasks. This demonstrates levitation while dividing attention, with minor drift; it grants no new spell, proficiency, or automatic mechanical bonus."
+    },
+    {
+      "type": "crew-contribution",
+      "description": "Bogg voluntarily paid the unnamed raider captain 5 gold as rent for staying aboard. The captain accepted, saying he had not asked for rent and that Bogg already helps the crew while they help her. The mutual, voluntary arrangement remains unchanged. Bogg has 5 gold remaining."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "Bogg increased the speed of the stone orbiting around her neck and shoulders by 1 cm/s, keeping the same path and distance. Check: d20 15 + INT 2 = 17. She maintained the faster pace for several rotations without losing altitude or striking herself. This is a demonstrated refinement of controlled levitation, not a new spell, proficiency, or automatic mechanical bonus."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "Bogg continued practicing a levitating stone orbiting around her neck from shoulder to shoulder. She completed several smooth rotations with d20 18 + INT 2 = 20, then increased its speed by 1 cm/s and maintained the faster pace for several rotations with d20 15 + INT 2 = 17. She then maintained the orbit while doing shipboard chores and walking around (d20 12 + INT 2 = 14), correcting a brief dip while lifting a crate. Over the remainder of the day, she continued the same orbit and increased its speed by approximately 1 cm/s every hour or so. The practice continued for several hours without a further check; no exact final speed was established. This is demonstrated control practice only, not a new spell, proficiency, or automatic mechanical bonus."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "Bogg practiced directing the Light cantrip as a white mote straight toward the horizon, deliberately away from the rival pirates' reported cove. Check: d20 13 + INT 2 = 15. The mote traveled steadily outward and remained visible for several seconds before becoming indistinguishable at distance. This demonstrates a controlled outward trajectory and brief sustained visibility; maximum range, exact duration, and reliable signaling distance remain unestablished. No new spell or proficiency was gained."
+    },
+    {
+      "type": "raid-planning",
+      "description": "The captain confirmed a rival pirate position in a sheltered cove between two rocky islands south of the current waters. Two enemy ships were sighted: one larger raider vessel and one smaller escort, with armed lookouts; enemy crew numbers and readiness remain unknown. Bogg will join an advance sabotage party with Rusk (Orkathee raider, experienced climber and quiet movement), Talla (Homonus, knowledgeable about ship mechanisms), and Bren (Ur sailor, strong and capable with heavy obstacles). They plan to quietly damage ship equipment and withdraw before discovery while the main crew waits offshore. Signal plan: a white rising light means in position and ambush intact; a red rising light means compromised or in danger and calls for intervention. If no signal appears, the captain will use his judgment. Bogg has only practiced a white Light mote traveling straight outward toward the horizon; red coloration, rising trajectory, reliable range, and sustained signal duration are not yet established."
+    },
+    {
+      "type": "infiltration-and-sabotage",
+      "description": "Bogg split from the advance party and infiltrated the larger rival pirate ship alone while Rusk, Talla, and Bren infiltrated the smaller escort. She climbed aboard unseen (Stealth d20 18 + DEX 0 = 18) and descended to the lowest storage deck, where two crewmen were occupied with a ledger and supply barrels. Unsure whether she had brought her two rough practice stones, Bogg made a memory check (d20 12 + INT 2 = 14) and recalled carrying both; she found them among her gear. She attempted to use the stones in a fast downward circular drilling motion to bore a human-sized hole through the deck. The attempt succeeded partially (d20 15 + INT 2 = 17): the stones gouged a widening circular groove and split one plank, but did not create a pass-through opening. The cracking noise drew the attention of both crewmen; they are now searching the storage deck. Bogg remains undetected at the last confirmed moment; exact positions and whether they have located her are unresolved."
+    },
+    {
+      "type": "combat",
+      "description": "On the lowest storage deck of the larger rival pirate vessel, Bogg used Shield to enclose two approaching crewmen and compress them together (d20 20 + INT 2 = 22). Both were pinned and severely crushed; their exact injuries and whether they survived remain unconfirmed. The noise carried through the ship, and hurried footsteps approached from above."
+    },
+    {
+      "type": "stealth",
+      "description": "After hiding the two severely crushed crewmen beneath the stairs under crates and canvas (d20 20 + INT 2 = 22), Bogg collapsed Shield and remained concealed near storage crates. A lantern-bearing pirate entered the storage deck, inspected the damaged planks, and searched the room but did not spot Bogg or the hidden men. He called up that the damage was only to the boards and left through the hatch."
+    },
+    {
+      "type": "sabotage",
+      "description": "Bogg resumed drilling with both rough stones, this time cutting through the outer hull beneath the lowest storage deck. Check: d20 14 + INT 2 = 16. The stones broke through the final layer, creating a small breach and allowing seawater to jet and trickle into the compartment. A crewman shouted that water was entering and called for the bilge to be checked. The ship remains afloat; flooding rate, damage extent, and crew response are not yet known."
+    },
+    {
+      "type": "arkana-sabotage",
+      "description": "Bogg plunged into the accumulating water and attempted to use Shield as an anchor to pull the larger pirate ship downward and toward the smaller escort. The player supplied d20 4, then 14; the later 14 was treated as the corrected/latest roll. Check: d20 14 + INT 2 = 16. The construct exerted a powerful pull; the hull groaned and the ship lurched/listed briefly, but the ship's mass overwhelmed the leverage. No meaningful movement toward the escort or sinking was established. Bogg remains in the flooded lower compartment, with the small hull breach still admitting water. Crew are responding to the leak; their positions are unknown."
+    },
+    {
+      "type": "sabotage",
+      "description": "Bogg attempted to plug the small hull breach with an expanding spherical Shield construct (d20 9 + INT 2 = 11). Water pressure forced it crooked; it slipped, splintered a plank, and slightly widened the opening. Flooding continues. Enemy crew reached the hatch with a lantern and weapons after hearing activity below."
+    },
+    {
+      "type": "combat",
+      "description": "Bogg fired her Runic Flintlock at two pirates appearing at the hatch (d20 12 + DEX 0 = 12), striking the lantern-bearer in the shoulder. He stumbled and dropped the still-lit lantern. The second pirate recoiled and lunged toward the stairs. Bogg jumped into the flooded compartment and submerged herself; she is underwater with poor visibility while boots splash above."
+    },
+    {
+      "type": "sabotage",
+      "description": "Bogg used a powerful downward Shield push against the larger rival ship itself (d20 20 + INT 2 = 22), causing the vessel to roll and begin capsizing. Bogg surfaced clear of the hull and sent red and green Light signals skyward; a faint answering light was seen, but no crew action was confirmed."
+    },
+    {
+      "type": "movement",
+      "description": "Bogg swam from the capsizing larger vessel to the smaller escort and climbed aboard. Rusk and Talla were present. Rusk reported that Bren had gone below to inspect the engine room and had not returned."
+    },
+    {
+      "type": "sabotage",
+      "description": "Bogg attempted to tear the smaller escort in half using Shield (d20 12 + INT 2 = 14). The vessel was not split: its hull groaned, planks buckled, seams split, and a long crack opened along its side, but the reinforced central keel held. Rusk and Talla remained aboard; Bren shouted from below deck."
+    },
+    {
+      "type": "combat-and-capture",
+      "description": "Bogg landed on the far flank and used a moving Shield wall to suppress three regrouping rival pirates (d20 12 + INT 2 = 14). Two were knocked down and the third was caught after partly escaping. Her precise restraints wavered (d20 6 + INT 2 = 8), allowing one pirate to free a knee and kick a crewman. Bogg shot that pirate in the lower leg (d20 11 + DEX 0 = 11), hitting him. The crew then bound all three alive with ropes and iron restraints; Bogg's Shield restraints faded once they were secured."
+    },
+    {
+      "type": "rescue-in-progress",
+      "description": "Bogg split the damaged escort lengthwise with Shield (d20 17 + INT 2 = 19) and is holding both halves apart. Bren is alive but trapped in the flooded engine room behind a jammed door and collapsed deck. Bogg maintains the split while Rusk, Talla, and crew attempt to reach him; rescue outcome unresolved."
+    },
+    {
+      "type": "salvage",
+      "description": "After Bren was rescued alive, Bogg's attempt to push the split escort hull sections away from people before releasing Shield critically failed (d20 1 + INT 2 = 3), causing one section to twist and slam into the water; two sailors were washed off their feet, but no injuries are confirmed. Bogg successfully dragged the wreckage toward shore with Shield (d20 12 + INT 2 = 14). She inspected the wreck and identified a relatively stable forward section, a rear section with a cracked keel resting against a submerged rock, and central debris with a heavy beam carrying the weight above a flooded compartment. She ordered the crew to temporarily reinforce the wreck themselves and salvage everything usable, including hull timber and nails, while she goes to speak with the captain. Salvage results and captain conversation remain unresolved."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "At the sheltered cove wreck, Bogg resumed the Lantern Archive coin-heating exercise. She sustained and increased vibration (d20 11 + INT 2 = 13), then pushed the coin toward white-hot temperatures (d20 16 + INT 2 = 18), successfully bringing it to a brilliant white-hot, partially molten state. She shaped the molten gold into a rapidly rotating circular saw with exceptional control (d20 20 + INT 2 = 22). The saw is currently under her control; she has not yet used it to cut the trapped pirate or any wreckage. This is a demonstrated manipulation, not a new spell or proficiency."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "Bogg spent approximately one week practicing simultaneous levitation and rotation of a single pebble (d20 15 + INT 2 = 17). After repeated practice, she can maintain a steady levitation and smooth rotation without continuously watching or consciously correcting it. She fell asleep while maintaining the effect and woke to find the pebble still levitating and rotating, though slightly lower than before. This establishes sustained unattended control through sleep for this specific simple pebble motion; it does not grant a new spell, proficiency, general-purpose automatic control, or a numeric bonus."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "As the Manyfold Company prepares to sail for the nearest port (estimated about one day's sailing), Bogg begins a new Arkana exercise: maintaining a levitating, rotating rock while repeatedly exciting and suppressing its internal molecular motion to alternate its temperature. The attempt and any result remain pending; no new spell, proficiency, or numeric bonus is assumed."
+    },
+    {
+      "type": "trade-experiment",
+      "description": "At the unnamed port, Bogg sent the rest of the Manyfold Company crew to verify and cash in the three captured pirates' bounties. Two had valid warrants and their bounties were collected; the third had no warrant and was released. The payout amount was not stated. At Bogg's instruction, the crew obtained five kegs of seawater. Bogg processed one keg by superheating the seawater and using Arkana to separate a substantial amount of coarse salt (d20 12 + INT 2 = 14); the salt was not perfectly pure. She then froze the largely desalinated remaining water (d20 17 + INT 2 = 19), producing a substantial block of ice with a little concentrated brine and impurities remaining. Four kegs of seawater remain unprocessed. The salt and ice are aboard/at the ship; exact quantities and sale prices are unknown. No sale or payment has yet occurred. This is demonstrated Arkana manipulation, not a new spell, proficiency, or numeric bonus."
+    },
+    {
+      "type": "trade-and-rest",
+      "description": "Bogg processed the remaining four seawater kegs, producing four additional substantial batches of coarse salt and ice. She instructed Garrick to sell three of the five salt batches and three of the five ice batches. Garrick handled negotiations and the merchant accepted the sale; the price and payment amount were not stated, so currency is unchanged in the ledger pending clarification. Bogg retained two batches of salt and two batches of ice, then used one retained ice batch to chill beer for a celebration after the rest of the crew returned. Bogg helped prepare the celebration and then went to sleep, leaving the crew to celebrate. One batch of ice remains after the beer chilling; two batches of salt remain. No exact quantities, sale proceeds, beer quantity, or celebration duration were established. Sleep checkpoint: Bogg went to sleep at the port; do not assume any additional recovery or elapsed duration beyond what is played."
+    },
+    {
+      "type": "archive-visit",
+      "description": "Bogg returned to The Lantern Archive after locals confirmed it is on the same island as the current unnamed port; the library stands uphill beyond the old clocktower. She paid the librarian six gold for her help. The sale of salt and ice had previously been recorded without a price; Bogg clarified that she took one gold from the sale, bringing her available 5 gold to 6 before paying the librarian. Currency is now 0 gold. Bogg also manipulated a bent coin, melting and reshaping it into a round coin before cooling it (d20 13 + INT 2 = 15). The coin's metal, value, and whether it was part of the payment are not established."
+    },
+    {
+      "type": "authority-investigation",
+      "description": "Bogg visited the island authority office disguised in a plain dark travelling cloak and simple half-mask borrowed from Garrick; Garrick and the Manyfold Company crew agreed to pretend not to know her. The clerk's only record classified the Old Road incident as animal disturbance / dangerous wildlife; no investigator, assignment, field report, or findings existed. Bogg gave Magistrate Corven a detailed account: multiple tracks and beast activity, the underground chamber, root-entangled apparatus, destruction of the apparatus that stopped the roots, the deeper knocking presence, a stronger magical aura moving through the woods, the beast at the opening, and the collapse during the rescue of Edrin and Marek. Corven requested the original report and separate statements from Edrin and Marek, and began arranging a prepared survey team. Bogg agreed to accompany the team and can lead them to the location, but warned that the chamber may have collapsed during the fight. She asked the authorities to inform the Manyfold Company that she is accompanying the investigation. The crew has not yet been notified; the survey team has not yet departed."
+    },
+    {
+      "type": "white-signal-to-crew",
+      "description": "Outside the island authority office, Bogg sent a white Light mote upward as an 'I'm okay' signal to the Manyfold Company. The control check was d20 20 + INT 2 = 22; the mote climbed high above the rooftops, remained bright and stable long enough to be seen from the harbor, and a faint white answering flash came from the direction of the ship. Corven observed the exchange. No further crew response or survey departure is established."
+    },
+    {
+      "type": "old-road-survey-and-stone-saw",
+      "description": "Bogg led Magistrate Corven's prepared survey party toward the Old Road clearing. While walking, she gathered roadside pebbles and attempted to maintain them in a spinning ring around herself. The control check was d20 7 + INT 2 = 9; the formation wobbled, two pebbles collided, and most stones fell, though Bogg caught the remaining floating stones before they fell. At the clearing, the survey party stopped before the tree line and prepared ropes, instruments, and a cautious approach. Two knocks sounded from beneath the rubble, matching the earlier report. Bogg then attempted to heat, fuse, and shape the pebbles into a rapidly rotating saw. The check was d20 19 + INT 2 = 21. She successfully fused and reshaped the stones into a rough, rapidly rotating stone cutting disc under controlled Arkana manipulation. Its exact dimensions, cutting effectiveness, temperature, and duration have not yet been tested. The deeper presence stopped knocking during the attempt; no cause is established."
+    },
+    {
+      "type": "ancient-contact-and-containment",
+      "description": "Bogg reshaped four molten blobs into two tapered spikes and two articulated floating hands. Both spikes struck and penetrated the gigantic buried creature, but roots tightened around the impact points and began drawing heat inward; the creature may be absorbing or interacting with the heat. Bogg enclosed the creature and its exposed underground mass in a Shield (d20 14 + INT 2 = 16), which held against roots striking from within. She compressed the enclosure (d20 15 + INT 2 = 17) until it reached approximately twelve feet across, where an unfamiliar force resisted further compression. A voice entered Bogg's mind, claimed to be Ancient, and said it was not Drakanus. It claimed to have existed beneath roads and cities and recognized something familiar in Bogg's Arkana technique. Bogg tried to expel it (d20 11 + INT 2 = 13); the pressure loosened and the voice withdrew to a distant, muffled presence. Bogg regained control of her thoughts, but whether the presence was fully expelled remains unknown. The Shield remains active; two molten spikes are embedded inside the creature and two floating hands remain under Bogg's control. The cuffed man warned Bogg not to fight the presence because that is how it finds a way in; the warning is unverified."
+    }
+  ],
+  "lore": [],
+  "journal": [
+    {
+      "title": "Raid on the Drakanus vessel",
+      "summary": "Bogg awoke aboard a raider ship during an attack on a massive Drakanus vessel. She equipped her Runic Flintlock in her offhand and Steampunk Cutlass in her main hand, reviewed Light, Shield, and Detect Magic, then used unconventional Arkana to damage the enemy hull and block a dark-energy blast. She activated her cutlass's steam mechanism to create fog, further damaged the enemy ship with a concentrated Shield construct, and used a grappling hook to tear away its steering assembly. She shot an armored commander in the head, killing him. During an attempted corpse retrieval, she secretly split the corpse with an internal Shield construct and kicked the remains into the water. A raider mentioned the rumored necromancer Mother Veyra in Harshelands.",
+      "status": "Confirmed events; battle ongoing at last observation."
+    },
+    {
+      "title": "Rest and arrival at the docks",
+      "summary": "After the battle sequence, Bogg slept. She later woke aboard the raider vessel at an unnamed dock. The exact port, elapsed time, and any mechanical rest recovery remain unspecified.",
+      "status": "Confirmed sleep and current waking location."
+    },
+    {
+      "title": "Joining the raider crew",
+      "summary": "At the unnamed dock, Bogg spoke with the captain, said she wanted to make the beasts extinct, and offered to help the crew. The captain offered mutual assistance without ownership or obligation to stay. Bogg accepted and agreed to meet the crew.",
+      "status": "Confirmed agreement; crew introduction underway."
+    },
+    {
+      "title": "Lessons at The Lantern Archive",
+      "summary": "Bogg found The Lantern Archive on an unnamed island port and studied The Art of Manipulation: Principles of Force, Motion, and Material Control. Under the guidance of its unnamed librarian, she practiced levitating a coin for several minutes, then struggled to maintain levitation while adding rotation. She also attempted to reshape the coin and later tried a compound technique involving vibration, heating, compression, and cooling; both attempts were unsuccessful. The librarian advised breaking the process into separate skills. Bogg had no money to pay, so the librarian waived the fee. Bogg said she hoped to return with gold she could manipulate.",
+      "status": "Confirmed study and practice outcomes; Bogg remains at The Lantern Archive unless she chooses to leave."
+    },
+    {
+      "title": "The Old Road request",
+      "summary": "Bogg took the notice concerning beasts near the Old Road and spoke with Harlan at the Farmers' Cooperative. Harlan reported livestock attacks near an abandoned stone bridge about an hour east of the cooperative, at least three distinct sets of tracks, and two missing hunters last seen heading toward the bridge. The cooperative offers 25 gold for resolving the threat and an unspecified extra reward if both hunters are brought home alive. Harlan provided a small bundle of dried meat and bread, a filled waterskin, a coil of rope, a small supply of lantern oil, and a basic tool kit. Bogg set out east.",
+      "status": "Active; Bogg is traveling toward the Old Road."
+    },
+    {
+      "title": "Shield-propelled plank flight",
+      "summary": "Bogg asked Harlan for a spare plank, then formed a Shield construct beneath it and used continuous upward and forward force to ride it. She achieved initial stable low-altitude flight with d20 20 + INT 2 = 22. She then practiced maintaining control, keeping the plank low and steady and correcting small wobbles with d20 18 + INT 2 = 20. The practice demonstrated a novel propulsion application of Shield, requiring ongoing concentration. Bogg said goodbye to the farmers and departed east toward the Old Road bridge site.",
+      "status": "Confirmed practice and departure; destination not yet reached."
+    },
+    {
+      "title": "The beast at the Old Bridge",
+      "summary": "Bogg arrived near the abandoned stone bridge riding a Shield-propelled plank, then sent the plank crashing ahead to make noise and draw out anything nearby. Detect Magic revealed faint residue on the bridge stones and a stronger intermittent magical presence beyond the bridge among the trees. Bogg hid behind a tree (Stealth 12), but a beast investigating the noise eventually spotted her. An attempted Shield entrapment failed; a tiny Shield sphere aimed at its throat missed once before reaching its throat on a second attempt (d20 13 + INT 2 = 15). Bogg released the compression force, then fired three follow-up shots: the first two missed (totals 7 and 3), while the third struck the beast in the head (d20 18 + DEX 0 = 18), leaving it limp. A second, heavier creature approached through the woods and stopped nearby; its identity and exact position remain unknown. Bogg used Detect Magic and detected a new, stronger magical signature moving slowly through the woods, then successfully sneaked toward the intermittent aura (Stealth 17). She reached a clearing containing a roughly 2-meter-tall, 1.5-meter-wide old stone structure entwined in roots. A rocky slope and 5–6-meter drop lay about 12 meters to its left. Her first attempt to shove the structure with a broad Shield construct failed (d20 4 + INT 2 = 6), dislodging a stone and triggering a brighter pulse and deep thump from beneath. On an all-out second attempt (d20 15 + INT 2 = 17), she tore the roots free and sent the structure tumbling down the slope. Its removal exposed a dark underground opening from which the stronger magical aura appears to emanate. Bogg has not entered the opening; its interior, the source of the thump, the second creature, and the missing hunters remain unresolved. Bogg followed the intermittent aura underground and found the two missing hunters, Edrin and Marek, beside a root-entangled magical apparatus. Edrin explained that Marek had touched it and roots began growing. Bogg enclosed and crushed the apparatus with Shield (d20 19 + INT 2 = 21), stopping the roots, though a deeper unknown presence continued knocking. She forced the ceiling open (d20 14 + INT 2 = 16), encountered a large magical beast at the exit, disrupted it with a Shield sphere expanded in its throat, then shot it in the head (d20 15 + DEX 0 = 15); it collapsed motionless, but death is unconfirmed. An attempted Shield lift for all three failed critically (d20 1 + INT 2 = 3). Bogg then encased herself, Edrin, and Marek in a Shield sphere and expanded outward (d20 14 + INT 2 = 16), clearing the opening as the chamber collapsed. Bogg passed out from the exertion; she was breathing, and Edrin began dragging her and Marek toward the surface. All three are tethered with Bogg's rope. Bogg's current HP and any injuries are unestablished.",
+      "status": "Active; Bogg is unconscious during evacuation from the collapsed underground chamber. Edrin and Marek are alive; Edrin is attempting to bring them to the surface. The deeper presence and remaining beast threat are unresolved."
+    },
+    {
+      "title": "Return to the cooperative",
+      "summary": "Bogg woke aboard the raider vessel at the docks after losing consciousness during the escape from the Old Road chamber. She visited Harlan at the Farmers' Cooperative and learned that Edrin and Marek had both returned alive. Harlan paid the promised 25 gold reward. Bogg donated 15 gold back to the cooperative for those in need and kept 10 gold. Unsure whether the deeper presence beneath the Old Road had been stopped, Bogg asked Harlan to seek help from the island's higher authorities. Harlan agreed to contact the authorities and arrange assistance. Bogg then went to check on the two hunters.",
+      "status": "Current; Bogg is at the Farmers' Cooperative, heading to check on Edrin and Marek."
+    },
+    {
+      "title": "A rival pirate crew",
+      "summary": "Bogg agreed to join the raider crew on a raid against rival pirates reportedly operating south of these waters near a chain of rocky islands. The captain will scout first and notify Bogg when the target's location is confirmed. While waiting, Bogg trained Arkana control with a small stone under an older Ur engineer's guidance. Her first attempt wobbled and fell (10); her second was exceptionally steady (22). She then lifted two stones simultaneously (19), moved them independently, and made them orbit a shared center for several rotations (16). Attempts to reverse their orbit were imperfect (11, then 11); she caught the lagging stone before collision, but synchronized reversal remains unmastered. No new spell or mechanical proficiency was granted. Bogg also practiced holding a stone above her shoulder while walking around the deck and doing chores (d20 12 + INT 2 = 14); it dipped briefly while she lifted a crate, then she corrected it and continued. This is practice only, not a new spell or proficiency. She then practiced a stone orbiting around her neck from shoulder to shoulder, completing several smooth rotations (d20 18 + INT 2 = 20). She increased its speed by 1 cm/s and maintained the faster pace for several rotations without losing altitude or striking herself (d20 15 + INT 2 = 17). This is practice only, not a new spell or proficiency. Bogg then refined a stone's orbit around her neck and shoulders (d20 18 + INT 2 = 20), increased its speed by 1 cm/s and maintained it for several rotations (d20 15 + INT 2 = 17), and kept it moving while walking around and doing chores (d20 12 + INT 2 = 14). She continued the orbit throughout the day, increasing speed by approximately 1 cm/s every hour or so; no final speed was measured. At the captain's call, she approached him while keeping the stone orbiting. The captain later confirmed the target is anchored in a sheltered cove between two rocky islands south of the current waters: one larger raider vessel and one smaller escort, with armed lookouts. Bogg proposed an advance sabotage party; the captain agreed to send Bogg with Rusk, Talla, and Bren while the main crew waits offshore. Their intent is to quietly damage equipment and withdraw before discovery. They agreed on white rising light for safe/in position and red rising light for danger/compromise; no signal leaves the captain to use his judgment. Bogg practiced sending a white Light mote straight toward the horizon, away from the cove (d20 13 + INT 2 = 15). It traveled steadily and remained visible for several seconds before fading into distance. Reliable range, duration, red coloration, and a rising trajectory remain unestablished.",
+      "status": "Current; Bogg is aboard the raider vessel preparing the advance sabotage party. Signal practice has established a controlled outward white mote, but full signal reliability is not yet established."
+    },
+    {
+      "title": "Infiltration of the rival pirate ships",
+      "summary": "Bogg approached the larger rival ship alone while Rusk, Talla, and Bren infiltrated the smaller escort. She climbed aboard unseen (Stealth 18) and reached the lowest storage deck, where two crewmen were occupied. A memory check (14) established that she had brought both rough practice stones. She used them in a fast downward circular motion to drill a human-sized opening through the deck; the attempt partially succeeded (17), gouging a circular groove and splitting one plank but not breaking through. The noise alerted both crewmen, who began searching the storage deck. Bogg's exact position relative to them and whether she remains undiscovered are unresolved.",
+      "status": "Active; Bogg is on the lowest storage deck of the larger rival vessel. Two crewmen are searching after hearing the damaged planks."
+    },
+    {
+      "title": "Hull breach and failed Shield plug",
+      "summary": "After drilling a small hole through the larger rival ship's lower hull, Bogg tried to seat and expand a spherical Shield construct as a plug. The attempt failed (d20 9 + INT 2 = 11): water pressure forced the construct crooked, it slipped, and a plank splintered, slightly widening the breach. Water continues to flood the lower compartment. Enemy crew reached the hatch with a lantern and weapons, shouting that someone was below.",
+      "status": "Current; Bogg is waist-deep in rising water in the lower compartment, with enemy crew at or approaching the hatch."
+    },
+    {
+      "title": "The cove sabotage turns",
+      "summary": "Bogg pulled two pirates underwater with Shield (14); their fate remains unresolved. She then focused her powerful downward Shield push on the larger rival ship itself (d20 20 + INT 2 = 22), causing it to roll and begin capsizing. After surfacing clear of the hull, she sent red and green Light signals skyward; only a faint answering light was observed, with no confirmed crew response. Bogg swam to the smaller escort and found Rusk and Talla aboard. Rusk said Bren had gone below to inspect the engine room and had not returned. Bogg attempted to tear the escort in half (d20 12 + INT 2 = 14). The ship remained intact, but its hull groaned, planks buckled, seams split, and a long crack opened along its side; the reinforced keel held. Bren shouted from below deck.",
+      "status": "Current; Bogg is aboard the smaller escort with Rusk and Talla. The escort is damaged but intact, and Bren is below deck. The larger rival vessel is capsizing nearby."
+    },
+    {
+      "title": "Cannon launch across the cove",
+      "summary": "As the raider crew began boarding the two damaged rival vessels, Bogg climbed into a cannon, formed a Shield cushion, and ordered the gun crew to fire her toward the opposite flank to cover that side. The launch succeeded with d20 18 + INT 2 = 20; the Shield cushion held and she cleared the rigging, flying toward the rival pirates regrouping on the far flank. Her landing and actions after arrival remain unresolved.",
+      "status": "Current; Bogg is airborne toward the far flank. Landing and subsequent actions are unresolved."
+    },
+    {
+      "title": "Far-flank capture",
+      "summary": "Bogg landed among three rival pirates regrouping on the far flank. She pinned them with a moving Shield wall (14), then maintained precise restraints while the crew approached. The restraints wavered (8), and one pirate freed a knee and kicked a crewman. Bogg shot him in the lower leg (11), hitting him. The crew secured all three pirates alive with ropes and iron restraints; Bogg's Shield restraints faded once they were bound.",
+      "status": "Current; Bogg is on the far flank with three captured rival pirates and nearby crew. Bren's status remains unresolved."
+    },
+    {
+      "title": "The escort split",
+      "summary": "Bogg successfully split the damaged escort lengthwise with two separate Shield constructs (19), holding the halves apart. Bren called for help from the flooded engine room, where a jammed door and collapsed deck trapped him. Bogg maintained the supports and directed the crew to help rescue him. Rusk, Talla, and crew are attempting to reach Bren; the rescue remains in progress.",
+      "status": "Current; Bogg is holding the two halves of the escort apart while the crew attempts to rescue Bren from the flooded engine room."
+    },
+    {
+      "title": "Escort wreck brought ashore",
+      "summary": "Bren was rescued alive. Bogg's attempt to push the split escort sections away before releasing Shield critically failed (3), causing one section to twist and slam into the water; two sailors were washed off their feet, injuries unconfirmed. Bogg then successfully dragged the wreck sections into the shallows (14). Inspection found the forward section relatively stable, the rear section unstable due to a cracked keel on a submerged rock, and central debris with a heavy load-bearing beam. Bogg ordered the crew to temporarily reinforce the wreck and salvage all usable material, including hull timber and nails, while she speaks with the captain.",
+      "status": "Current; Bogg is going to speak with the captain while the crew temporarily reinforces and salvages the escort wreck. Results remain pending."
+    },
+    {
+      "title": "The white-hot gold saw",
+      "summary": "Near the escort wreck, Bogg used the gold coin from her 5-gold purse to practice isolated vibration and heating. She raised it to a white-hot, partially molten state (d20 11 + INT 2 = 13; then d20 16 + INT 2 = 18), then shaped it into a rapidly rotating circular saw with exceptional control (d20 20 + INT 2 = 22). A pirate remains trapped beneath the wreckage, conscious and reporting loss of feeling in his legs. Bogg has not yet used the saw to cut him or the wreck. The coin remains under her control in molten form; no currency transaction occurred.",
+      "status": "Current; Bogg is beside the trapped pirate with a controlled, white-hot rotating gold saw. The pirate remains trapped; rescue and the saw's intended use are unresolved."
+    },
+    {
+      "title": "White-hot saw and trapped pirate",
+      "summary": "Bogg used a gold coin, manipulated through vibration and heat, to form a controlled white-hot rotating saw (prior checks 13, 18, and 22). When the trapped pirate pleaded to be freed, Bogg amputated the pinned leg with the saw (d20 18 + INT 2 = 20). The cut was controlled and freed him from the wreckage. The heat seared the wound, but complete bleeding control and protection from shock are not assured. Rusk and nearby crew are assisting; the pirate's survival and longer-term condition remain unresolved.",
+      "status": "Current; the pirate has been freed from the wreckage but is severely injured. Immediate aid is needed."
+    },
+    {
+      "title": "Salt, ice, and the crew's celebration",
+      "summary": "Bogg processed all five kegs of seawater into five substantial batches of coarse salt and five batches of ice. She sold three batches of each through Garrick's negotiation; the price was not stated. She retained two salt batches and two ice batches, using one retained ice batch to chill beer for a crew celebration. Bogg helped prepare the celebration, then went to sleep while the crew celebrated.",
+      "status": "Current; two batches of salt and one batch of ice remain in Bogg's retained stock. Sale proceeds are not yet recorded because the price was not stated."
+    },
+    {
+      "title": "White signal to the Manyfold Company",
+      "summary": "Bogg sent a white Light mote upward from outside the authority office as an 'I'm okay' signal. Exceptional control (d20 20 + INT 2 = 22) sent it high above the rooftops and kept it visible; a faint white answering flash came from the direction of the Manyfold Company's ship. Corven witnessed the exchange.",
+      "status": "Current; Bogg remains at the authority office in borrowed cloak and half-mask. The survey team is still being assembled; no departure or further crew communication is established."
+    },
+    {
+      "title": "Survey at the Old Road",
+      "summary": "Bogg led Magistrate Corven and the prepared survey party to the Old Road clearing. While walking, she tried to maintain several pebbles in a spinning ring (d20 7 + INT 2 = 9); the formation wobbled, two stones collided, and most fell. At the clearing, the group heard two knocks from beneath the rubble. Bogg then heated, fused, and reshaped pebbles into a rough, rapidly rotating stone cutting disc with strong control (d20 19 + INT 2 = 21).",
+      "status": "Current; the survey party is at the Old Road clearing before the rubble-covered chamber entrance. Bogg has a rough rotating stone disc under Arkana control; its cutting performance and stability over time are untested. The knocking stopped during the shaping attempt."
+    },
+    {
+      "title": "Opening the Old Road passage",
+      "summary": "Bogg cut loose rubble with her molten stone disc, striking an embedded curved metal object. She suspended molten stone above it, then used a remote Shield construct to shove the metal aside (d20 13 + INT 2 = 15), exposing a dark opening without collapsing the entrance. A strange resistance beneath the metal moved with it and disappeared when it was displaced. Bogg split the molten stone into four independently controlled blobs and advanced into the passage while maintaining them (d20 20 + INT 2 = 22). The four blobs remain stable and provide light. Old deliberate grooves mark the walls. A hunched, partially obscured shape is visible farther down beyond a bend, and wet breathing is audible. Its identity and intent are unknown; Corven and the survey party remain outside. Bogg used Light to illuminate the chamber, revealing a gaunt man bound by root-like tendrils entering cracks in the stone. She severed the tendrils with one molten blob; the cut ends writhed, and the man warned, 'Now it knows.' Bogg started shaping two blobs into stone gloves and cooling them, but interrupted the attempt before a result was established. She carried the man out successfully (d20 15 + STR 0 = 15); Corven and two guards received him, and the older woman began examining him. A heavy thud then came from directly beneath the clearing.",
+      "status": "Current; Bogg is at the passage entrance after rescuing a gaunt, conscious man from the chamber. Corven's party is examining him. Two molten blobs remain in their earlier hovering roles; two have been reshaped around Bogg's hands, but their cooling and safety are unresolved. A heavy thud has sounded beneath the clearing; its source is unknown."
+    },
+    {
+      "title": "The buried thing emerges",
+      "summary": "Bogg had the gaunt rescued man cuffed under guard. She then used Arkana to tear the Old Road clearing open (d20 19 + INT 2 = 21), exposing a gigantic creature composed of stone, soil, and tangled black roots. It began rising and its roots whipped toward the surface. Corven ordered everyone to retreat; the cuffed man began laughing.",
+      "status": "Current; Bogg stands at the opened trench with four molten blobs under control. The creature is emerging. The survey party is retreating, the cuffed man is under guard, and the creature's abilities and intent are unknown."
+    },
+    {
+      "title": "The Ancient's voice",
+      "summary": "Bogg launched two molten spikes into the creature, then enclosed its entire exposed mass in a Shield (16) and compressed it to approximately twelve feet across (17). An unfamiliar force prevented further compression. A voice entered her mind, claimed to be Ancient but not Drakanus, and said it recognized something familiar in her Arkana. Bogg forced it back (13); the pressure eased and the voice became distant, but complete expulsion is unconfirmed. The cuffed man warned her not to fight it because that is how it finds a way in.",
+      "status": "Current; Bogg maintains a Shield sphere approximately twelve feet across around the creature. Two molten spikes are embedded inside; two floating hands remain under her control. The creature's capabilities and the Ancient presence's identity and connection to Bogg remain unknown."
+    },
+    {
+      "title": "Destroying the anchor",
+      "summary": "Bogg sought an immediate runecaster to create a binding rune, but none was present. The older surveyor could read some old inscriptions but could not create a proper binding rune. The cuffed man warned against binding the creature and claimed its metal ring connected it to a deeper root network. Bogg chose to melt the ring, succeeding with d20 17 + INT 2 = 19; the metal slumped into molten remains and all carved inscriptions were destroyed. The Shield enclosure pulsed but held. Bogg then released the Shield. The sphere vanished and the two molten spikes fell into the rubble. The creature remained slumped and apparently motionless; one black root twitched. No voice or vibration followed immediately. The creature's death or disconnection is unconfirmed.",
+      "status": "Current; the Shield enclosure has been released after Bogg destroyed the metal ring's inscriptions. The root-and-stone creature remains slumped in the trench, with one root having twitched; it is not confirmed dead or disconnected. Two floating Arkana hands remain under Bogg's control. Corven and the survey party are watching from the clearing."
+    },
+    {
+      "title": "The thing beneath the thing",
+      "summary": "After Bogg released the Shield, she tried to melt the creature's body (d20 19 + INT 2 = 21). Its stone softened and roots burned, but it contracted violently, revealed intense light through its pale openings, and produced a deep vibration; it remained active despite severe damage. Bogg tore open more earth, but roots shot downward to anchor themselves. She then searched for whatever powered the creature (d20 18 + INT 2 = 20), discovering that the roots converged beneath its central mass around a dark, glass-like formation threaded with faint violet light. The formation did not visibly soften or crack under the heat. It pulsed once, causing the remaining roots to tighten. The surveyor suggested it might be a core, but its function and nature are unconfirmed.",
+      "status": "Current; the creature's body is severely damaged and partially molten, but still active. The roots converge on a dark glass-like formation deep beneath its central mass, threaded with faint violet light. It has resisted the heat that damaged the creature. Its nature, role, and vulnerability are unknown; its pulse caused the remaining roots to tighten. Corven's survey party remains at a cautious distance."
+    }
+  ],
+  "terms": [],
+  "sceneMap": null,
+  "metadata": {
+    "initialized": true,
+    "status": "campaign-in-progress",
+    "notes": [
+      "This is the initial Arkana ledger, not a copy of another campaign.",
+      "Unspecified mechanics and personal character details are intentionally left undefined.",
+      "Do not infer or invent changes to this ledger.",
+      "Session checkpoint saved after the opening raid sequence. The Drakanus vessel remains afloat but heavily damaged; the current battle outcome is unresolved.",
+      "Sleep-triggered checkpoint: Bogg slept after the raid sequence and woke aboard the raider vessel at an unnamed dock; no unconfirmed rest recovery or elapsed duration was added.",
+      "Checkpoint: Bogg accepted the captain's offer of mutual assistance and is being introduced to the crew. Awarded 100 XP for defeating the armored Drakanus commander; XP total is now 100.",
+      "Checkpoint: Recorded Bogg's Manipulation Arkana study and practice at The Lantern Archive, including roll outcomes and the librarian's waived fee. Currency remains unrecorded; no money was gained or spent.",
+      "Checkpoint: Bogg accepted the Farmers' Cooperative beast-hunt request, agreed to look for two missing hunters, received basic provisions and equipment from Harlan, and departed east toward the Old Road. Exact quantities of supplies remain unspecified.",
+      "Spellbook clarification: Reconfirmed and explicitly stored all three known spells in character.spellbook: Light (cantrip), Shield (level 1 reaction, +5 AC until start of Bogg's next turn, with documented unconventional applications demonstrated in play), and Detect Magic (level 1 ritual). No additional spells or spell slots were added.",
+      "Checkpoint: Bogg obtained a spare wooden plank from Harlan and demonstrated low-altitude propulsion using a continuously pushing Shield construct. Stability practice was successful (d20 18 + INT 2 = 20); Bogg departed east toward the Old Road bridge site riding the plank. This is a demonstrated Shield application, not a new spell.",
+      "Checkpoint: Recorded Bogg's approach to the Old Bridge, Detect Magic observations, successful concealment, failed entrapment, and two tiny Shield-sphere attacks. The second sphere reached the beast's throat (total 15); do not assume death or any further outcome until played.",
+      "Checkpoint: Recorded Bogg's two missed follow-up shots, release of the tiny Shield's compression force, successful moving shot (d20 18 + DEX 0 = 18) that struck the first beast in the head and left it limp, and retreat into thicker tree cover. A second creature approached and stopped nearby; its identity and exact location remain unknown.",
+      "Checkpoint: Recorded Bogg's stealthy approach to the intermittent aura (Stealth 17), discovery of the rooted stone structure and nearby rocky ravine, failed initial shove (6), and successful all-out Shield manipulation (17) that toppled the structure down the slope and exposed an underground opening emitting a stronger magical aura.",
+      "Story reconciliation: Re-read the full Actual Ledger and updated stale campaign state. The Steampunk Cutlass remains with the Ur engineers and is not equipped or carried by Bogg; the wooden plank was crashed near the Old Road bridge and has not been recovered. Updated the quest, Old Road location, and journal to reflect Bogg's current position at the exposed underground opening. No unconfirmed creature deaths, hunter outcomes, or underground discoveries were added.",
+      "Checkpoint: Bogg found missing hunters Edrin and Marek underground. She crushed the root-entangled apparatus with Shield (21), stopping the roots; a deeper presence continued knocking. She opened the ceiling (16), fought a large beast at the exit, and shot it in the head (15), leaving it motionless but not confirmed dead. A group Shield lift critically failed (3). Bogg then expanded a Shield shell outward (16), clearing the exit during a chamber collapse. Bogg lost consciousness but remained breathing; Edrin is dragging her and Marek toward the surface. They are tethered together with Bogg's rope. Do not invent HP loss, injuries, or confirmed creature death.",
+      "Checkpoint: Bogg regained consciousness aboard the raider vessel at the docks after the Old Road collapse; no unconfirmed HP recovery or injuries were added. Harlan confirmed Edrin and Marek returned alive. Bogg received 25 gold, donated 15 gold back to the cooperative for those in need, and retained 10 gold. At Bogg's request, Harlan is contacting the island's higher authorities about the unresolved deeper presence beneath the Old Road. Bogg is now going to check on the hunters.",
+      "Checkpoint: Bogg agreed to raid a rival pirate crew reportedly operating south of the current waters near a chain of rocky islands. The captain will scout and notify Bogg when the target's location is confirmed. Bogg chose to train while waiting; do not assume a training focus or grant mechanical benefits until established.",
+      "Checkpoint: Bogg practiced Arkana control by levitating a small stone. First attempt failed to maintain stability (d20 8 + INT 2 = 10); second attempt succeeded exceptionally (d20 20 + INT 2 = 22), holding the stone motionless. Record as demonstrated practice only; no new spell, proficiency, or automatic mechanical bonus.",
+      "Checkpoint: Bogg's Arkana control practice progressed to handling two stones simultaneously (d20 17 + INT 2 = 19), moving them independently, and sustaining a shared-center orbit (d20 14 + INT 2 = 16). Two attempts to reverse the orbit were imperfect (both d20 9 + INT 2 = 11); she prevented a collision but has not achieved synchronized reversal. Practice only; no new spell, proficiency, or automatic mechanical bonus.",
+      "Checkpoint: Bogg voluntarily contributed 5 gold to the raider captain as rent; he accepted without changing their mutual arrangement. Currency is now 5 gold. Bogg practiced holding a levitating stone above her shoulder while walking and doing chores (d20 12 + INT 2 = 14); it dipped briefly while she lifted a crate, then she corrected it. Practice only; no new spell or proficiency.",
+      "Checkpoint: Bogg practiced guiding a levitating stone around her neck from shoulder to shoulder, completing several smooth rotations (d20 18 + INT 2 = 20). She increased its speed by 1 cm/s and maintained the faster pace for several rotations without losing altitude or striking herself (d20 15 + INT 2 = 17). These are demonstrated control refinements only; no new spell, proficiency, or automatic mechanical bonus.",
+      "Checkpoint: Bogg continued a stone orbit around her neck and shoulders, completing several smooth rotations (d20 18 + INT 2 = 20), then increased its speed by 1 cm/s and maintained the faster pace (d20 15 + INT 2 = 17). She kept the stone moving while walking and doing chores (d20 12 + INT 2 = 14), correcting a brief dip. She continued the orbit for several hours, increasing speed by approximately 1 cm/s every hour or so; no exact final speed was established and no further check was rolled. No new spell, proficiency, or automatic mechanical bonus. Bogg is approaching the captain while maintaining the orbit; he has received a scout report about the rival pirates.",
+      "Checkpoint: Confirmed the rival pirate cove and two enemy ships, recorded the agreed advance party and visual signal protocol, and recorded Bogg's first white Light-mote range practice (d20 13 + INT 2 = 15). The mote traveled straight toward the horizon and remained visible for several seconds; reliable range/duration, red coloration, and rising trajectory remain unestablished. A timestamped backup was created before updating the Actual Ledger.",
+      "Checkpoint: Backed up the ledger before recording Bogg's infiltration of the larger rival ship, confirmation that she carried both rough stones, and the partial drilling attempt that alerted two crewmen. No pass-through hole or discovery of Bogg is assumed.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's successful Shield compression against the two crewmen aboard the larger rival ship (d20 20 + INT 2 = 22). Both are pinned and severely crushed, but survival is unconfirmed; footsteps are approaching from above.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's failed Shield-plug attempt (d20 9 + INT 2 = 11). Water pressure forced the construct crooked; it slipped, splintered a plank, and slightly widened the hull breach. Flooding continues, and enemy crew reached the hatch with a lantern and weapons.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's flintlock shot (d20 12 + DEX 0 = 12), which struck the lantern-bearer in the shoulder, and her immediate dive beneath the flooded compartment's water. The lantern remains lit; the second pirate lunged toward the stairs. Further enemy actions and the wounded pirate's condition remain unresolved.",
+      "Checkpoint: Backed up the Actual Ledger before reconciling the recent cove sequence. Recorded the underwater pull on two pirates (d20 12 + INT 2 = 14; fate unresolved), the successful downward Shield push on the larger ship itself (d20 20 + INT 2 = 22) that caused it to begin capsizing, the red and green Light signals and faint answering light, Bogg's swim to the escort, Rusk and Talla's presence, Bren's absence below deck, and Bogg's failed attempt to split the escort (d20 12 + INT 2 = 14). The escort's hull is cracked and strained but the central keel held; it remains intact. Bogg is aboard; Bren shouted from below. No unconfirmed deaths or crew actions were added.",
+      "Checkpoint: Recorded Bogg's successful cannon launch toward the opposite flank (d20 18 + INT 2 = 20). Her Shield cushion held and she cleared the rigging; landing remains unresolved.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's far-flank landing and capture of three rival pirates. The moving Shield wall pinned all three (d20 12 + INT 2 = 14); precise restraints wavered (d20 6 + INT 2 = 8), allowing one pirate to free a knee and kick a crewman. Bogg shot him in the lower leg (d20 11 + DEX 0 = 11), and the crew bound all three alive. Shield restraints faded after ropes and iron restraints secured them. Bren remains unaccounted for.",
+      "Checkpoint: Bogg split the damaged escort lengthwise with Shield (d20 17 + INT 2 = 19) and is holding both halves apart. Bren is alive but trapped in the flooded engine room behind a jammed door and collapsed deck. Bogg chose to maintain the split while Rusk, Talla, and nearby crew attempt the rescue. Bren's extraction remains unresolved.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bren's rescue, the failed Shield release push (3), the successful pull of the wreck toward shore (14), Bogg's stability inspection, and her orders for the crew to reinforce and salvage the escort. No salvage quantities, injuries, or captain conversation outcomes are assumed.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's white-hot gold manipulation beside the trapped pirate. She heated a gold coin through isolated vibration (13), brought it to white-hot partially molten state (18), and shaped it into a controlled rotating saw (22). The pirate remains trapped and alive; no cutting or rescue outcome is assumed.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's successful controlled amputation of the trapped pirate's pinned leg using the white-hot rotating gold saw (d20 18 + INT 2 = 20). The pirate was freed; complete bleeding control, survival, and longer-term condition remain unresolved.",
+      "Checkpoint: Backed up the Actual Ledger before recording the captain's name as Garrick Voss, Bogg's preferred nickname Bee, the proposed bounty-verification and release arrangement (accepted subject to identity and warrant checks), and the crew name Manyfold Company. Recorded one week of focused pebble practice (d20 15 + INT 2 = 17), establishing stable simultaneous levitation and rotation that continued unattended through sleep. No new spell, proficiency, or numeric bonus was granted.",
+      "Sleep checkpoint: backed up the Actual Ledger before recording Bogg's departure from the cove toward the nearest port (estimated about one day's sailing) and her new in-progress Arkana exercise combining levitation, rotation, and repeated excitation/suppression of molecular motion in a rock. No result, new spell, proficiency, or numeric bonus has been assumed.",
+      "Checkpoint: Backed up the Actual Ledger before recording the port bounty results and Bogg's first salt-and-ice production experiment. Two captured pirates had valid warrants and their bounties were collected; the third had no warrant and was released, with payout amount unspecified. Five kegs of seawater were obtained; one was processed into a substantial amount of coarse salt and a substantial block of ice from the largely desalinated water (checks 14 and 19). Four kegs remain unprocessed. No sales, prices, or new spell/proficiency/bonus were assumed.",
+      "Sleep checkpoint: Backed up the Actual Ledger before recording Bogg's sale of three batches of salt and three batches of ice, retention of two batches of each, use of one retained ice batch to chill beer for the crew celebration, and Bogg going to sleep. Garrick negotiated the sale, but no price or payment amount was stated; currency was not changed. One batch of ice and two batches of salt remain in retained stock.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's return to The Lantern Archive, local confirmation that it is on the same island as the current unnamed port, her clarification that one gold came from the salt-and-ice sale, and her six-gold payment to the librarian. Currency is now 0 gold. Recorded her successful reshaping and cooling of a bent coin (d20 13 + INT 2 = 15); its metal, value, and relation to the payment remain unspecified.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's detailed report to Magistrate Corven about the Old Road incident. The office had only logged animal disturbance / dangerous wildlife, with no investigation assignment or findings. Corven requested the original report and separate statements from Edrin and Marek, and is assembling a prepared survey team. Bogg agreed to accompany it, can lead them to the location, and warned the chamber may have collapsed during the fight. Bogg asked the authorities to inform the Manyfold Company that she is joining the investigation; notification remains pending. She is wearing Garrick's borrowed dark cloak and half-mask, which are to be returned.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's upward white Light-mote 'I'm okay' signal to the Manyfold Company (d20 20 + INT 2 = 22). The mote was visible from the harbor and a faint white answering flash came from the ship's direction. No further crew communication or survey departure is assumed.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's arrival at the Old Road with Magistrate Corven's prepared survey party, her unstable multi-pebble orbit attempt (d20 7 + INT 2 = 9), the two knocks from beneath the rubble, and her successful creation of a rough rapidly rotating stone cutting disc from fused pebbles (d20 19 + INT 2 = 21). The disc's exact dimensions, temperature, cutting performance, and duration remain untested; the knocking stopped during the attempt.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's rubble cutting, removal of the embedded curved metal with Shield (15), exposure of the dark passage, and successful four-blob molten stone control while advancing (22). Bogg is inside the passage; an unknown hunched shape and wet breathing are ahead. No creature identity or intent is assumed.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's Light illumination of the chamber, discovery and extraction of a gaunt man bound by root-like tendrils, the severing of those tendrils, the man's warning 'Now it knows,' the interrupted attempt to shape and cool two molten blobs into stone gloves, and Bogg's successful carry-out (d20 15 + STR 0 = 15). Corven's party is examining the man. A further heavy thud came from beneath the clearing; its source remains unknown.",
+      "Checkpoint: Backed up the Actual Ledger before recording the cuffing of the unidentified rescued man and Bogg's exceptional successful earth-splitting attempt (d20 19 + INT 2 = 21), which exposed a gigantic buried root-and-stone creature. The creature is emerging; its capabilities and intent remain unknown.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's two molten spikes striking the buried creature, the Shield enclosure and compression to approximately twelve feet, and first telepathic contact with a voice claiming to be Ancient but not Drakanus. Bogg's attempt to expel the presence (d20 11 + INT 2 = 13) pushed it back to a distant, muffled state; complete expulsion is unconfirmed. The Shield remains active; two spikes are embedded inside the creature and two floating hands remain under Bogg's control.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's search for an immediate binding-rune specialist, the surveyor's limited inscription-reading ability, the cuffed man's claim that the metal ring was an anchor to a deeper root network, Bogg's successful melting of the ring (d20 17 + INT 2 = 19) which destroyed all inscriptions, and her subsequent release of the Shield enclosure. The creature remained slumped; one root twitched. Its death or disconnection is unconfirmed.",
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's attempt to melt the creature's body (d20 19 + INT 2 = 21), which severely damaged the stone and burned roots but did not kill or stop it; her effort to tear open the earth as roots tried to anchor deeper; and her successful search for a power source (d20 18 + INT 2 = 20), revealing a dark glass-like formation with faint violet-lit veins beneath the creature's central mass. The roots converge on it; it resisted the heat and pulsed, tightening the remaining roots. Its function and vulnerability are unknown."
+    ]
+  }
+}
