@@ -90,9 +90,9 @@ function dmSystemPrompt(providerName=activeProvider()){let c=dmContext();return 
     }catch(providerError){if(requestController.signal.aborted||providerError.name==='AbortError')throw providerError;attemptErrors.push('Cycle '+cycle+' '+providerName.toUpperCase()+': '+providerError.message);attemptErrors=attemptErrors.slice(-12);}
    }
    if(!turn){
-    $('dmStatus').textContent='All configured providers failed. Retrying the cycle in 4 seconds…';
+    $('dmStatus').textContent='All configured providers failed. Retrying the cycle in 15 seconds…';
     setDmLive('All providers failed · retrying','Cycle '+cycle+' complete · cancel to stop');
-    await new Promise(resolve=>setTimeout(resolve,4000));
+    await new Promise(resolve=>setTimeout(resolve,15000));
     if(requestController.signal.aborted)return;
    }
   }
