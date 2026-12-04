@@ -39,6 +39,7 @@ function current(){return activeId?campaigns[activeId]:null}function ensure(){if
 
 const CHARACTER_LEDGER_REGISTRY='https://raw.githubusercontent.com/Peeratsss/DNd/main/campaigns/index.json';
 function esc(value){return String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));}
+function pretty(value){return String(value??'').replace(/([a-z0-9])([A-Z])/g,'$1 $2').replace(/[_-]+/g,' ').replace(/\b\w/g,ch=>ch.toUpperCase());}
 let characterLedgerCampaigns=[],characterLedgerCache={},characterLedgerActiveCampaign='';
 const CHARACTER_STORY_KEYS=new Set(['backstory','story','storyline','narrative','journal','events','history','sessionlog','sessionlogentries','dmstoryline','storysummary','sessionhistory']);
 function characterLedgerText(value){
