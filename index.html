@@ -28,7 +28,7 @@ function providerConfigs(){try{return JSON.parse(localStorage.getItem(PROVIDERS_
 function activeProvider(){return $('dmProvider')?.value||localStorage.getItem('soloquest_dm_provider')||'ollama'}
 function readDmSettings(){let all=providerConfigs(),name=activeProvider(),saved=all[name];if(saved)return saved;let legacy={};try{legacy=JSON.parse(localStorage.getItem(DMSET)||'{}')}catch(e){}return name==='ollama'&&legacy.endpoint?legacy:providerDefaults(name)}
 function loadProviderFields(){let name=activeProvider(),all=providerConfigs(),x=all[name]||providerDefaults(name);if(name==='ollama'&&!all[name]){try{let legacy=JSON.parse(localStorage.getItem(DMSET)||'{}');if(legacy.endpoint)x=legacy}catch(e){}}$('dmEndpoint').value=x.endpoint;$('dmModel').value=x.model;$('dmApiKey').value=x.apiKey||'';$('dmExtra').value=x.extra||'';localStorage.setItem('soloquest_dm_provider',name)}
-function fillDmSettings(){let saved=localStorage.getItem('soloquest_dm_provider')||'ollama';$('dmProvider').value=saved;loadProviderFields();$('dmProvider').onchange=()=>{saveProviderFields(false);loadProviderFields()}}
+function fillDmSettings(){let saved=localStorage.getItem('soloquest_dm_provider')||'groq';$('dmProvider').value=saved;loadProviderFields();$('dmProvider').onchange=()=>{saveProviderFields(false);loadProviderFields()}}
 function saveProviderFields(notify=true){let name=activeProvider(),all=providerConfigs(),x={endpoint:$('dmEndpoint').value.trim(),model:$('dmModel').value.trim(),apiKey:$('dmApiKey').value,extra:$('dmExtra').value};all[name]=x;localStorage.setItem(PROVIDERS_KEY,JSON.stringify(all));if(name==='ollama')localStorage.setItem(DMSET,JSON.stringify(x));if(notify)toast(name.toUpperCase()+' settings saved in this browser.')}
 function saveDmSettings(){let x={endpoint:$('dmEndpoint').value.trim(),model:$('dmModel').value.trim()};if(!x.endpoint||!x.model){toast('Enter an endpoint and model name.');return}saveProviderFields(true)}
 $('saveDmSettings').onclick=saveDmSettings;
@@ -75,7 +75,7 @@ function dmSystemPrompt(){let c=dmContext(),x=readDmSettings();return 'You are t
   if(Array.isArray(turn.termsUpdate)){c.campaignTerms=c.campaignTerms||[];turn.termsUpdate.forEach(item=>{if(!item||typeof item.term!=='string'||typeof item.meaning!=='string'||!item.term.trim()||!item.meaning.trim())return;let old=c.campaignTerms.find(t=>t.term.toLowerCase()===item.term.trim().toLowerCase());if(old)old.meaning=item.meaning.trim();else c.campaignTerms.push({term:item.term.trim(),meaning:item.meaning.trim()});});}
   if(turn.sceneMap&&!applySceneMap(turn.sceneMap))$('dmStatus').textContent='Connected · response received (scene map format was invalid).';
   answer=turn.story.trim()+'\n\n'+turn.prompt.trim();
-  if(c.pendingManualCheck)answer+='\n\n🎲 Roll a d20 for '+c.pendingManualCheck.ability+' (DC '+c.pendingManualCheck.dc+'). Modifier: '+(c.pendingManualCheck.modifier>=0?'+':'')+c.pendingManualCheck.modifier+'. '+(c.pendingManualCheck.reason||'')+' Enter the number you rolled in the box below.';
+  if(c.pendingManualCheck&&!/roll|d20/i.test(turn.prompt))answer+='\n\n🎲 Roll a d20 for '+c.pendingManualCheck.ability+' (DC '+c.pendingManualCheck.dc+'). Modifier: '+(c.pendingManualCheck.modifier>=0?'+':'')+c.pendingManualCheck.modifier+'. '+(c.pendingManualCheck.reason||'')+' Enter the number you rolled in the box below.';
   c.dmMessages.push({role:'assistant',content:answer});
   if(opening){c.introShown=true;c.introRequested=false;}
   c.updated=new Date().toISOString();persist();renderDm();
