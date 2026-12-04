@@ -172,13 +172,13 @@
       {
         "name": "Light",
         "type": "cantrip",
-        "description": "Creates a mote of illumination."
+        "description": "Creates a mote of illumination for basic lighting."
       },
       {
         "name": "Shield",
         "level": 1,
         "type": "reaction",
-        "description": "Creates a protective magical barrier; grants +5 AC until the start of Bogg's next turn. Bogg has also demonstrated unconventional remote and reshaped applications, with outcomes determined by checks."
+        "description": "Creates a protective magical barrier; grants +5 AC until the start of Bogg's next turn. Bogg has demonstrated unconventional control beyond ordinary self-protection: precise placement at a chosen location, remote barrier creation, moving a Shield construct to push a target, applying force against structures including a ship's hull, intercepting and dissipating a dark-energy blast, and internal manipulation demonstrated against the armored commander. These are demonstrated applications, not guaranteed automatic successes."
       },
       {
         "name": "Detect Magic",
@@ -360,7 +360,8 @@
       "Sleep-triggered checkpoint: Bogg slept after the raid sequence and woke aboard the raider vessel at an unnamed dock; no unconfirmed rest recovery or elapsed duration was added.",
       "Checkpoint: Bogg accepted the captain's offer of mutual assistance and is being introduced to the crew. Awarded 100 XP for defeating the armored Drakanus commander; XP total is now 100.",
       "Checkpoint: Recorded Bogg's Manipulation Arkana study and practice at The Lantern Archive, including roll outcomes and the librarian's waived fee. Currency remains unrecorded; no money was gained or spent.",
-      "Checkpoint: Bogg accepted the Farmers' Cooperative beast-hunt request, agreed to look for two missing hunters, received basic provisions and equipment from Harlan, and departed east toward the Old Road. Exact quantities of supplies remain unspecified."
+      "Checkpoint: Bogg accepted the Farmers' Cooperative beast-hunt request, agreed to look for two missing hunters, received basic provisions and equipment from Harlan, and departed east toward the Old Road. Exact quantities of supplies remain unspecified.",
+      "Spellbook clarification: Reconfirmed and explicitly stored all three known spells in character.spellbook: Light (cantrip), Shield (level 1 reaction, +5 AC until start of Bogg's next turn, with documented unconventional applications demonstrated in play), and Detect Magic (level 1 ritual). No additional spells or spell slots were added."
     ]
   }
 }
