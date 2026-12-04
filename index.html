@@ -63,20 +63,19 @@ function dmSystemPrompt(){let c=dmContext(),x=readDmSettings();return 'You are t
   let data=await response.json(),answer=data.choices?.[0]?.message?.content;
   if(Array.isArray(answer))answer=answer.map(v=>v.text||'').join('');
   if(!answer)throw Error('The provider response did not contain a chat message. Check the endpoint and model format.');
-  let checkBlock=answer.match(/\[\[CHECK\]\]([\s\S]*?)\[\[\/CHECK\]\]/);
-  if(checkBlock){
-   let check=JSON.parse(checkBlock[1]);
-   if(!check.ability||!Number.isFinite(Number(check.dc))||!Number.isFinite(Number(check.modifier)))throw Error('The DM returned an incomplete check request. Please try again.');
-   c.pendingManualCheck={ability:String(check.ability),dc:Number(check.dc),modifier:Number(check.modifier),reason:String(check.reason||'')};
-   answer=answer.replace(checkBlock[0],'').trim();
-   answer=(answer?answer+'\n\n':'')+'🎲 Roll a d20 for '+c.pendingManualCheck.ability+' (DC '+c.pendingManualCheck.dc+'). Modifier: '+(c.pendingManualCheck.modifier>=0?'+':'')+c.pendingManualCheck.modifier+'. '+(c.pendingManualCheck.reason||'')+' Enter the number you rolled in the box below.';
-  }
-  let ledgerBlock=answer.match(/\[\[LEDGER_UPDATE\]\]([\s\S]*?)\[\[\/LEDGER_UPDATE\]\]/);
-  if(ledgerBlock){try{let update=JSON.parse(ledgerBlock[1]),ledger=c.ledger||(c.ledger={characterProgress:[],inventoryChanges:[],lore:[],relationships:[],quests:[],notes:'',facts:[]});['characterProgress','inventoryChanges','lore','relationships','quests','facts'].forEach(k=>{if(Array.isArray(update[k]))ledger[k].push(...update[k].filter(v=>typeof v==='string'&&v.trim()).map(v=>({text:v,date:new Date().toISOString()})));});if(typeof update.notes==='string'&&update.notes.trim())ledger.notes=(ledger.notes?ledger.notes+'\n':'')+update.notes;answer=answer.replace(ledgerBlock[0],'').trim();c.ledger=ledger;}catch(e){answer=answer.replace(ledgerBlock[0],'').trim();}}
-  let sceneBlock=answer.match(/\[\[SCENE_MAP\]\]([\s\S]*?)\[\[\/SCENE_MAP\]\]/);
-  if(sceneBlock){if(!applySceneMap(sceneBlock[1]))$('dmStatus').textContent='Connected · response received (scene map format was invalid).';answer=answer.replace(sceneBlock[0],'').trim();}
-  let termsBlock=answer.match(/\[\[TERMS_UPDATE\]\]([\s\S]*?)\[\[\/TERMS_UPDATE\]\]/);
-  if(termsBlock){try{let updates=JSON.parse(termsBlock[1]);if(Array.isArray(updates)){c.campaignTerms=c.campaignTerms||[];updates.forEach(item=>{if(!item||typeof item.term!=='string'||typeof item.meaning!=='string'||!item.term.trim()||!item.meaning.trim())return;let old=c.campaignTerms.find(t=>t.term.toLowerCase()===item.term.trim().toLowerCase());if(old)old.meaning=item.meaning.trim();else c.campaignTerms.push({term:item.term.trim(),meaning:item.meaning.trim()});});}}catch(e){}answer=answer.replace(termsBlock[0],'').trim();}
+  let structured=answer.match(/\[\[SOLOQUEST_TURN\]\]([\s\S]*?)\[\[\/SOLOQUEST_TURN\]\]/);
+  if(!structured)throw Error('The DM did not follow SoloQuest’s required response format. Please retry.');
+  let turn=JSON.parse(structured[1]);
+  if(typeof turn.story!=='string'||typeof turn.prompt!=='string'||typeof turn.isRollNeeded!=='boolean'||!turn.newLedger||typeof turn.newLedger!=='object')throw Error('The DM response is missing required fields. Please retry.');
+  let ledger=c.ledger||(c.ledger={characterProgress:[],inventoryChanges:[],lore:[],relationships:[],quests:[],notes:'',facts:[]}),update=turn.newLedger;
+  ['characterProgress','inventoryChanges','lore','relationships','quests','facts'].forEach(k=>{if(Array.isArray(update[k]))ledger[k].push(...update[k].filter(v=>typeof v==='string'&&v.trim()).map(v=>({text:v,date:new Date().toISOString()})));});
+  if(typeof update.notes==='string'&&update.notes.trim())ledger.notes=(ledger.notes?ledger.notes+'\n':'')+update.notes;
+  c.ledger=ledger;
+  if(turn.isRollNeeded){let check=turn.roll;if(!check||!check.ability||!Number.isFinite(Number(check.dc))||!Number.isFinite(Number(check.modifier)))throw Error('The DM marked a roll as needed but did not provide valid roll details.');c.pendingManualCheck={ability:String(check.ability),dc:Number(check.dc),modifier:Number(check.modifier),reason:String(check.reason||'')};}else c.pendingManualCheck=null;
+  if(Array.isArray(turn.termsUpdate)){c.campaignTerms=c.campaignTerms||[];turn.termsUpdate.forEach(item=>{if(!item||typeof item.term!=='string'||typeof item.meaning!=='string'||!item.term.trim()||!item.meaning.trim())return;let old=c.campaignTerms.find(t=>t.term.toLowerCase()===item.term.trim().toLowerCase());if(old)old.meaning=item.meaning.trim();else c.campaignTerms.push({term:item.term.trim(),meaning:item.meaning.trim()});});}
+  if(turn.sceneMap&&!applySceneMap(turn.sceneMap))$('dmStatus').textContent='Connected · response received (scene map format was invalid).';
+  answer=turn.story.trim()+'\n\n'+turn.prompt.trim();
+  if(c.pendingManualCheck)answer+='\n\n🎲 Roll a d20 for '+c.pendingManualCheck.ability+' (DC '+c.pendingManualCheck.dc+'). Modifier: '+(c.pendingManualCheck.modifier>=0?'+':'')+c.pendingManualCheck.modifier+'. '+(c.pendingManualCheck.reason||'')+' Enter the number you rolled in the box below.';
   c.dmMessages.push({role:'assistant',content:answer});
   if(opening){c.introShown=true;c.introRequested=false;}
   c.updated=new Date().toISOString();persist();renderDm();
