@@ -1,11 +1,7 @@
-# Campaign data
+# Legacy campaign migration note
 
-The intended authoritative campaign file is `actual-ledger.json`.
+This folder is retained for the initial setup notes only. **New campaigns must be stored separately under `../campaigns/<campaign-id>/`** and registered in `../campaigns/index.json`.
 
-**Migration is pending.** The existing campaign is currently stored in the old SoloQuest app's browser storage, and its export has not yet been provided in this repository. Do not create a replacement ledger or overwrite campaign data from memory. Export the existing campaign JSON from SoloQuest, then migrate that exact file here.
+The existing SoloQuest campaign is currently stored in browser storage, and its export has not yet been provided. Do not create a replacement ledger or overwrite campaign data from memory. Export each existing campaign separately from SoloQuest, then migrate each exact JSON export into its own campaign folder.
 
-- `actual-ledger.json`: authoritative campaign state (to be migrated).
-- `backups/`: timestamped snapshots created before every ledger replacement.
-- `pending/`: proposed updates that have not passed save verification.
-
-See `../CAMPAIGN_LEDGER_PROTOCOL.md` for the required update and recovery procedure.
+See `../campaigns/README.md` for the folder structure and `../CAMPAIGN_LEDGER_PROTOCOL.md` for the update and recovery procedure.
