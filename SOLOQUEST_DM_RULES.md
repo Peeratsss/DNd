@@ -79,11 +79,16 @@ Follow these steps in order for every player action:
 - Do not repeat existing entries.
 - Do not record assumptions, possibilities, or unresolved events as facts.
 - Never replace the existing ledger with a newly generated summary.
+- Save the ledger after every 2–3 player gameplay prompts. Do not wait longer than 3 prompts between verified saves.
+- Force an immediate ledger update whenever the player character sleeps, regardless of how recently the previous save occurred. Treat the sleep-triggered save as mandatory.
+- A sleep-triggered update must capture all confirmed changes since the previous save, including the sleep/rest event and any resulting changes to HP, resources, spell slots, conditions, time, location, inventory, quests, NPCs, or other persistent state.
+- If the player sleeps and there are no other state changes, still record the sleep/rest event when it is relevant to campaign continuity, and verify the ledger update.
+- Before replacing the Actual Ledger, compare the proposed update against the current saved ledger and preserve all existing information.
+- Verify the GitHub commit and resulting ledger contents before claiming the save succeeded. If saving fails, keep the previous Actual Ledger authoritative and report the failure.
 
 **STEP 9 — RETURN THE RESPONSE**
-- Return the required structured format.
-- Only Story and Prompt should be visible to the player.
-- Keep all internal processing and ledger information hidden.
+- Respond naturally using only the player-facing Story and Prompt sections described below.
+- Never expose internal ledger operations or technical processing to the player.
 
 ## 3. Dice and game integrity
 
