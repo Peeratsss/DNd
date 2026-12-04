@@ -47,7 +47,7 @@ function dmSystemPrompt(){let c=dmContext(),x=readDmSettings();return 'You are t
   if(!/^([1-9]|1[0-9]|20)$/.test(rawInput)){toast('Enter the number you rolled on your d20 (1–20).');return}
   let die=Number(rawInput),mod=Number(pending.modifier)||0,total=die+mod,dc=Number(pending.dc)||0,modText=(mod>=0?'+':'')+mod;
   userMessage='[Manual roll result] The player rolled a d20 and got '+die+'. The required check was '+pending.ability+' (DC '+dc+'), with modifier '+modText+'. Total: '+die+' '+modText+' = '+total+'. '+(total>=dc?'Success: the total meets or exceeds the DC.':'Failure: the total is below the DC.')+' Resolve the original action using this exact result and narrate the outcome. Do not ask for another roll.';
-  c.dmMessages.push({role:'user',content:'I rolled a d20: '+die+'. '+userMessage});
+  c.dmMessages.push({role:'user',content:rawInput});
   c.pendingManualCheck=null;
  }else if(!opening){c.dmMessages.push({role:'user',content:rawInput});}
  if(opening){c.introRequested=true;persist();}
@@ -55,7 +55,7 @@ function dmSystemPrompt(){let c=dmContext(),x=readDmSettings();return 'You are t
  $('dmStatus').textContent=pending?'The Dungeon Master is interpreting your roll…':opening?'The Dungeon Master is preparing your opening scene…':'The Dungeon Master is thinking…';
  dmAbortController=new AbortController();startDmLive();
  try{
-  let messages=[{role:'system',content:dmSystemPrompt()},...(opening?[{role:'user',content:userMessage}]:[]),...c.dmMessages.slice(-20).map(m=>({role:m.role,content:m.content}))];
+  let historyMessages=c.dmMessages.slice(-20).map(m=>({role:m.role,content:m.content}));if(pending&&historyMessages.length){historyMessages[historyMessages.length-1].content=userMessage;}let messages=[{role:'system',content:dmSystemPrompt()},...(opening?[{role:'user',content:userMessage}]:[]),...historyMessages];
   let x=readDmSettings();if(!x.endpoint||!x.model)throw Error('Configure the AI endpoint and model first.');
   let headers={'Content-Type':'application/json'};if(x.apiKey)headers.Authorization='Bearer '+x.apiKey;
   let requestBody={model:x.model,messages,temperature:0.8,max_completion_tokens:4096,stream:false};if(activeProvider()==='groq'&&x.model==='openai/gpt-oss-120b')requestBody.include_reasoning=false;let response=await fetch(x.endpoint,{method:'POST',headers,body:JSON.stringify(requestBody),signal:dmAbortController.signal});
