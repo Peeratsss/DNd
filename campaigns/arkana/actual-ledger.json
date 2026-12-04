@@ -382,6 +382,10 @@
     {
       "type": "crew-plan",
       "description": "Bogg agreed to join a raid against a rival pirate crew operating south of the current waters, reportedly near a chain of rocky islands. The captain's information is preliminary: the rival crew's ship, numbers, cargo, and readiness are unknown. The captain will scout and tell Bogg when and where the target is located. Bogg chose to train while waiting; the specific training focus has not yet been stated."
+    },
+    {
+      "type": "arkana-practice",
+      "description": "While waiting for the captain to scout the rival pirates, Bogg trained Arkana control with a small stone under the guidance of an older Ur engineer aboard the raider vessel. Her first attempt to levitate and hold the stone wobbled and fell (d20 8 + INT 2 = 10). On the second attempt she achieved exceptionally steady control (d20 20 + INT 2 = 22), holding the stone motionless in the air. This records a successful practice result, not a new spell, proficiency, or automatic mechanical bonus."
     }
   ],
   "lore": [],
@@ -428,8 +432,8 @@
     },
     {
       "title": "A rival pirate crew",
-      "summary": "Bogg agreed to join the raider crew on a raid against rival pirates reportedly operating south of these waters near a chain of rocky islands. The captain will scout first and notify Bogg when the target's location is confirmed. Bogg chose to train while waiting; the training focus remains undecided.",
-      "status": "Current; Bogg is aboard the raider vessel and plans to train while the captain scouts for the rival pirates."
+      "summary": "Bogg agreed to join the raider crew on a raid against rival pirates reportedly operating south of these waters near a chain of rocky islands. The captain will scout first and notify Bogg when the target's location is confirmed. While waiting, Bogg trained Arkana control with a small stone under an older Ur engineer's guidance. Her first attempt wobbled and fell (10); her second was exceptionally steady (22), holding the stone motionless. No new spell or mechanical proficiency was granted.",
+      "status": "Current; Bogg is aboard the raider vessel, training Arkana control while the captain scouts for the rival pirates."
     }
   ],
   "terms": [],
@@ -454,7 +458,8 @@
       "Story reconciliation: Re-read the full Actual Ledger and updated stale campaign state. The Steampunk Cutlass remains with the Ur engineers and is not equipped or carried by Bogg; the wooden plank was crashed near the Old Road bridge and has not been recovered. Updated the quest, Old Road location, and journal to reflect Bogg's current position at the exposed underground opening. No unconfirmed creature deaths, hunter outcomes, or underground discoveries were added.",
       "Checkpoint: Bogg found missing hunters Edrin and Marek underground. She crushed the root-entangled apparatus with Shield (21), stopping the roots; a deeper presence continued knocking. She opened the ceiling (16), fought a large beast at the exit, and shot it in the head (15), leaving it motionless but not confirmed dead. A group Shield lift critically failed (3). Bogg then expanded a Shield shell outward (16), clearing the exit during a chamber collapse. Bogg lost consciousness but remained breathing; Edrin is dragging her and Marek toward the surface. They are tethered together with Bogg's rope. Do not invent HP loss, injuries, or confirmed creature death.",
       "Checkpoint: Bogg regained consciousness aboard the raider vessel at the docks after the Old Road collapse; no unconfirmed HP recovery or injuries were added. Harlan confirmed Edrin and Marek returned alive. Bogg received 25 gold, donated 15 gold back to the cooperative for those in need, and retained 10 gold. At Bogg's request, Harlan is contacting the island's higher authorities about the unresolved deeper presence beneath the Old Road. Bogg is now going to check on the hunters.",
-      "Checkpoint: Bogg agreed to raid a rival pirate crew reportedly operating south of the current waters near a chain of rocky islands. The captain will scout and notify Bogg when the target's location is confirmed. Bogg chose to train while waiting; do not assume a training focus or grant mechanical benefits until established."
+      "Checkpoint: Bogg agreed to raid a rival pirate crew reportedly operating south of the current waters near a chain of rocky islands. The captain will scout and notify Bogg when the target's location is confirmed. Bogg chose to train while waiting; do not assume a training focus or grant mechanical benefits until established.",
+      "Checkpoint: Bogg practiced Arkana control by levitating a small stone. First attempt failed to maintain stability (d20 8 + INT 2 = 10); second attempt succeeded exceptionally (d20 20 + INT 2 = 22), holding the stone motionless. Record as demonstrated practice only; no new spell, proficiency, or automatic mechanical bonus."
     ]
   }
 }
