@@ -212,6 +212,11 @@
         "level": 1,
         "type": "ritual",
         "description": "Reveals nearby magical auras."
+      },
+      {
+        "name": "Manipulation Arkana",
+        "type": "core technique / foundational practice (not a spell)",
+        "description": "Bogg's self-taught method of directly manipulating matter through Arkana. Recorded in the spellbook as a general technique rather than a single fixed-effect spell. Demonstrated applications include levitating and moving objects, independently controlling multiple objects, shaping and fusing stone, heating materials through molecular vibration, controlled thermal cycling, melting and reshaping metal, forming rotating cutting discs, and maintaining multiple shaped constructs. Specific feats remain subject to difficulty, precision, scale, resistance, and appropriate checks; this entry does not grant automatic success, a proficiency bonus, spell level, or spell slots."
       }
     ],
     "spellSlots": [],
@@ -754,7 +759,8 @@
       "Checkpoint: Backed up the Actual Ledger before recording Bogg's search for an immediate binding-rune specialist, the surveyor's limited inscription-reading ability, the cuffed man's claim that the metal ring was an anchor to a deeper root network, Bogg's successful melting of the ring (d20 17 + INT 2 = 19) which destroyed all inscriptions, and her subsequent release of the Shield enclosure. The creature remained slumped; one root twitched. Its death or disconnection is unconfirmed.",
       "Checkpoint: Backed up the Actual Ledger before recording Bogg's attempt to melt the creature's body (d20 19 + INT 2 = 21), which severely damaged the stone and burned roots but did not kill or stop it; her effort to tear open the earth as roots tried to anchor deeper; and her successful search for a power source (d20 18 + INT 2 = 20), revealing a dark glass-like formation with faint violet-lit veins beneath the creature's central mass. The roots converge on it; it resisted the heat and pulsed, tightening the remaining roots. Its function and vulnerability are unknown.",
       "Checkpoint: Backed up the Actual Ledger before recording Bogg's successful (d20 20 + INT 2 = 22) melting of all material within two metres of the dark glass-like core. The surrounding soil became ash, stone liquefied, and connecting roots burned apart. The creature went slack, pale openings closed, and violet light vanished from the roots. The core remained intact and dark in Bogg's stone hand. Its nature, safety, and whether the creature is dead remain unconfirmed.",
-      "Checkpoint: Backed up the Actual Ledger before recording Bogg's metal casing and temporary locking mark around the core (d20 16 + INT 2 = 18). The mark locks the casing layers together rather than binding directly to the core and dampens pulses; duration and reliability are unknown. Corven ordered sealed transport and a rider to the nearest Ur settlement for a qualified runecaster; dispatch and arrival remain pending."
+      "Checkpoint: Backed up the Actual Ledger before recording Bogg's metal casing and temporary locking mark around the core (d20 16 + INT 2 = 18). The mark locks the casing layers together rather than binding directly to the core and dampens pulses; duration and reliability are unknown. Corven ordered sealed transport and a rider to the nearest Ur settlement for a qualified runecaster; dispatch and arrival remain pending.",
+      "Checkpoint: Recorded Manipulation Arkana in Bogg's spellbook as a foundational technique rather than a discrete spell. Its entry summarizes demonstrated matter-manipulation applications and explicitly grants no automatic success, proficiency bonus, spell level, or spell slots."
     ]
   }
 }
