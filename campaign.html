@@ -11,7 +11,8 @@ a,button,select{color:inherit}a{color:#dfc5ff}button,select{cursor:pointer;borde
 main{max-width:1200px;margin:auto;padding:24px}.muted,.hint{color:var(--muted)}.hint{font-size:12px}.panel{background:linear-gradient(145deg,#211e2b,#1a1823);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 14px}
 h1{font-size:28px;margin:0 0 4px}h2{font-size:19px;margin:0 0 10px}.status{padding:12px;border:1px solid var(--line);border-radius:10px;margin:14px 0}.status.error{border-color:#9b555e}.status.ok{border-color:#477d60}
 nav{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0}nav button.active{background:#49335e;border-color:var(--accent)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}.record{background:#14121c;border:1px solid var(--line);border-radius:10px;padding:12px;min-width:0}.record h3{font-size:15px;margin:0 0 8px;overflow-wrap:anywhere}.record pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.5 ui-monospace,monospace;color:#d5cddd;margin:0;max-height:420px;overflow:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}.record{background:#14121c;border:1px solid var(--line);border-radius:10px;padding:12px;min-width:0}.record h3{font-size:15px;margin:0 0 8px;overflow-wrap:anywhere}.record pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.55 system-ui,sans-serif;color:#e6e0ee;margin:0;max-height:420px;overflow:auto}
+.record-body{display:grid;gap:9px}.field{border-left:2px solid #514260;padding:3px 0 3px 9px;min-width:0}.field-label{font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:#b9a9cb;margin-bottom:2px}.field-value{white-space:pre-wrap;overflow-wrap:anywhere;color:#e8e2ee}.field-value.long{line-height:1.6}.nested{display:grid;gap:8px;padding-left:9px;border-left:1px solid #393246}.item-card{background:#1b1824;border:1px solid #302a3b;border-radius:8px;padding:9px;min-width:0}.item-title{font-weight:650;color:#f0e9f8;margin-bottom:5px}.empty-value{color:var(--muted);font-style:italic}.value-list{display:grid;gap:7px}.record .tag{display:inline-block;margin:2px 4px 2px 0}.record h3{display:flex;align-items:center;gap:8px}.record-count{font-size:11px;color:var(--muted);font-weight:400}
 .hidden{display:none!important}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.tag{font-size:11px;color:#dfc5ff;background:#382b49;padding:3px 8px;border-radius:20px}
 select{min-width:220px}.campaign-picker{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:16px 0}
 @media(max-width:600px){main{padding:14px}header{padding:12px 14px}}
@@ -43,8 +44,31 @@ const aliases={
  journal:['journal','events','history','sessionLog','session_log'],
  ledger:['ledger','characterProgress','character_progress','inventoryChanges','inventory_changes']
 };
-function pretty(k){return String(k).replace(/([a-z])([A-Z])/g,'$1 $2').replace(/[_-]+/g,' ').replace(/\b\w/g,c=>c.toUpperCase())}
+function pretty(k){return String(k).replace(/([a-z])([A-Z])/g,'$1 $2').replace(/[_-]+/g,' ').replace(/\\b\\w/g,c=>c.toUpperCase())}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+const empty=v=>v===null||v===undefined||v==='';
+function scalar(v){
+ if(empty(v))return '<span class="empty-value">Not specified</span>';
+ if(typeof v==='boolean')return v?'Yes':'No';
+ if(typeof v==='number')return esc(v);
+ if(typeof v==='string')return esc(v);
+ return null;
+}
+function renderValue(v,depth=0){
+ const s=scalar(v);if(s!==null)return '<div class="field-value">'+s+'</div>';
+ if(Array.isArray(v)){
+  if(!v.length)return '<span class="empty-value">None recorded</span>';
+  if(v.every(x=>typeof x!=='object'||x===null))return '<div class="field-value">'+v.map(x=>'<span class="tag">'+esc(x)+'</span>').join('')+'</div>';
+  return '<div class="value-list">'+v.map((item,i)=>'<div class="item-card">'+(item&&typeof item==='object'&&!Array.isArray(item)&&item.name?'<div class="item-title">'+esc(item.name)+'</div>':'<div class="item-title">Entry '+(i+1)+'</div>')+renderValue(item,depth+1)+'</div>').join('')+'</div>';
+ }
+ const entries=Object.entries(v);
+ if(!entries.length)return '<span class="empty-value">No details recorded</span>';
+ return '<div class="nested">'+entries.map(([k,val])=>'<div class="field"><div class="field-label">'+esc(pretty(k))+'</div>'+renderValue(val,depth+1)+'</div>').join('')+'</div>';
+}
+function renderRecord(k,v){
+ const count=Array.isArray(v)?v.length:null;
+ return '<article class="record"><h3>'+esc(pretty(k))+(count!==null?'<span class="record-count">'+count+' entr'+(count===1?'y':'ies')+'</span>':'')+'</h3><div class="record-body">'+renderValue(v)+'</div></article>';
+}
 function render(){
  const keys=Object.keys(ledger||{});const tabs=[['overview','Overview'],...Object.entries(aliases).filter(([k])=>k!=='overview').map(([k])=>[k,pretty(k)])];
  $('tabs').innerHTML=tabs.map(([k,label])=>'<button data-tab="'+k+'" class="'+(active===k?'active':'')+'">'+label+'</button>').join('');
@@ -52,7 +76,7 @@ function render(){
  let chosen=[];
  if(active==='overview')chosen=keys.map(k=>[k,ledger[k]]);
  else{const names=aliases[active]||[];chosen=keys.filter(k=>names.some(n=>n.toLowerCase()===k.toLowerCase())).map(k=>[k,ledger[k]]);if(!chosen.length)chosen=keys.filter(k=>{let x=k.toLowerCase();return x.includes(active)||(active==='character'&&x.includes('char'))||(active==='inventory'&&/(item|equip|gold|coin|resource)/.test(x))||(active==='quests'&&x.includes('quest'))||(active==='map'&&/(map|location)/.test(x))||(active==='npcs'&&/(npc|relationship|faction)/.test(x))||(active==='lore'&&/(lore|fact|codex|term)/.test(x))||(active==='journal'&&/(journal|event|history)/.test(x))||(active==='spells'&&/(spell|ability|feature)/.test(x))}).map(k=>[k,ledger[k]])}
- $('content').innerHTML=chosen.length?'<div class="grid">'+chosen.map(([k,v])=>'<article class="record"><h3>'+esc(pretty(k))+'</h3><pre>'+esc(typeof v==='string'?v:JSON.stringify(v,null,2))+'</pre></article>').join('')+'</div>':'<div class="panel muted">No matching records in this ledger.</div>';
+ $('content').innerHTML=chosen.length?'<div class="grid">'+chosen.map(([k,v])=>renderRecord(k,v)).join('')+'</div>':'<div class="panel muted">No matching records in this ledger.</div>';
 }
 async function loadCampaign(id){
  const c=campaigns.find(x=>x.id===id);if(!c)return;activeId=id;ledger=null;$('tabs').innerHTML='';$('content').innerHTML='';$('source').textContent='Source: campaigns/'+id+'/actual-ledger.json';$('status').className='status';$('status').textContent='Loading '+c.name+'…';
