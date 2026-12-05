@@ -44,7 +44,7 @@ const aliases={
  journal:['journal','events','history','sessionLog','session_log'],
  ledger:['ledger','characterProgress','character_progress','inventoryChanges','inventory_changes']
 };
-function pretty(k){return String(k).replace(/([a-z])([A-Z])/g,'$1 $2').replace(/[_-]+/g,' ').replace(/\\b\\w/g,c=>c.toUpperCase())}
+function pretty(k){return String(k).replace(/([a-z])([A-Z])/g,'$1 $2').replace(/[_-]+/g,' ').replace(/\b\w/g,c=>c.toUpperCase())}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 const empty=v=>v===null||v===undefined||v==='';
 function scalar(v){
