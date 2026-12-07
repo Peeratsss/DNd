@@ -5,6 +5,11 @@
       "id": "arkana",
       "name": "Arkana",
       "path": "campaigns/arkana/actual-ledger.json"
+    },
+    {
+      "id": "erethea",
+      "name": "Erethea",
+      "path": "campaigns/erethea/actual-ledger.json"
     }
   ]
 }
