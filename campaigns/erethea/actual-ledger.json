@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "campaign": {
+    "id": "erethea",
+    "name": "Erethea",
+    "ruleset": "5e-srd",
+    "genre": "dark fantasy",
+    "tone": "grim",
+    "difficulty": "deadly",
+    "startingLevel": 1,
+    "setting": {
+      "era": "Medieval world with emerging technological advancement",
+      "world": "A world shared by human kingdoms and ork territories. Humans and orks fought a devastating war sometime within the past 5,000 years; a long peace followed, alongside technological progress. Magic and muskets coexist.",
+      "establishedPremise": "A hostile faction is invading from the seas. The invasion is pushing both humans and orks toward defensive postures, suspicion, and renewed hostility despite their long peace.",
+      "magicAndTechnology": [
+        "Magic",
+        "Muskets",
+        "Medieval institutions and warfare",
+        "Advancing technology"
+      ],
+      "historicalNotes": [
+        "Humans and orks fought a major war in the past 5,000 years.",
+        "A period of peace followed the war.",
+        "Technological advancement continued during the peace."
+      ],
+      "worldRules": [
+        "Use 5e-SRD as the rules foundation.",
+        "Use d20 checks when uncertainty and meaningful stakes warrant them.",
+        "Player supplies raw d20 results only; DM calculates modifiers.",
+        "Elaris can die. Important NPCs can also die permanently.",
+        "No plot armor, mind-reading, guaranteed success, or consequence-free actions.",
+        "Retreat is a valid and sometimes prudent response to danger."
+      ]
+    }
+  },
+  "character": {
+    "name": "Elaris Moonwhisper",
+    "ancestry": "Human",
+    "class": "Wizard",
+    "background": "Self-taught mage; lower house of the Human Kingdom",
+    "level": 1,
+    "experience": 0,
+    "abilityScores": {
+      "STR": 8,
+      "DEX": 14,
+      "CON": 12,
+      "INT": 16,
+      "WIS": 13,
+      "CHA": 10
+    },
+    "hitPoints": {
+      "current": 6,
+      "maximum": 7
+    },
+    "armorClass": 12,
+    "speed": 30,
+    "initiative": 2,
+    "proficiencyBonus": 2,
+    "statGeneration": "custom",
+    "skillsAndSpecializations": [
+      {
+        "name": "Arcana",
+        "type": "skill",
+        "proficiency": "proficient"
+      },
+      {
+        "name": "History",
+        "type": "skill",
+        "proficiency": "proficient"
+      },
+      {
+        "name": "Investigation",
+        "type": "skill",
+        "proficiency": "proficient"
+      }
+    ],
+    "personality": {
+      "traits": [
+        "Analytical",
+        "Patient",
+        "Easily distracted by mysteries"
+      ],
+      "alignment": "True Neutral",
+      "descriptors": [
+        "Cunning",
+        "Trickster",
+        "Silent"
+      ]
+    },
+    "backstory": {
+      "established": [
+        "Elaris is a self-taught mage with no formal magical education.",
+        "Elaris comes from a lower house of the Human Kingdom.",
+        "Cunning and trickery are part of Elaris's established approach."
+      ],
+      "unresolved": [
+        "Specific family history, personal ties, and the circumstances of Elaris's magical awakening have not been established."
+      ]
+    },
+    "inventory": [
+      {
+        "name": "Quarterstaff",
+        "quantity": 1,
+        "category": "Weapon",
+        "equipped": false
+      },
+      {
+        "name": "Spellbook",
+        "quantity": 1,
+        "category": "Equipment",
+        "equipped": false,
+        "contents": "No spells recorded yet."
+      },
+      {
+        "name": "Component pouch",
+        "quantity": 1,
+        "category": "Equipment",
+        "equipped": false
+      },
+      {
+        "name": "Scholar's pack",
+        "quantity": 1,
+        "category": "Pack",
+        "equipped": false
+      }
+    ],
+    "equippedItems": [],
+    "spellbook": [],
+    "spellSlots": [],
+    "classFeatures": [],
+    "limitedUseResources": [],
+    "conditions": [],
+    "currency": "Not established"
+  },
+  "quests": [],
+  "npcs": [],
+  "relationships": [],
+  "locations": [],
+  "lore": [
+    {
+      "topic": "Human-Ork War",
+      "status": "Established historical fact",
+      "details": "Humans and orks fought a major war sometime within the past 5,000 years. A long peace followed."
+    },
+    {
+      "topic": "Sea-Borne Threat",
+      "status": "Established current premise; specifics undiscovered",
+      "details": "A hostile faction is invading from the seas, causing renewed defensive postures and distrust among humans and orks."
+    },
+    {
+      "topic": "Magic and Muskets",
+      "status": "Established setting fact",
+      "details": "Magic and firearms coexist in a world undergoing technological advancement."
+    }
+  ],
+  "campaignPlan": {
+    "visibility": "DM_PRIVATE",
+    "status": "Planned before opening scene; not yet player-discovered",
+    "structure": "Five-chapter directed campaign with a definitive conclusion",
+    "designRules": [
+      "The outline is a conditional causal plan, not a script. Player actions can alter, prevent, reorder, or derail events.",
+      "Events must actively pull Elaris toward the next chapter through deadlines, consequences, discoveries, threats, and choices.",
+      "Keep the recurring cast small and give each NPC independent goals, knowledge limits, resources, and vulnerabilities.",
+      "Important NPCs are mortal. Their deaths persist and alter the plot; no character is protected because the story needs them.",
+      "Do not reveal private outline, hidden motives, true answers, or future chapter contents before Elaris discovers them.",
+      "Track planned events separately from confirmed events. Nothing in this outline is an event that has already happened.",
+      "A proper conclusion occurs after Chapter 5. The ending depends on the player's decisions and the state of the world."
+    ],
+    "centralConflict": "The sea-borne invasion is not merely a territorial attack: its leaders are deliberately exploiting old human-ork grievances to prevent a coordinated defense. A covert network inside the coastal kingdoms is helping the invaders, while a dangerous relic beneath a disputed harbor can either expose the deception or give the invaders a decisive foothold.",
+    "stakes": "If the coastal powers turn on one another, the invaders can establish a permanent foothold and spread inland. If the relic is mishandled, it can devastate the harbor and surrounding settlements. Even victory may cost lives, political legitimacy, and the fragile peace.",
+    "antagonistMotivations": "The invading commander seeks a secure land corridor and believes division is the cheapest path to conquest. The local collaborators seek power and security under a new order, each for different reasons; not all collaborators share the invaders' ultimate aims.",
+    "causalTimeline": [
+      "A small advance force tests coastal defenses and stages attacks to resemble human or ork provocations.",
+      "Local political actors exploit the attacks, suppress inconvenient evidence, and prepare for renewed conflict.",
+      "The invaders use the escalating mistrust to secure access to a strategically important harbor and an ancient mechanism below it.",
+      "The mechanism's activation threatens both sides, forcing a final choice about alliance, sabotage, evacuation, or control."
+    ],
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Ash on the Tide",
+        "purpose": "Introduce Elaris to the coastal crisis through a contained incident that cannot be ignored.",
+        "objective": "Survive the first encounter, establish what happened, and obtain evidence or a lead that points toward the harbor authorities.",
+        "conflict": "A coastal settlement is struck by a raid whose evidence appears to implicate an ork force, while survivors and physical traces suggest the scene has been manipulated.",
+        "keyLocations": [
+          "A weather-beaten coastal settlement",
+          "The damaged watch post",
+          "A road leading toward the harbor city"
+        ],
+        "cast": [
+          "A local watch officer",
+          "An injured witness",
+          "A wary ork envoy encountered through the incident"
+        ],
+        "revelations": [
+          "The attack's apparent attribution is not fully reliable.",
+          "The sea-borne force has scouts operating close to shore."
+        ],
+        "obstacles": [
+          "Immediate danger",
+          "Conflicting testimony",
+          "Limited resources and distrust"
+        ],
+        "consequences": [
+          "Evidence may be preserved, lost, or misinterpreted.",
+          "Survivors may live or die.",
+          "Elaris's conduct may affect access to the harbor authorities."
+        ],
+        "transition": "A concrete clue, surviving witness, captured material, or urgent threat draws Elaris to the harbor city."
+      },
+      {
+        "number": 2,
+        "title": "A Peace of Knives",
+        "purpose": "Expose the political pressure undermining human-ork cooperation.",
+        "objective": "Determine who is benefiting from the manufactured hostility and secure a route to the disputed harbor.",
+        "conflict": "Human officials and ork representatives are preparing defensive measures against one another while a small circle manipulates reports, supply orders, and public fear.",
+        "keyLocations": [
+          "The harbor city's lower wards",
+          "A military supply office",
+          "A neutral meeting place"
+        ],
+        "cast": [
+          "The watch officer if alive and relevant",
+          "An ork envoy if alive and relevant",
+          "A politically connected fixer"
+        ],
+        "revelations": [
+          "At least one official account has been deliberately altered.",
+          "The collaborators are not a single unified faction."
+        ],
+        "obstacles": [
+          "Surveillance",
+          "Political leverage",
+          "Bribery, intimidation, and false leads"
+        ],
+        "consequences": [
+          "An NPC may be exposed, arrested, alienated, or killed.",
+          "Evidence can implicate the wrong person if carelessly handled.",
+          "The route to the harbor may be opened or closed."
+        ],
+        "transition": "A lead identifies a shipment, agent, or operation tied to the disputed harbor."
+      },
+      {
+        "number": 3,
+        "title": "The Drowned Road",
+        "purpose": "Shift from political investigation to a dangerous operation against the invasion's foothold.",
+        "objective": "Reach the harbor's restricted approaches and discover what the invaders are preparing beneath the old works.",
+        "conflict": "A covert supply route passes through flooded ruins and guarded coastal infrastructure. The invaders are moving equipment and personnel under cover of the political crisis.",
+        "keyLocations": [
+          "The old sea wall",
+          "Flooded service tunnels",
+          "A concealed landing site"
+        ],
+        "cast": [
+          "The fixer if still involved",
+          "A surviving contact from either side",
+          "An invading officer"
+        ],
+        "revelations": [
+          "The invasion has a specific strategic objective beneath the harbor.",
+          "The mechanism below the harbor is real and dangerous."
+        ],
+        "obstacles": [
+          "Hostile patrols",
+          "Environmental hazards",
+          "Limited ammunition, magic, light, and safe retreat routes"
+        ],
+        "consequences": [
+          "Stealth, negotiation, combat, or withdrawal each changes what the enemy learns.",
+          "A captured or lost contact can reshape later options.",
+          "The enemy may accelerate its timetable."
+        ],
+        "transition": "Elaris obtains enough information to identify the mechanism and the deadline for its use."
+      },
+      {
+        "number": 4,
+        "title": "The Broken Compact",
+        "purpose": "Force a consequential decision about alliance, trust, and the mechanism.",
+        "objective": "Prevent the invaders from activating the mechanism or decide how to control its consequences.",
+        "conflict": "Human and ork leaders demand proof and guarantees while the invaders begin their operation. Allies may disagree over whether to destroy, seize, or abandon the mechanism.",
+        "keyLocations": [
+          "A fortified command post",
+          "The sealed lower harbor",
+          "The mechanism chamber"
+        ],
+        "cast": [
+          "Surviving recurring NPCs",
+          "The invading commander",
+          "A collaborator whose loyalties are conditional"
+        ],
+        "revelations": [
+          "The mechanism can be stopped, but each method carries a different cost.",
+          "Some earlier choices determine who is willing or able to help."
+        ],
+        "obstacles": [
+          "A hard deadline",
+          "Competing objectives",
+          "A costly tactical approach"
+        ],
+        "consequences": [
+          "An important NPC may die permanently.",
+          "A faction may withdraw or commit forces.",
+          "The mechanism may be damaged, seized, or partially activated."
+        ],
+        "transition": "The operation reaches its irreversible final stage, leading directly to the decisive confrontation."
+      },
+      {
+        "number": 5,
+        "title": "When the Sea Comes In",
+        "purpose": "Resolve the invasion's immediate objective and conclude the campaign.",
+        "objective": "Determine the fate of the harbor, the mechanism, and the fragile human-ork peace.",
+        "conflict": "The final confrontation occurs amid the consequences of previous choices. The invaders, collaborators, and local defenders pursue incompatible end goals.",
+        "keyLocations": [
+          "The harbor defenses",
+          "The mechanism chamber or its aftermath",
+          "The settlement's final refuge or command point"
+        ],
+        "cast": [
+          "Only surviving and still-relevant NPCs",
+          "The invading commander",
+          "Any replacement leaders whose rise was caused by prior events"
+        ],
+        "revelations": [
+          "The remaining truth about the invasion and the mechanism becomes discoverable through play, not exposition alone."
+        ],
+        "obstacles": [
+          "A final high-risk objective",
+          "Casualties and depleted resources",
+          "No guaranteed rescue or clean solution"
+        ],
+        "consequences": [
+          "Possible outcomes include a costly defense, a fractured victory, a negotiated withdrawal, an enemy foothold, or catastrophic failure; exact ending depends on play.",
+          "Elaris and important NPCs can die.",
+          "The political future of humans and orks reflects actual choices and losses."
+        ],
+        "transition": "The immediate conflict is resolved or irreversibly lost. End with an epilogue that records the actual outcome; do not extend the main story indefinitely."
+      }
+    ],
+    "endingPrinciple": "No fixed canonical ending. Determine the conclusion from Elaris's actions, alliances, evidence secured or lost, the mechanism's state, surviving leaders, casualties, and whether the human-ork coalition holds."
+  },
+  "currentState": {
+    "phase": "Setup complete; opening scene not yet started",
+    "chapter": 1,
+    "scene": "Not started",
+    "inWorldDate": "Not established",
+    "time": "Not established",
+    "location": "Not established"
+  },
+  "journal": [],
+  "campaignTerms": [],
+  "confirmedEvents": [],
+  "pendingQuestions": [
+    "Elaris's Wizard cantrips and 1st-level spellbook contents have not been supplied; do not invent them.",
+    "Spell-slot tracking and any class-feature details remain unrecorded pending confirmation of the character's spell selection and sheet."
+  ],
+  "saveHistory": [
+    "Initial Erethea ledger created as a new isolated campaign. No characters, events, inventory, quests, NPCs, or lore were imported from Arkana."
+  ]
+}
